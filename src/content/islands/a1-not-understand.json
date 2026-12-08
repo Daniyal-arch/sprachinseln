@@ -1,0 +1,100 @@
+{
+  "id": "a1-not-understand",
+  "level": "A1",
+  "topic": "Conversation help",
+  "title": "Ich verstehe das nicht",
+  "titleEn": "I don't understand",
+  "lines": [
+    { "de": "Entschuldigung, ich verstehe das nicht.", "en": "Sorry, I don't understand that." },
+    { "de": "Können Sie das bitte wiederholen?", "en": "Can you repeat that, please?" },
+    { "de": "Können Sie bitte langsamer sprechen?", "en": "Can you speak more slowly, please?" },
+    { "de": "Ich spreche noch nicht so gut Deutsch.", "en": "I don't speak German very well yet." },
+    { "de": "Was bedeutet das?", "en": "What does that mean?" },
+    { "de": "Was bedeutet das Wort „Termin“?", "en": "What does the word “Termin” mean?" },
+    { "de": "Wie sagt man das auf Deutsch?", "en": "How do you say that in German?" },
+    { "de": "Wie schreibt man das?", "en": "How do you spell that?" },
+    { "de": "Können Sie das bitte aufschreiben?", "en": "Can you write that down, please?" },
+    { "de": "Ist das richtig so?", "en": "Is that right like this?" },
+    { "de": "Habe ich das richtig verstanden?", "en": "Did I understand that correctly?" },
+    { "de": "Moment, ich überlege kurz.", "en": "One moment, I'm thinking." },
+    { "de": "Sprechen Sie Englisch?", "en": "Do you speak English?" },
+    { "de": "Ah, jetzt verstehe ich.", "en": "Ah, now I understand." },
+    { "de": "Danke für Ihre Geduld!", "en": "Thank you for your patience!" }
+  ],
+  "chunks": [
+    { "de": "Können Sie bitte …?", "en": "Can you please …?" },
+    { "de": "Was bedeutet …?", "en": "What does … mean?" },
+    { "de": "Wie sagt man … auf Deutsch?", "en": "How do you say … in German?" },
+    { "de": "Habe ich das richtig verstanden?", "en": "Did I understand that correctly?" },
+    { "de": "Moment, …", "en": "One moment, …" }
+  ],
+  "words": [
+    { "de": "verstehen", "en": "to understand", "type": "verb", "emoji": "🤔" },
+    { "de": "wiederholen", "en": "to repeat", "type": "verb", "emoji": "🔁" },
+    { "de": "bedeuten", "en": "to mean", "type": "verb" },
+    { "de": "schreiben", "en": "to write", "type": "verb", "emoji": "✍️" },
+    { "de": "aufschreiben", "en": "to write down", "type": "verb", "emoji": "📝" },
+    { "de": "Entschuldigung", "en": "excuse me; apology", "type": "noun", "article": "die", "plural": "Entschuldigungen", "emoji": "🙏" },
+    { "de": "richtig", "en": "right, correct", "type": "adj", "emoji": "✅" },
+    { "de": "falsch", "en": "wrong", "type": "adj", "emoji": "❌" },
+    { "de": "Geduld", "en": "patience", "type": "noun", "article": "die", "plural": "–", "emoji": "⏳" },
+    { "de": "Moment", "en": "moment", "type": "noun", "article": "der", "plural": "Momente", "emoji": "⏱️" },
+    { "de": "Englisch", "en": "English (language)", "type": "noun", "article": "das", "plural": "–", "emoji": "🇬🇧" },
+    { "de": "überlegen", "en": "to think about, to consider", "type": "verb", "emoji": "💭" },
+    { "de": "Frage", "en": "question", "type": "noun", "article": "die", "plural": "Fragen", "emoji": "❓" },
+    { "de": "Antwort", "en": "answer", "type": "noun", "article": "die", "plural": "Antworten", "emoji": "💬" },
+    { "de": "Seite", "en": "page; side", "type": "noun", "article": "die", "plural": "Seiten", "emoji": "📄" },
+    { "de": "Hausaufgabe", "en": "homework", "type": "noun", "article": "die", "plural": "Hausaufgaben", "emoji": "📓" }
+  ],
+  "dialogues": [
+    {
+      "title": "Am Telefon",
+      "titleEn": "On the phone",
+      "speakers": ["Frau Wolf", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Praxis Dr. Klein, Wolf am Apparat.", "en": "Dr Klein's practice, Wolf speaking." },
+        { "speaker": 1, "de": "Guten Tag, hier ist Daniyal. Ich brauche einen Termin.", "en": "Hello, this is Daniyal. I need an appointment." },
+        { "speaker": 0, "de": "Gern. Passt Ihnen Donnerstag um halb zehn?", "en": "Sure. Does Thursday at half past nine suit you?" },
+        { "speaker": 1, "de": "Entschuldigung, ich verstehe das nicht. Können Sie das bitte wiederholen?", "en": "Sorry, I don't understand. Can you repeat that, please?" },
+        { "speaker": 0, "de": "Natürlich. Donnerstag, neun Uhr dreißig.", "en": "Of course. Thursday, nine thirty." },
+        { "speaker": 1, "de": "Ah, jetzt verstehe ich. Ja, das passt.", "en": "Ah, now I understand. Yes, that works." },
+        { "speaker": 0, "de": "Wie schreibt man Ihren Namen?", "en": "How do you spell your name?" },
+        { "speaker": 1, "de": "D, A, N, I, Y, A, L.", "en": "D, A, N, I, Y, A, L." },
+        { "speaker": 0, "de": "Danke. Bis Donnerstag!", "en": "Thanks. See you on Thursday!" },
+        { "speaker": 1, "de": "Danke für Ihre Geduld! Tschüss!", "en": "Thanks for your patience! Bye!" }
+      ]
+    },
+    {
+      "title": "Ein neues Wort",
+      "titleEn": "A new word",
+      "speakers": ["Jonas", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hast du morgen Zeit? Wir grillen im Park.", "en": "Do you have time tomorrow? We're having a barbecue in the park." },
+        { "speaker": 1, "de": "Moment, was bedeutet „grillen“?", "en": "One moment, what does “grillen” mean?" },
+        { "speaker": 0, "de": "Grillen ist „to barbecue“ auf Englisch.", "en": "“Grillen” is “to barbecue” in English." },
+        { "speaker": 1, "de": "Ach so! Ja, ich habe Zeit.", "en": "I see! Yes, I have time." },
+        { "speaker": 0, "de": "Super. Bring bitte Brot mit.", "en": "Great. Please bring some bread." },
+        { "speaker": 1, "de": "Wie bitte? Kannst du langsamer sprechen?", "en": "Pardon? Can you speak more slowly?" },
+        { "speaker": 0, "de": "Klar. Bring – bitte – Brot – mit.", "en": "Sure. Please – bring – bread." },
+        { "speaker": 1, "de": "Okay, ich bringe Brot mit. Ist das richtig so?", "en": "Okay, I'll bring bread. Is that right?" },
+        { "speaker": 0, "de": "Ja, perfekt!", "en": "Yes, perfect!" }
+      ]
+    },
+    {
+      "title": "Im Unterricht",
+      "titleEn": "In class",
+      "speakers": ["Lehrer", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Bitte öffnen Sie das Buch auf Seite zwölf.", "en": "Please open the book at page twelve." },
+        { "speaker": 1, "de": "Entschuldigung, welche Seite?", "en": "Sorry, which page?" },
+        { "speaker": 0, "de": "Seite zwölf.", "en": "Page twelve." },
+        { "speaker": 1, "de": "Danke. Und was bedeutet „Hausaufgabe“?", "en": "Thanks. And what does “Hausaufgabe” mean?" },
+        { "speaker": 0, "de": "Das ist Arbeit für zu Hause. Auf Englisch: homework.", "en": "That's work for at home. In English: homework." },
+        { "speaker": 1, "de": "Können Sie das bitte an die Tafel schreiben?", "en": "Can you write that on the board, please?" },
+        { "speaker": 0, "de": "Natürlich.", "en": "Of course." },
+        { "speaker": 1, "de": "Habe ich das richtig verstanden? Die Hausaufgabe ist für Montag?", "en": "Did I understand correctly? The homework is for Monday?" },
+        { "speaker": 0, "de": "Ja, genau.", "en": "Yes, exactly." }
+      ]
+    }
+  ]
+}

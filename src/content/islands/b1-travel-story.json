@@ -1,0 +1,100 @@
+{
+  "id": "b1-travel-story",
+  "level": "B1",
+  "topic": "Telling a story",
+  "title": "Eine Reise, die ich nie vergesse",
+  "titleEn": "A trip I'll never forget",
+  "lines": [
+    { "de": "Ich möchte Ihnen von einer Reise erzählen, die ich nie vergessen werde.", "en": "I'd like to tell you about a trip I'll never forget." },
+    { "de": "Vor zwei Jahren wollte ich mit einer Freundin nach Wien fahren.", "en": "Two years ago I wanted to go to Vienna with a friend." },
+    { "de": "Wir hatten alles genau geplant: Zugtickets, Hotel und Museen.", "en": "We had planned everything carefully: train tickets, hotel and museums." },
+    { "de": "Doch schon am ersten Tag ging alles schief.", "en": "But on the very first day everything went wrong." },
+    { "de": "Unser Zug fiel wegen eines Sturms aus.", "en": "Our train was cancelled because of a storm." },
+    { "de": "Wir saßen sechs Stunden am Bahnhof in München fest.", "en": "We were stuck at the station in Munich for six hours." },
+    { "de": "Als wir endlich in Wien ankamen, war es schon Mitternacht.", "en": "When we finally arrived in Vienna, it was already midnight." },
+    { "de": "Im Hotel sagte man uns, dass unsere Reservierung nicht existiert.", "en": "At the hotel they told us that our reservation didn't exist." },
+    { "de": "Wir waren müde, hungrig und ziemlich verzweifelt.", "en": "We were tired, hungry and quite desperate." },
+    { "de": "Zum Glück hatte die Rezeptionistin eine Idee.", "en": "Luckily the receptionist had an idea." },
+    { "de": "Sie rief ihre Tante an, die eine kleine Pension in der Nähe hatte.", "en": "She called her aunt, who had a small guesthouse nearby." },
+    { "de": "Die Tante begrüßte uns mitten in der Nacht mit heißer Suppe.", "en": "The aunt welcomed us in the middle of the night with hot soup." },
+    { "de": "Am nächsten Morgen machte sie uns ein riesiges Frühstück.", "en": "The next morning she made us a huge breakfast." },
+    { "de": "Sie erzählte uns stundenlang Geschichten über ihre Stadt.", "en": "She told us stories about her city for hours." },
+    { "de": "Dadurch haben wir Orte entdeckt, die in keinem Reiseführer stehen.", "en": "Thanks to that we discovered places that aren't in any guidebook." },
+    { "de": "Am Ende war es die schönste Reise meines Lebens.", "en": "In the end it was the best trip of my life." },
+    { "de": "Seitdem weiß ich, dass die besten Erlebnisse oft nicht geplant sind.", "en": "Since then I've known that the best experiences are often unplanned." },
+    { "de": "Wir schreiben der Tante übrigens immer noch jedes Jahr eine Karte.", "en": "By the way, we still send the aunt a card every year." },
+    { "de": "Haben Sie auch schon einmal so etwas Unerwartetes erlebt?", "en": "Have you ever experienced something unexpected like that?" }
+  ],
+  "chunks": [
+    { "de": "Es ging alles schief.", "en": "Everything went wrong." },
+    { "de": "fiel aus / kam an / rief an (Präteritum)", "en": "was cancelled / arrived / called (simple past)" },
+    { "de": "Als wir ankamen, …", "en": "When we arrived, …" },
+    { "de": "zum Glück", "en": "luckily" },
+    { "de": "mitten in der Nacht", "en": "in the middle of the night" },
+    { "de": "die schönste … meines Lebens", "en": "the best … of my life" }
+  ],
+  "words": [
+    { "de": "schiefgehen", "en": "to go wrong", "type": "verb", "emoji": "💥" },
+    { "de": "ausfallen", "en": "to be cancelled", "type": "verb", "emoji": "🚫" },
+    { "de": "Sturm", "en": "storm", "type": "noun", "article": "der", "plural": "Stürme", "emoji": "🌪️" },
+    { "de": "festsitzen", "en": "to be stuck", "type": "verb" },
+    { "de": "ankommen", "en": "to arrive", "type": "verb", "emoji": "🏁" },
+    { "de": "existieren", "en": "to exist", "type": "verb" },
+    { "de": "hungrig", "en": "hungry", "type": "adj", "emoji": "🍽️" },
+    { "de": "verzweifelt", "en": "desperate", "type": "adj", "emoji": "😩" },
+    { "de": "Tante", "en": "aunt", "type": "noun", "article": "die", "plural": "Tanten" },
+    { "de": "begrüßen", "en": "to welcome, to greet", "type": "verb", "emoji": "👋" },
+    { "de": "riesig", "en": "huge", "type": "adj" },
+    { "de": "Geschichte", "en": "story; history", "type": "noun", "article": "die", "plural": "Geschichten", "emoji": "📖" },
+    { "de": "Ort", "en": "place", "type": "noun", "article": "der", "plural": "Orte", "emoji": "📍" },
+    { "de": "Reiseführer", "en": "guidebook; tour guide", "type": "noun", "article": "der", "plural": "Reiseführer", "emoji": "📕" },
+    { "de": "Erlebnis", "en": "experience", "type": "noun", "article": "das", "plural": "Erlebnisse", "emoji": "✨" },
+    { "de": "unerwartet", "en": "unexpected", "type": "adj", "emoji": "😲" },
+    { "de": "erleben", "en": "to experience", "type": "verb" },
+    { "de": "übrigens", "en": "by the way", "type": "adv" }
+  ],
+  "dialogues": [
+    {
+      "title": "Was ist passiert?",
+      "titleEn": "What happened?",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Du bist ja schon zurück! Wie war Wien?", "en": "You're back already! How was Vienna?" },
+        { "speaker": 1, "de": "Unglaublich – aber zuerst ging alles schief.", "en": "Incredible – but at first everything went wrong." },
+        { "speaker": 0, "de": "Oh nein! Was ist passiert?", "en": "Oh no! What happened?" },
+        { "speaker": 1, "de": "Erst fiel der Zug aus, und dann gab es keine Reservierung im Hotel.", "en": "First the train was cancelled, and then there was no reservation at the hotel." },
+        { "speaker": 0, "de": "Und wo habt ihr geschlafen?", "en": "And where did you sleep?" },
+        { "speaker": 1, "de": "Bei der Tante der Rezeptionistin! Sie hat eine kleine Pension.", "en": "At the receptionist's aunt's! She has a small guesthouse." },
+        { "speaker": 0, "de": "Das klingt wie aus einem Film!", "en": "That sounds like something out of a film!" },
+        { "speaker": 1, "de": "Ja, und es war die schönste Reise meines Lebens.", "en": "Yes, and it was the best trip of my life." }
+      ]
+    },
+    {
+      "title": "Am Bahnhof festgesessen",
+      "titleEn": "Stuck at the station",
+      "speakers": ["Bahnmitarbeiter", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Entschuldigung, unser Zug nach Wien wurde gestrichen. Was können wir tun?", "en": "Excuse me, our train to Vienna has been cancelled. What can we do?" },
+        { "speaker": 0, "de": "Wegen des Sturms fahren heute leider nur wenige Züge.", "en": "Unfortunately only a few trains are running today because of the storm." },
+        { "speaker": 1, "de": "Gibt es eine andere Verbindung?", "en": "Is there another connection?" },
+        { "speaker": 0, "de": "Um achtzehn Uhr fährt ein Zug über Salzburg. Ihr Ticket ist auch dafür gültig.", "en": "There's a train via Salzburg at six pm. Your ticket is valid for it too." },
+        { "speaker": 1, "de": "Das sind ja noch sechs Stunden!", "en": "But that's still six hours away!" },
+        { "speaker": 0, "de": "Ich weiß, es tut mir leid. Hier ist ein Gutschein für das Restaurant.", "en": "I know, I'm sorry. Here's a voucher for the restaurant." },
+        { "speaker": 1, "de": "Na gut, danke. Dann warten wir eben.", "en": "Oh well, thanks. Then we'll just have to wait." }
+      ]
+    },
+    {
+      "title": "Reisepläne",
+      "titleEn": "Travel plans",
+      "speakers": ["Tobias", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ich plane eine Reise nach Wien. Hast du Tipps?", "en": "I'm planning a trip to Vienna. Do you have any tips?" },
+        { "speaker": 1, "de": "Plan nicht zu viel! Die besten Erlebnisse kommen oft unerwartet.", "en": "Don't plan too much! The best experiences often come unexpectedly." },
+        { "speaker": 0, "de": "Und was sollte ich auf keinen Fall verpassen?", "en": "And what should I definitely not miss?" },
+        { "speaker": 1, "de": "Ein Kaffeehaus, aber nicht das berühmteste. Frag die Leute vor Ort.", "en": "A coffee house, but not the most famous one. Ask the locals." },
+        { "speaker": 0, "de": "Kennst du ein gutes?", "en": "Do you know a good one?" },
+        { "speaker": 1, "de": "Ja, ich schicke dir die Adresse. Und grüß die Tante von mir!", "en": "Yes, I'll send you the address. And say hello to the aunt from me!" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "a2-restaurant",
+  "level": "A2",
+  "topic": "Eating out",
+  "title": "Im Restaurant",
+  "titleEn": "At the restaurant",
+  "lines": [
+    { "de": "Am Freitag war ich mit Freunden im Restaurant.", "en": "On Friday I went to a restaurant with friends." },
+    { "de": "Wir haben einen Tisch für vier Personen reserviert.", "en": "We reserved a table for four people." },
+    { "de": "Der Kellner hat uns die Speisekarte gebracht.", "en": "The waiter brought us the menu." },
+    { "de": "Als Vorspeise habe ich eine Suppe bestellt.", "en": "As a starter I ordered a soup." },
+    { "de": "Als Hauptgericht wollte ich Fisch essen.", "en": "For the main course I wanted to have fish." },
+    { "de": "Leider war der Fisch schon aus.", "en": "Unfortunately the fish had run out." },
+    { "de": "Deshalb habe ich die Gemüsepfanne genommen.", "en": "So I had the vegetable stir-fry." },
+    { "de": "Meine Freundin isst kein Fleisch.", "en": "My friend doesn't eat meat." },
+    { "de": "Sie hat gefragt, ob das Gericht vegetarisch ist.", "en": "She asked whether the dish was vegetarian." },
+    { "de": "Das Essen war lecker, aber etwas zu salzig.", "en": "The food was tasty, but a bit too salty." },
+    { "de": "Zum Nachtisch haben wir Eis gegessen.", "en": "For dessert we had ice cream." },
+    { "de": "Wir haben uns gut unterhalten und viel gelacht.", "en": "We had a good chat and laughed a lot." },
+    { "de": "Am Ende haben wir getrennt bezahlt.", "en": "At the end we paid separately." },
+    { "de": "In Deutschland gibt man ungefähr zehn Prozent Trinkgeld.", "en": "In Germany people tip about ten percent." },
+    { "de": "Der Service war sehr freundlich.", "en": "The service was very friendly." },
+    { "de": "Ich möchte bald wieder dorthin gehen.", "en": "I'd like to go there again soon." },
+    { "de": "Das nächste Mal probiere ich den Fisch.", "en": "Next time I'll try the fish." }
+  ],
+  "chunks": [
+    { "de": "einen Tisch reservieren", "en": "to reserve a table" },
+    { "de": "als Vorspeise / als Hauptgericht / zum Nachtisch", "en": "as a starter / as a main course / for dessert" },
+    { "de": "… ist aus.", "en": "… has run out." },
+    { "de": "Sie hat gefragt, ob …", "en": "She asked whether …" },
+    { "de": "getrennt / zusammen bezahlen", "en": "to pay separately / together" },
+    { "de": "Trinkgeld geben", "en": "to give a tip" }
+  ],
+  "words": [
+    { "de": "Restaurant", "en": "restaurant", "type": "noun", "article": "das", "plural": "Restaurants", "emoji": "🍴" },
+    { "de": "Kellner", "en": "waiter", "type": "noun", "article": "der", "plural": "Kellner", "emoji": "🤵" },
+    { "de": "Speisekarte", "en": "menu", "type": "noun", "article": "die", "plural": "Speisekarten", "emoji": "📜" },
+    { "de": "Vorspeise", "en": "starter", "type": "noun", "article": "die", "plural": "Vorspeisen", "emoji": "🥗" },
+    { "de": "Hauptgericht", "en": "main course", "type": "noun", "article": "das", "plural": "Hauptgerichte", "emoji": "🍽️" },
+    { "de": "Nachtisch", "en": "dessert", "type": "noun", "article": "der", "plural": "Nachtische", "emoji": "🍨" },
+    { "de": "Suppe", "en": "soup", "type": "noun", "article": "die", "plural": "Suppen", "emoji": "🍲" },
+    { "de": "Fisch", "en": "fish", "type": "noun", "article": "der", "plural": "Fische", "emoji": "🐟" },
+    { "de": "Fleisch", "en": "meat", "type": "noun", "article": "das", "plural": "–", "emoji": "🥩" },
+    { "de": "vegetarisch", "en": "vegetarian", "type": "adj", "emoji": "🥕" },
+    { "de": "lecker", "en": "tasty, delicious", "type": "adj", "emoji": "😋" },
+    { "de": "salzig", "en": "salty", "type": "adj", "emoji": "🧂" },
+    { "de": "Trinkgeld", "en": "tip", "type": "noun", "article": "das", "plural": "Trinkgelder", "emoji": "💶" },
+    { "de": "reservieren", "en": "to reserve, to book", "type": "verb", "emoji": "📞" },
+    { "de": "bestellen", "en": "to order", "type": "verb", "emoji": "📝" },
+    { "de": "probieren", "en": "to try, to taste", "type": "verb", "emoji": "🥄" },
+    { "de": "Eis", "en": "ice cream; ice", "type": "noun", "article": "das", "plural": "–", "emoji": "🍦" },
+    { "de": "Messer", "en": "knife", "type": "noun", "article": "das", "plural": "Messer", "emoji": "🔪" },
+    { "de": "Gabel", "en": "fork", "type": "noun", "article": "die", "plural": "Gabeln", "emoji": "🍴" }
+  ],
+  "dialogues": [
+    {
+      "title": "Einen Tisch reservieren",
+      "titleEn": "Reserving a table",
+      "speakers": ["Restaurant", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Restaurant Lindenhof, guten Abend!", "en": "Lindenhof restaurant, good evening!" },
+        { "speaker": 1, "de": "Guten Abend! Ich möchte für Freitag einen Tisch reservieren.", "en": "Good evening! I'd like to reserve a table for Friday." },
+        { "speaker": 0, "de": "Gern. Für wie viele Personen?", "en": "Certainly. For how many people?" },
+        { "speaker": 1, "de": "Für vier Personen, um neunzehn Uhr.", "en": "For four people, at seven pm." },
+        { "speaker": 0, "de": "Drinnen oder auf der Terrasse?", "en": "Inside or on the terrace?" },
+        { "speaker": 1, "de": "Drinnen, bitte. Abends ist es noch kalt.", "en": "Inside, please. It's still cold in the evenings." },
+        { "speaker": 0, "de": "Auf welchen Namen?", "en": "Under what name?" },
+        { "speaker": 1, "de": "Auf den Namen Daniyal.", "en": "Under the name Daniyal." },
+        { "speaker": 0, "de": "Alles klar, bis Freitag!", "en": "All right, see you on Friday!" }
+      ]
+    },
+    {
+      "title": "Bestellen",
+      "titleEn": "Ordering",
+      "speakers": ["Kellner", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Haben Sie schon gewählt?", "en": "Have you decided?" },
+        { "speaker": 1, "de": "Ja. Als Vorspeise nehme ich die Tomatensuppe.", "en": "Yes. As a starter I'll have the tomato soup." },
+        { "speaker": 0, "de": "Und als Hauptgericht?", "en": "And for the main course?" },
+        { "speaker": 1, "de": "Ist die Gemüsepfanne vegetarisch?", "en": "Is the vegetable stir-fry vegetarian?" },
+        { "speaker": 0, "de": "Ja, ganz ohne Fleisch.", "en": "Yes, completely without meat." },
+        { "speaker": 1, "de": "Dann nehme ich die. Und ein Mineralwasser, bitte.", "en": "Then I'll have that. And a mineral water, please." },
+        { "speaker": 0, "de": "Still oder mit Kohlensäure?", "en": "Still or sparkling?" },
+        { "speaker": 1, "de": "Mit Kohlensäure, bitte.", "en": "Sparkling, please." }
+      ]
+    },
+    {
+      "title": "Die Suppe ist kalt",
+      "titleEn": "The soup is cold",
+      "speakers": ["Kellnerin", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Entschuldigung, die Suppe ist leider kalt.", "en": "Excuse me, I'm afraid the soup is cold." },
+        { "speaker": 0, "de": "Oh, das tut mir leid! Ich bringe Ihnen sofort eine neue.", "en": "Oh, I'm sorry! I'll bring you a new one straight away." },
+        { "speaker": 1, "de": "Danke. Und könnte ich bitte noch ein Messer bekommen?", "en": "Thanks. And could I have a knife, please?" },
+        { "speaker": 0, "de": "Natürlich, kommt sofort.", "en": "Of course, coming right up." },
+        { "speaker": 0, "de": "So, ist jetzt alles in Ordnung?", "en": "There, is everything all right now?" },
+        { "speaker": 1, "de": "Ja, die Suppe ist jetzt heiß und sehr lecker.", "en": "Yes, the soup is hot now and very tasty." },
+        { "speaker": 0, "de": "Das freut mich. Der Nachtisch geht heute aufs Haus.", "en": "I'm glad. Dessert is on the house today." },
+        { "speaker": 1, "de": "Oh, wie nett! Vielen Dank!", "en": "Oh, how kind! Thank you very much!" }
+      ]
+    }
+  ]
+}

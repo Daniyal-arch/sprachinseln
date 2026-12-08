@@ -1,0 +1,100 @@
+{
+  "id": "a1-sick",
+  "level": "A1",
+  "topic": "Health",
+  "title": "Ich bin krank",
+  "titleEn": "I'm ill",
+  "lines": [
+    { "de": "Heute geht es mir nicht gut.", "en": "I'm not well today." },
+    { "de": "Ich habe Kopfschmerzen und Halsschmerzen.", "en": "I have a headache and a sore throat." },
+    { "de": "Ich habe auch ein bisschen Fieber.", "en": "I also have a bit of a temperature." },
+    { "de": "Ich glaube, ich habe eine Erkältung.", "en": "I think I have a cold." },
+    { "de": "Ich rufe beim Arzt an und mache einen Termin.", "en": "I call the doctor's and make an appointment." },
+    { "de": "Der Arzt fragt: „Was fehlt Ihnen?“", "en": "The doctor asks: “What's wrong?”" },
+    { "de": "Ich sage: „Mein Hals tut weh.“", "en": "I say: “My throat hurts.”" },
+    { "de": "Er untersucht mich.", "en": "He examines me." },
+    { "de": "Ich bekomme ein Rezept.", "en": "I get a prescription." },
+    { "de": "In der Apotheke hole ich die Medikamente.", "en": "I pick up the medicine at the pharmacy." },
+    { "de": "Ich nehme dreimal am Tag eine Tablette.", "en": "I take a tablet three times a day." },
+    { "de": "Ich brauche auch eine Krankmeldung.", "en": "I also need a sick note." },
+    { "de": "Ich bleibe zwei Tage im Bett.", "en": "I stay in bed for two days." },
+    { "de": "Ich trinke viel Tee mit Honig.", "en": "I drink a lot of tea with honey." },
+    { "de": "Langsam geht es mir besser.", "en": "Slowly I'm getting better." },
+    { "de": "Gute Besserung!", "en": "Get well soon!" }
+  ],
+  "chunks": [
+    { "de": "Es geht mir (nicht) gut.", "en": "I'm (not) well." },
+    { "de": "Ich habe …schmerzen.", "en": "I have a …ache / pain." },
+    { "de": "Mein … tut weh.", "en": "My … hurts." },
+    { "de": "Was fehlt Ihnen?", "en": "What's wrong with you? (doctor)" },
+    { "de": "dreimal am Tag", "en": "three times a day" },
+    { "de": "Gute Besserung!", "en": "Get well soon!" }
+  ],
+  "words": [
+    { "de": "krank", "en": "ill, sick", "type": "adj", "emoji": "🤒" },
+    { "de": "gesund", "en": "healthy", "type": "adj", "emoji": "💪" },
+    { "de": "Kopf", "en": "head", "type": "noun", "article": "der", "plural": "Köpfe", "emoji": "🙂" },
+    { "de": "Hals", "en": "throat; neck", "type": "noun", "article": "der", "plural": "Hälse" },
+    { "de": "Bauch", "en": "belly, stomach", "type": "noun", "article": "der", "plural": "Bäuche" },
+    { "de": "Kopfschmerzen", "en": "headache (plural)", "type": "noun", "article": "die", "plural": "–", "emoji": "🤕" },
+    { "de": "Fieber", "en": "fever, temperature", "type": "noun", "article": "das", "plural": "–", "emoji": "🌡️" },
+    { "de": "Erkältung", "en": "cold (illness)", "type": "noun", "article": "die", "plural": "Erkältungen", "emoji": "🤧" },
+    { "de": "Rezept", "en": "prescription; recipe", "type": "noun", "article": "das", "plural": "Rezepte", "emoji": "📄" },
+    { "de": "Medikament", "en": "medicine", "type": "noun", "article": "das", "plural": "Medikamente", "emoji": "💊" },
+    { "de": "Tablette", "en": "tablet, pill", "type": "noun", "article": "die", "plural": "Tabletten", "emoji": "💊" },
+    { "de": "Krankmeldung", "en": "sick note", "type": "noun", "article": "die", "plural": "Krankmeldungen", "emoji": "📝" },
+    { "de": "wehtun", "en": "to hurt", "type": "verb", "emoji": "🤕" },
+    { "de": "Honig", "en": "honey", "type": "noun", "article": "der", "plural": "–", "emoji": "🍯" },
+    { "de": "untersuchen", "en": "to examine", "type": "verb", "emoji": "🩺" },
+    { "de": "Gute Besserung!", "en": "Get well soon!", "type": "phrase", "emoji": "💐" },
+    { "de": "Mund", "en": "mouth", "type": "noun", "article": "der", "plural": "Münder", "emoji": "👄" }
+  ],
+  "dialogues": [
+    {
+      "title": "Beim Arzt",
+      "titleEn": "At the doctor's",
+      "speakers": ["Ärztin", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Guten Tag! Was fehlt Ihnen?", "en": "Hello! What's wrong?" },
+        { "speaker": 1, "de": "Ich habe Halsschmerzen und Fieber.", "en": "I have a sore throat and a temperature." },
+        { "speaker": 0, "de": "Seit wann?", "en": "Since when?" },
+        { "speaker": 1, "de": "Seit zwei Tagen.", "en": "For two days." },
+        { "speaker": 0, "de": "Machen Sie bitte den Mund auf. Ja, der Hals ist rot.", "en": "Please open your mouth. Yes, your throat is red." },
+        { "speaker": 1, "de": "Ist es schlimm?", "en": "Is it bad?" },
+        { "speaker": 0, "de": "Nein, es ist eine Erkältung. Sie bekommen ein Rezept.", "en": "No, it's a cold. I'll give you a prescription." },
+        { "speaker": 1, "de": "Brauche ich auch eine Krankmeldung?", "en": "Do I need a sick note too?" },
+        { "speaker": 0, "de": "Ja, für drei Tage. Gute Besserung!", "en": "Yes, for three days. Get well soon!" }
+      ]
+    },
+    {
+      "title": "In der Apotheke",
+      "titleEn": "At the pharmacy",
+      "speakers": ["Apotheker", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Guten Tag, ich habe ein Rezept.", "en": "Hello, I have a prescription." },
+        { "speaker": 0, "de": "Danke. Einen Moment, bitte. Hier sind Ihre Tabletten.", "en": "Thanks. One moment, please. Here are your tablets." },
+        { "speaker": 1, "de": "Wie oft muss ich sie nehmen?", "en": "How often do I have to take them?" },
+        { "speaker": 0, "de": "Dreimal am Tag, nach dem Essen.", "en": "Three times a day, after meals." },
+        { "speaker": 1, "de": "Haben Sie auch etwas gegen Halsschmerzen?", "en": "Do you also have something for a sore throat?" },
+        { "speaker": 0, "de": "Ja, diese Lutschtabletten helfen gut.", "en": "Yes, these lozenges work well." },
+        { "speaker": 1, "de": "Gut, die nehme ich auch.", "en": "Good, I'll take those too." },
+        { "speaker": 0, "de": "Das macht sieben Euro fünfzig. Gute Besserung!", "en": "That's seven euros fifty. Get well soon!" }
+      ]
+    },
+    {
+      "title": "Krank melden",
+      "titleEn": "Calling in sick",
+      "speakers": ["Kursleiterin", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Guten Morgen, hier ist Daniyal. Ich bin leider krank.", "en": "Good morning, this is Daniyal. Unfortunately I'm ill." },
+        { "speaker": 0, "de": "Oh, das tut mir leid! Was haben Sie denn?", "en": "Oh, I'm sorry! What's the matter?" },
+        { "speaker": 1, "de": "Ich habe Fieber und Kopfschmerzen.", "en": "I have a temperature and a headache." },
+        { "speaker": 0, "de": "Dann bleiben Sie im Bett!", "en": "Then stay in bed!" },
+        { "speaker": 1, "de": "Ja. Ich komme heute und morgen nicht zum Kurs.", "en": "Yes. I won't come to class today or tomorrow." },
+        { "speaker": 0, "de": "Kein Problem. Ich schicke Ihnen die Hausaufgaben.", "en": "No problem. I'll send you the homework." },
+        { "speaker": 1, "de": "Danke, das ist sehr nett.", "en": "Thank you, that's very kind." },
+        { "speaker": 0, "de": "Gute Besserung!", "en": "Get well soon!" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "b1-bureaucracy",
+  "level": "B1",
+  "topic": "Official matters",
+  "title": "Behördengänge",
+  "titleEn": "Dealing with the authorities",
+  "lines": [
+    { "de": "Wer in Deutschland umzieht, muss sich innerhalb von zwei Wochen anmelden.", "en": "Anyone who moves house in Germany has to register within two weeks." },
+    { "de": "Dafür geht man zum Bürgeramt.", "en": "For that you go to the citizens' office." },
+    { "de": "Einen Termin bekommt man online, aber oft erst nach einigen Wochen.", "en": "You get an appointment online, but often only after a few weeks." },
+    { "de": "Ich hatte Glück und habe schon nach fünf Tagen einen Termin bekommen.", "en": "I was lucky and got an appointment after only five days." },
+    { "de": "Man muss den Pass und eine Wohnungsgeberbestätigung mitbringen.", "en": "You have to bring your passport and a confirmation from the landlord." },
+    { "de": "Die Bestätigung bekommt man vom Vermieter.", "en": "You get the confirmation from the landlord." },
+    { "de": "Im Wartebereich habe ich auf meine Nummer gewartet.", "en": "I waited for my number in the waiting area." },
+    { "de": "Der Beamte war sachlich, aber freundlich.", "en": "The official was matter-of-fact, but friendly." },
+    { "de": "Nach zehn Minuten hatte ich meine Meldebescheinigung.", "en": "After ten minutes I had my registration certificate." },
+    { "de": "Diese Bescheinigung braucht man für fast alles.", "en": "You need this certificate for almost everything." },
+    { "de": "Zum Beispiel, um ein Bankkonto zu eröffnen.", "en": "For example, to open a bank account." },
+    { "de": "Danach habe ich meine Steuer-ID per Post bekommen.", "en": "After that I received my tax ID by post." },
+    { "de": "Das Wichtigste ist, alle Dokumente gut aufzubewahren.", "en": "The most important thing is to keep all documents safe." },
+    { "de": "Ich habe dafür einen Ordner mit Kopien angelegt.", "en": "For that I've set up a folder with copies." },
+    { "de": "Wenn ich etwas nicht verstehe, frage ich lieber zweimal nach.", "en": "If I don't understand something, I'd rather ask twice." },
+    { "de": "Viele Formulare sind kompliziert formuliert, sogar für Deutsche.", "en": "Many forms are worded in a complicated way, even for Germans." },
+    { "de": "Inzwischen kenne ich die wichtigsten Begriffe.", "en": "By now I know the most important terms." },
+    { "de": "Mit etwas Geduld klappt am Ende alles.", "en": "With a little patience, everything works out in the end." },
+    { "de": "Haben Sie auch schon Erfahrungen mit Behörden gemacht?", "en": "Have you had any experience with the authorities yet?" }
+  ],
+  "chunks": [
+    { "de": "Wer …, muss …", "en": "Anyone who … has to …" },
+    { "de": "sich anmelden / ummelden", "en": "to register / to change your registered address" },
+    { "de": "einen Termin bekommen", "en": "to get an appointment" },
+    { "de": "um … zu …", "en": "in order to …" },
+    { "de": "Das Wichtigste ist, … zu …", "en": "The most important thing is to …" },
+    { "de": "nachfragen", "en": "to ask (again), to enquire" }
+  ],
+  "words": [
+    { "de": "Behörde", "en": "authority, government office", "type": "noun", "article": "die", "plural": "Behörden", "emoji": "🏛️" },
+    { "de": "Bürgeramt", "en": "citizens' office", "type": "noun", "article": "das", "plural": "Bürgerämter", "emoji": "🏢" },
+    { "de": "anmelden", "en": "to register", "type": "verb", "emoji": "📝" },
+    { "de": "Pass", "en": "passport", "type": "noun", "article": "der", "plural": "Pässe", "emoji": "🛂" },
+    { "de": "Bescheinigung", "en": "certificate", "type": "noun", "article": "die", "plural": "Bescheinigungen", "emoji": "📜" },
+    { "de": "Beamte", "en": "civil servant, official", "type": "noun", "article": "der", "plural": "Beamten", "emoji": "👔" },
+    { "de": "Wartebereich", "en": "waiting area", "type": "noun", "article": "der", "plural": "Wartebereiche", "emoji": "🪑" },
+    { "de": "Konto", "en": "(bank) account", "type": "noun", "article": "das", "plural": "Konten", "emoji": "🏦" },
+    { "de": "eröffnen", "en": "to open (an account, a shop)", "type": "verb" },
+    { "de": "Steuer", "en": "tax", "type": "noun", "article": "die", "plural": "Steuern", "emoji": "💶" },
+    { "de": "Dokument", "en": "document", "type": "noun", "article": "das", "plural": "Dokumente", "emoji": "📄" },
+    { "de": "aufbewahren", "en": "to keep, to store", "type": "verb", "emoji": "🗄️" },
+    { "de": "Ordner", "en": "folder, binder", "type": "noun", "article": "der", "plural": "Ordner", "emoji": "📁" },
+    { "de": "Kopie", "en": "copy", "type": "noun", "article": "die", "plural": "Kopien", "emoji": "📋" },
+    { "de": "kompliziert", "en": "complicated", "type": "adj", "emoji": "🧩" },
+    { "de": "Begriff", "en": "term, concept", "type": "noun", "article": "der", "plural": "Begriffe" },
+    { "de": "sachlich", "en": "matter-of-fact, objective", "type": "adj" },
+    { "de": "Unterschrift", "en": "signature", "type": "noun", "article": "die", "plural": "Unterschriften", "emoji": "✍️" },
+    { "de": "Aufenthaltstitel", "en": "residence permit", "type": "noun", "article": "der", "plural": "Aufenthaltstitel", "emoji": "🪪" }
+  ],
+  "dialogues": [
+    {
+      "title": "Im Bürgeramt",
+      "titleEn": "At the citizens' office",
+      "speakers": ["Sachbearbeiter", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Guten Tag. Was kann ich für Sie tun?", "en": "Good afternoon. What can I do for you?" },
+        { "speaker": 1, "de": "Guten Tag, ich möchte mich anmelden. Ich bin letzte Woche umgezogen.", "en": "Hello, I'd like to register. I moved last week." },
+        { "speaker": 0, "de": "Haben Sie Ihren Pass und die Wohnungsgeberbestätigung dabei?", "en": "Do you have your passport and the landlord's confirmation with you?" },
+        { "speaker": 1, "de": "Ja, hier sind beide Dokumente.", "en": "Yes, here are both documents." },
+        { "speaker": 0, "de": "Danke. Wohnen Sie allein in der Wohnung?", "en": "Thank you. Do you live alone in the flat?" },
+        { "speaker": 1, "de": "Ja, ich wohne allein.", "en": "Yes, I live alone." },
+        { "speaker": 0, "de": "Gut. Hier ist Ihre Meldebescheinigung. Bitte bewahren Sie sie gut auf.", "en": "Good. Here's your registration certificate. Please keep it safe." },
+        { "speaker": 1, "de": "Vielen Dank! Brauche ich sonst noch etwas?", "en": "Thank you very much! Do I need anything else?" },
+        { "speaker": 0, "de": "Nein, Ihre Steuer-ID bekommen Sie in ein paar Wochen per Post.", "en": "No, you'll get your tax ID by post in a few weeks." }
+      ]
+    },
+    {
+      "title": "Ein Brief vom Amt",
+      "titleEn": "A letter from the authorities",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Lena, kannst du mir helfen? Ich verstehe diesen Brief nicht.", "en": "Lena, can you help me? I don't understand this letter." },
+        { "speaker": 0, "de": "Zeig mal. Ah, das ist vom Finanzamt.", "en": "Let's see. Ah, it's from the tax office." },
+        { "speaker": 1, "de": "Ist das etwas Schlimmes?", "en": "Is it something bad?" },
+        { "speaker": 0, "de": "Nein, keine Sorge. Sie wollen nur eine Kopie von deinem Arbeitsvertrag.", "en": "No, don't worry. They just want a copy of your employment contract." },
+        { "speaker": 1, "de": "Puh! Bis wann muss ich das schicken?", "en": "Phew! By when do I have to send it?" },
+        { "speaker": 0, "de": "Hier steht: innerhalb von vier Wochen.", "en": "It says here: within four weeks." },
+        { "speaker": 1, "de": "Warum schreiben die das so kompliziert?", "en": "Why do they write it in such a complicated way?" },
+        { "speaker": 0, "de": "Das fragen wir Deutschen uns auch!", "en": "We Germans ask ourselves that too!" }
+      ]
+    },
+    {
+      "title": "Ein Konto eröffnen",
+      "titleEn": "Opening an account",
+      "speakers": ["Bankberaterin", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Guten Tag, ich möchte ein Girokonto eröffnen.", "en": "Hello, I'd like to open a current account." },
+        { "speaker": 0, "de": "Sehr gern. Haben Sie Ihren Pass und Ihre Meldebescheinigung dabei?", "en": "Certainly. Do you have your passport and registration certificate with you?" },
+        { "speaker": 1, "de": "Ja, beides. Kostet das Konto etwas?", "en": "Yes, both. Does the account cost anything?" },
+        { "speaker": 0, "de": "Fünf Euro im Monat, aber für unter Dreißigjährige ist es kostenlos.", "en": "Five euros a month, but it's free for under-thirties." },
+        { "speaker": 1, "de": "Bekomme ich auch eine Karte?", "en": "Do I get a card as well?" },
+        { "speaker": 0, "de": "Ja, die Karte kommt in etwa einer Woche per Post.", "en": "Yes, the card will arrive by post in about a week." },
+        { "speaker": 1, "de": "Prima. Wo muss ich unterschreiben?", "en": "Great. Where do I sign?" },
+        { "speaker": 0, "de": "Hier unten, bitte. Und hier noch einmal.", "en": "Down here, please. And here once more." }
+      ]
+    }
+  ]
+}

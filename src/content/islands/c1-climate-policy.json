@@ -1,0 +1,98 @@
+{
+  "id": "c1-climate-policy",
+  "level": "C1",
+  "topic": "Politics and environment",
+  "title": "Klimapolitik zwischen Anspruch und Wirklichkeit",
+  "titleEn": "Climate policy between ambition and reality",
+  "lines": [
+    { "de": "Dass der Klimawandel menschengemacht ist, wird in der Wissenschaft kaum noch bestritten.", "en": "That climate change is man-made is hardly disputed any more in science." },
+    { "de": "Umso erstaunlicher ist es, wie schleppend die Umsetzung konkreter Maßnahmen vorangeht.", "en": "All the more astonishing is how sluggishly concrete measures are being implemented." },
+    { "de": "Zwar haben sich nahezu alle Staaten auf ehrgeizige Klimaziele verständigt.", "en": "Admittedly, almost all countries have agreed on ambitious climate targets." },
+    { "de": "Doch zwischen Anspruch und Wirklichkeit klafft eine erhebliche Lücke.", "en": "But there's a considerable gap between ambition and reality." },
+    { "de": "Ein Grund dafür ist, dass Klimaschutz kurzfristig Kosten verursacht, während sich der Nutzen erst langfristig zeigt.", "en": "One reason is that climate protection causes costs in the short term, whereas the benefits only become apparent in the long term." },
+    { "de": "Politiker, die auf Wiederwahl angewiesen sind, scheuen daher oft unpopuläre Entscheidungen.", "en": "Politicians who depend on re-election therefore often shy away from unpopular decisions." },
+    { "de": "Hinzu kommt die berechtigte Sorge, dass die Lasten ungleich verteilt werden.", "en": "On top of that comes the justified concern that the burdens will be unequally distributed." },
+    { "de": "Ein steigender CO₂-Preis trifft Geringverdiener nämlich überproportional.", "en": "A rising carbon price hits low earners disproportionately." },
+    { "de": "Deshalb wird gefordert, die Einnahmen in Form eines Klimageldes an die Bürger zurückzuzahlen.", "en": "That's why there are calls to pay the revenue back to citizens in the form of a climate dividend." },
+    { "de": "Befürworter argumentieren, dass Klimaschutz nur mit gesellschaftlicher Akzeptanz gelingen kann.", "en": "Supporters argue that climate protection can only succeed with social acceptance." },
+    { "de": "Gegner halten dem entgegen, dass dadurch der Lenkungseffekt abgeschwächt werde.", "en": "Opponents counter that this would weaken the steering effect." },
+    { "de": "Unabhängig davon steht fest, dass der Ausbau erneuerbarer Energien beschleunigt werden muss.", "en": "Regardless of that, it's clear that the expansion of renewable energy must be accelerated." },
+    { "de": "Langwierige Genehmigungsverfahren erweisen sich dabei häufig als Bremse.", "en": "Lengthy approval procedures often prove to be a brake on this." },
+    { "de": "Nicht zuletzt ist Klimaschutz auch eine Frage der globalen Gerechtigkeit.", "en": "Last but not least, climate protection is also a question of global justice." },
+    { "de": "Die Länder, die am wenigsten zum Klimawandel beigetragen haben, leiden oft am stärksten unter seinen Folgen.", "en": "The countries that have contributed least to climate change often suffer most from its consequences." },
+    { "de": "Meines Erachtens können wir es uns schlichtweg nicht leisten, weiter abzuwarten.", "en": "In my estimation, we simply cannot afford to keep waiting." },
+    { "de": "Je länger wir zögern, desto teurer wird es – ökologisch wie ökonomisch.", "en": "The longer we hesitate, the more expensive it gets – ecologically and economically." },
+    { "de": "Welche klimapolitische Maßnahme halten Sie für die wirkungsvollste?", "en": "Which climate policy measure do you consider the most effective?" }
+  ],
+  "chunks": [
+    { "de": "Umso erstaunlicher ist es, …", "en": "All the more astonishing is …" },
+    { "de": "zwar …, doch …", "en": "admittedly …, but …" },
+    { "de": "auf … angewiesen sein", "en": "to depend on …" },
+    { "de": "dem entgegenhalten, dass …", "en": "to counter that …" },
+    { "de": "sich als … erweisen", "en": "to prove to be …" },
+    { "de": "Meines Erachtens …", "en": "In my estimation …" }
+  ],
+  "words": [
+    { "de": "menschengemacht", "en": "man-made", "type": "adj" },
+    { "de": "bestreiten", "en": "to dispute, to deny", "type": "verb" },
+    { "de": "schleppend", "en": "sluggish, slow", "type": "adj", "emoji": "🐌" },
+    { "de": "Umsetzung", "en": "implementation", "type": "noun", "article": "die", "plural": "Umsetzungen" },
+    { "de": "ehrgeizig", "en": "ambitious", "type": "adj", "emoji": "🎯" },
+    { "de": "Anspruch", "en": "ambition, claim, standard", "type": "noun", "article": "der", "plural": "Ansprüche" },
+    { "de": "erheblich", "en": "considerable", "type": "adj" },
+    { "de": "Lücke", "en": "gap", "type": "noun", "article": "die", "plural": "Lücken" },
+    { "de": "verursachen", "en": "to cause", "type": "verb" },
+    { "de": "scheuen", "en": "to shy away from", "type": "verb" },
+    { "de": "Last", "en": "burden, load", "type": "noun", "article": "die", "plural": "Lasten", "emoji": "🏋️" },
+    { "de": "Geringverdiener", "en": "low earner", "type": "noun", "article": "der", "plural": "Geringverdiener" },
+    { "de": "Befürworter", "en": "supporter, advocate", "type": "noun", "article": "der", "plural": "Befürworter", "emoji": "👍" },
+    { "de": "Akzeptanz", "en": "acceptance", "type": "noun", "article": "die", "plural": "–" },
+    { "de": "Ausbau", "en": "expansion", "type": "noun", "article": "der", "plural": "–", "emoji": "🏗️" },
+    { "de": "beschleunigen", "en": "to accelerate", "type": "verb", "emoji": "⏩" },
+    { "de": "langwierig", "en": "lengthy, protracted", "type": "adj" },
+    { "de": "Genehmigung", "en": "approval, permit", "type": "noun", "article": "die", "plural": "Genehmigungen", "emoji": "📋" },
+    { "de": "zögern", "en": "to hesitate", "type": "verb" }
+  ],
+  "dialogues": [
+    {
+      "title": "Das Windrad vor der Haustür",
+      "titleEn": "The wind turbine on your doorstep",
+      "speakers": ["Herr Albers", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ich bin ja für erneuerbare Energien, aber ein Windrad direkt neben unserem Dorf? Nein danke.", "en": "I'm all for renewable energy, but a wind turbine right next to our village? No thanks." },
+        { "speaker": 1, "de": "Ich verstehe Ihre Bedenken. Was stört Sie denn konkret?", "en": "I understand your concerns. What exactly bothers you?" },
+        { "speaker": 0, "de": "Der Lärm und dass es die Landschaft verschandelt.", "en": "The noise, and that it spoils the landscape." },
+        { "speaker": 1, "de": "Moderne Anlagen sind deutlich leiser als früher. Und das Dorf könnte finanziell beteiligt werden.", "en": "Modern turbines are much quieter than they used to be. And the village could get a financial share." },
+        { "speaker": 0, "de": "Inwiefern beteiligt?", "en": "A share in what way?" },
+        { "speaker": 1, "de": "Zum Beispiel durch günstigeren Strom oder Einnahmen für die Gemeindekasse.", "en": "For example through cheaper electricity or revenue for the municipal budget." },
+        { "speaker": 0, "de": "Hm, das würde die Sache in einem anderen Licht erscheinen lassen.", "en": "Hm, that would put things in a different light." }
+      ]
+    },
+    {
+      "title": "Klimageld",
+      "titleEn": "Climate dividend",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hast du die Debatte über das Klimageld verfolgt?", "en": "Have you been following the debate about the climate dividend?" },
+        { "speaker": 1, "de": "Ja. Ich halte es für sinnvoll, die Einnahmen aus dem CO₂-Preis zurückzuzahlen.", "en": "Yes. I think it makes sense to pay back the revenue from the carbon price." },
+        { "speaker": 0, "de": "Aber verliert der Preis dann nicht seine Wirkung?", "en": "But doesn't the price then lose its effect?" },
+        { "speaker": 1, "de": "Nicht unbedingt. Wer wenig CO₂ verursacht, profitiert unterm Strich sogar.", "en": "Not necessarily. Anyone who causes little CO₂ even comes out ahead on balance." },
+        { "speaker": 0, "de": "Das heißt, der Anreiz zum Sparen bleibt erhalten.", "en": "That means the incentive to save is preserved." },
+        { "speaker": 1, "de": "Genau. Und die Akzeptanz in der Bevölkerung wäre wahrscheinlich deutlich höher.", "en": "Exactly. And acceptance among the population would probably be much higher." }
+      ]
+    },
+    {
+      "title": "Ist es schon zu spät?",
+      "titleEn": "Is it too late already?",
+      "speakers": ["Tobias", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Manchmal habe ich das Gefühl, dass es ohnehin zu spät ist.", "en": "Sometimes I feel that it's too late anyway." },
+        { "speaker": 1, "de": "Diese Resignation kann ich nachvollziehen, aber sie ist gefährlich.", "en": "I can understand that resignation, but it's dangerous." },
+        { "speaker": 0, "de": "Warum gefährlich?", "en": "Why dangerous?" },
+        { "speaker": 1, "de": "Weil jedes Zehntelgrad zählt. Es geht nicht um alles oder nichts.", "en": "Because every tenth of a degree counts. It's not about all or nothing." },
+        { "speaker": 0, "de": "So habe ich das noch nicht betrachtet.", "en": "I hadn't looked at it that way." },
+        { "speaker": 1, "de": "Je früher wir handeln, desto mehr Schäden können wir verhindern.", "en": "The sooner we act, the more damage we can prevent." }
+      ]
+    }
+  ]
+}

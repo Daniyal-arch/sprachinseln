@@ -1,0 +1,100 @@
+{
+  "id": "b1-media",
+  "level": "B1",
+  "topic": "Media",
+  "title": "Smartphone und soziale Medien",
+  "titleEn": "Smartphones and social media",
+  "lines": [
+    { "de": "Ohne mein Smartphone kann ich mir meinen Alltag kaum vorstellen.", "en": "I can hardly imagine my everyday life without my smartphone." },
+    { "de": "Morgens lese ich als Erstes die Nachrichten.", "en": "In the morning, the first thing I do is read the news." },
+    { "de": "Mit meiner Familie halte ich über Videoanrufe Kontakt.", "en": "I keep in touch with my family through video calls." },
+    { "de": "Das Handy hilft mir auch beim Deutschlernen.", "en": "My phone also helps me learn German." },
+    { "de": "Ich benutze Apps, höre Podcasts und schaue Videos auf Deutsch.", "en": "I use apps, listen to podcasts and watch videos in German." },
+    { "de": "Allerdings verbringe ich manchmal zu viel Zeit am Bildschirm.", "en": "However, I sometimes spend too much time in front of the screen." },
+    { "de": "Besonders in den sozialen Medien vergeht die Zeit sehr schnell.", "en": "Time goes by very quickly on social media in particular." },
+    { "de": "Man scrollt und scrollt und plötzlich ist eine Stunde vorbei.", "en": "You scroll and scroll and suddenly an hour has gone by." },
+    { "de": "Deshalb habe ich mir ein Zeitlimit für bestimmte Apps eingerichtet.", "en": "That's why I've set a time limit for certain apps." },
+    { "de": "Abends lege ich das Handy eine Stunde vor dem Schlafen weg.", "en": "In the evening I put my phone away an hour before going to sleep." },
+    { "de": "Seitdem schlafe ich viel besser.", "en": "Since then I sleep much better." },
+    { "de": "Ein weiteres Problem sind Falschmeldungen im Internet.", "en": "Another problem is fake news on the internet." },
+    { "de": "Man sollte nicht alles glauben, was man online liest.", "en": "You shouldn't believe everything you read online." },
+    { "de": "Ich prüfe wichtige Informationen immer in mehreren Quellen.", "en": "I always check important information in several sources." },
+    { "de": "Auch beim Datenschutz bin ich vorsichtiger geworden.", "en": "I've also become more careful about data protection." },
+    { "de": "Ich teile keine privaten Fotos mehr öffentlich.", "en": "I no longer share private photos publicly." },
+    { "de": "Trotz allem finde ich, dass die Vorteile überwiegen.", "en": "Despite everything, I think the advantages outweigh the disadvantages." },
+    { "de": "Es kommt darauf an, wie man die Technik nutzt.", "en": "It depends on how you use the technology." },
+    { "de": "Wie viele Stunden am Tag verbringen Sie am Handy?", "en": "How many hours a day do you spend on your phone?" }
+  ],
+  "chunks": [
+    { "de": "Ich kann mir … kaum vorstellen.", "en": "I can hardly imagine …" },
+    { "de": "Kontakt halten", "en": "to keep in touch" },
+    { "de": "Zeit verbringen", "en": "to spend time" },
+    { "de": "seitdem", "en": "since then" },
+    { "de": "Die Vorteile überwiegen.", "en": "The advantages outweigh the disadvantages." },
+    { "de": "Es kommt darauf an, …", "en": "It depends on …" }
+  ],
+  "words": [
+    { "de": "Smartphone", "en": "smartphone", "type": "noun", "article": "das", "plural": "Smartphones", "emoji": "📱" },
+    { "de": "Handy", "en": "mobile phone", "type": "noun", "article": "das", "plural": "Handys", "emoji": "📱" },
+    { "de": "Nachrichten", "en": "news; messages (plural)", "type": "noun", "article": "die", "plural": "–", "emoji": "📰" },
+    { "de": "Alltag", "en": "everyday life", "type": "noun", "article": "der", "plural": "–" },
+    { "de": "benutzen", "en": "to use", "type": "verb" },
+    { "de": "Bildschirm", "en": "screen", "type": "noun", "article": "der", "plural": "Bildschirme", "emoji": "🖥️" },
+    { "de": "soziale Medien", "en": "social media (plural)", "type": "phrase", "emoji": "💬" },
+    { "de": "plötzlich", "en": "suddenly", "type": "adv", "emoji": "⚡" },
+    { "de": "einrichten", "en": "to set up", "type": "verb", "emoji": "⚙️" },
+    { "de": "Falschmeldung", "en": "false report, fake news", "type": "noun", "article": "die", "plural": "Falschmeldungen", "emoji": "🚫" },
+    { "de": "Quelle", "en": "source", "type": "noun", "article": "die", "plural": "Quellen" },
+    { "de": "prüfen", "en": "to check", "type": "verb", "emoji": "🔍" },
+    { "de": "Datenschutz", "en": "data protection, privacy", "type": "noun", "article": "der", "plural": "–", "emoji": "🔐" },
+    { "de": "vorsichtig", "en": "careful", "type": "adj", "emoji": "⚠️" },
+    { "de": "teilen", "en": "to share", "type": "verb", "emoji": "🔗" },
+    { "de": "öffentlich", "en": "public, publicly", "type": "adj" },
+    { "de": "Vorteil", "en": "advantage", "type": "noun", "article": "der", "plural": "Vorteile", "emoji": "👍" },
+    { "de": "Nachteil", "en": "disadvantage", "type": "noun", "article": "der", "plural": "Nachteile", "emoji": "👎" }
+  ],
+  "dialogues": [
+    {
+      "title": "Digital Detox",
+      "titleEn": "Digital detox",
+      "speakers": ["Sophie", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ich mache diese Woche eine digitale Pause. Keine sozialen Medien!", "en": "I'm taking a digital break this week. No social media!" },
+        { "speaker": 1, "de": "Wow, eine ganze Woche? Das könnte ich nicht.", "en": "Wow, a whole week? I couldn't do that." },
+        { "speaker": 0, "de": "Ich habe gemerkt, dass ich jeden Tag drei Stunden am Handy verbringe.", "en": "I noticed that I spend three hours a day on my phone." },
+        { "speaker": 1, "de": "Drei Stunden? Das ist wirklich viel.", "en": "Three hours? That's really a lot." },
+        { "speaker": 0, "de": "Eben. Ich möchte die Zeit lieber für Bücher und Sport nutzen.", "en": "Exactly. I'd rather use the time for books and sport." },
+        { "speaker": 1, "de": "Vielleicht richte ich mir wenigstens ein Zeitlimit ein.", "en": "Maybe I'll at least set myself a time limit." },
+        { "speaker": 0, "de": "Das ist ein guter Anfang!", "en": "That's a good start!" }
+      ]
+    },
+    {
+      "title": "Stimmt das wirklich?",
+      "titleEn": "Is that really true?",
+      "speakers": ["Jonas", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hast du gelesen? Ab nächstem Jahr soll Fahrradfahren in der Stadt verboten werden!", "en": "Have you read it? Cycling in the city is supposedly going to be banned from next year!" },
+        { "speaker": 1, "de": "Wirklich? Wo hast du das gelesen?", "en": "Really? Where did you read that?" },
+        { "speaker": 0, "de": "Ein Freund hat es in einer Gruppe geteilt.", "en": "A friend shared it in a group." },
+        { "speaker": 1, "de": "Hmm, das klingt komisch. Lass uns das mal prüfen.", "en": "Hmm, that sounds odd. Let's check it." },
+        { "speaker": 0, "de": "Stimmt, auf der Seite der Stadt steht nichts davon.", "en": "True, there's nothing about it on the city's website." },
+        { "speaker": 1, "de": "Siehst du? Das ist bestimmt eine Falschmeldung.", "en": "You see? That's definitely fake news." },
+        { "speaker": 0, "de": "Du hast recht. Ich sollte nicht alles glauben, was ich online lese.", "en": "You're right. I shouldn't believe everything I read online." }
+      ]
+    },
+    {
+      "title": "Deutsch mit Podcasts",
+      "titleEn": "German with podcasts",
+      "speakers": ["Frau Weber", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Daniyal, Ihr Hörverstehen ist viel besser geworden. Wie haben Sie das gemacht?", "en": "Daniyal, your listening comprehension has improved a lot. How did you do it?" },
+        { "speaker": 1, "de": "Ich höre jeden Tag Podcasts auf Deutsch, meistens im Bus.", "en": "I listen to podcasts in German every day, mostly on the bus." },
+        { "speaker": 0, "de": "Welche Podcasts empfehlen Sie?", "en": "Which podcasts do you recommend?" },
+        { "speaker": 1, "de": "Am Anfang welche mit langsamen Nachrichten, jetzt auch normale Sendungen.", "en": "At first ones with slow news, now normal programmes too." },
+        { "speaker": 0, "de": "Und verstehen Sie alles?", "en": "And do you understand everything?" },
+        { "speaker": 1, "de": "Nicht alles, aber das ist nicht schlimm. Ich verstehe jeden Tag ein bisschen mehr.", "en": "Not everything, but that's fine. I understand a little more every day." },
+        { "speaker": 0, "de": "Genau so funktioniert es. Weiter so!", "en": "That's exactly how it works. Keep it up!" }
+      ]
+    }
+  ]
+}

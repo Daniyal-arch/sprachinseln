@@ -1,0 +1,102 @@
+{
+  "id": "a2-exchange",
+  "level": "A2",
+  "topic": "Shopping",
+  "title": "Etwas umtauschen",
+  "titleEn": "Exchanging something",
+  "lines": [
+    { "de": "Letzte Woche habe ich online eine Jacke bestellt.", "en": "Last week I ordered a jacket online." },
+    { "de": "Als das Paket kam, habe ich sie sofort anprobiert.", "en": "When the parcel came, I tried it on straight away." },
+    { "de": "Leider war sie zu klein.", "en": "Unfortunately it was too small." },
+    { "de": "Außerdem hatte sie eine andere Farbe als auf dem Foto.", "en": "It was also a different colour from the photo." },
+    { "de": "Deshalb wollte ich sie zurückschicken.", "en": "So I wanted to send it back." },
+    { "de": "Auf der Webseite stand, dass man vierzehn Tage Zeit hat.", "en": "The website said you have fourteen days." },
+    { "de": "Ich habe das Rücksendeformular ausgefüllt.", "en": "I filled in the returns form." },
+    { "de": "Dann habe ich das Paket zur Post gebracht.", "en": "Then I took the parcel to the post office." },
+    { "de": "Die Rücksendung war kostenlos.", "en": "Returning it was free." },
+    { "de": "Gestern war ich auch in einem Geschäft in der Stadt.", "en": "Yesterday I was also in a shop in town." },
+    { "de": "Ich wollte eine Hose umtauschen.", "en": "I wanted to exchange a pair of trousers." },
+    { "de": "Die Verkäuferin war sehr freundlich.", "en": "The shop assistant was very friendly." },
+    { "de": "Sie hat gefragt, ob ich den Kassenbon dabeihabe.", "en": "She asked whether I had the receipt with me." },
+    { "de": "Zum Glück hatte ich ihn noch.", "en": "Luckily I still had it." },
+    { "de": "Ich habe die Hose eine Nummer größer bekommen.", "en": "I got the trousers one size bigger." },
+    { "de": "Diesmal passt sie perfekt.", "en": "This time they fit perfectly." },
+    { "de": "Ab jetzt probiere ich alles im Laden an.", "en": "From now on I'll try everything on in the shop." }
+  ],
+  "chunks": [
+    { "de": "etwas anprobieren", "en": "to try something on" },
+    { "de": "etwas umtauschen / zurückschicken", "en": "to exchange / to send something back" },
+    { "de": "Sie ist zu klein / zu eng / zu weit.", "en": "It's too small / too tight / too loose." },
+    { "de": "eine Nummer größer / kleiner", "en": "one size bigger / smaller" },
+    { "de": "Als …, habe ich …", "en": "When … (in the past), I …" },
+    { "de": "ab jetzt", "en": "from now on" }
+  ],
+  "words": [
+    { "de": "Paket", "en": "parcel, package", "type": "noun", "article": "das", "plural": "Pakete", "emoji": "📦" },
+    { "de": "anprobieren", "en": "to try on", "type": "verb", "emoji": "👕" },
+    { "de": "umtauschen", "en": "to exchange", "type": "verb", "emoji": "🔄" },
+    { "de": "zurückschicken", "en": "to send back", "type": "verb", "emoji": "↩️" },
+    { "de": "Größe", "en": "size", "type": "noun", "article": "die", "plural": "Größen", "emoji": "📏" },
+    { "de": "Farbe", "en": "colour", "type": "noun", "article": "die", "plural": "Farben", "emoji": "🎨" },
+    { "de": "Hose", "en": "trousers, pants", "type": "noun", "article": "die", "plural": "Hosen", "emoji": "👖" },
+    { "de": "Geschäft", "en": "shop; business", "type": "noun", "article": "das", "plural": "Geschäfte", "emoji": "🏬" },
+    { "de": "Verkäuferin", "en": "shop assistant (female)", "type": "noun", "article": "die", "plural": "Verkäuferinnen", "emoji": "🛍️" },
+    { "de": "Kassenbon", "en": "receipt", "type": "noun", "article": "der", "plural": "Kassenbons", "emoji": "🧾" },
+    { "de": "kostenlos", "en": "free (of charge)", "type": "adj", "emoji": "🆓" },
+    { "de": "ausfüllen", "en": "to fill in (a form)", "type": "verb", "emoji": "📝" },
+    { "de": "Formular", "en": "form", "type": "noun", "article": "das", "plural": "Formulare", "emoji": "📄" },
+    { "de": "Umkleidekabine", "en": "changing room", "type": "noun", "article": "die", "plural": "Umkleidekabinen", "emoji": "🚪" },
+    { "de": "eng", "en": "tight, narrow", "type": "adj" },
+    { "de": "Laden", "en": "shop, store", "type": "noun", "article": "der", "plural": "Läden", "emoji": "🏪" },
+    { "de": "Rabatt", "en": "discount", "type": "noun", "article": "der", "plural": "Rabatte", "emoji": "🏷️" },
+    { "de": "gefallen", "en": "to please (es gefällt mir = I like it)", "type": "verb", "emoji": "👍" }
+  ],
+  "dialogues": [
+    {
+      "title": "Im Geschäft",
+      "titleEn": "In the shop",
+      "speakers": ["Verkäuferin", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Guten Tag, ich möchte diese Hose umtauschen.", "en": "Hello, I'd like to exchange these trousers." },
+        { "speaker": 0, "de": "Was ist denn das Problem?", "en": "What's the problem?" },
+        { "speaker": 1, "de": "Sie ist zu eng. Haben Sie sie eine Nummer größer?", "en": "They're too tight. Do you have them one size bigger?" },
+        { "speaker": 0, "de": "Haben Sie den Kassenbon dabei?", "en": "Do you have the receipt with you?" },
+        { "speaker": 1, "de": "Ja, hier, bitte.", "en": "Yes, here you are." },
+        { "speaker": 0, "de": "Danke. Welche Größe brauchen Sie?", "en": "Thank you. What size do you need?" },
+        { "speaker": 1, "de": "Größe M, bitte.", "en": "Size M, please." },
+        { "speaker": 0, "de": "Hier ist sie. Die Umkleidekabine ist dort hinten.", "en": "Here you are. The changing room is back there." },
+        { "speaker": 1, "de": "Perfekt, die passt!", "en": "Perfect, they fit!" }
+      ]
+    },
+    {
+      "title": "Wo ist mein Geld?",
+      "titleEn": "Where's my money?",
+      "speakers": ["Kundenservice", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Kundenservice, mein Name ist Peters. Wie kann ich helfen?", "en": "Customer service, my name is Peters. How can I help?" },
+        { "speaker": 1, "de": "Ich habe eine Jacke zurückgeschickt, aber noch kein Geld bekommen.", "en": "I sent a jacket back but haven't received any money yet." },
+        { "speaker": 0, "de": "Wann haben Sie das Paket geschickt?", "en": "When did you send the parcel?" },
+        { "speaker": 1, "de": "Vor zehn Tagen.", "en": "Ten days ago." },
+        { "speaker": 0, "de": "Einen Moment … Ja, das Paket ist angekommen. Sie bekommen das Geld in drei Tagen.", "en": "One moment … Yes, the parcel has arrived. You'll get the money within three days." },
+        { "speaker": 1, "de": "Super, vielen Dank!", "en": "Great, thank you very much!" },
+        { "speaker": 0, "de": "Gern geschehen. Kann ich sonst noch etwas für Sie tun?", "en": "You're welcome. Is there anything else I can do for you?" },
+        { "speaker": 1, "de": "Nein, das war alles. Auf Wiederhören!", "en": "No, that's all. Goodbye!" }
+      ]
+    },
+    {
+      "title": "Einkaufen mit Sophie",
+      "titleEn": "Shopping with Sophie",
+      "speakers": ["Sophie", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Wie findest du die Jacke?", "en": "What do you think of the jacket?" },
+        { "speaker": 1, "de": "Die Farbe steht dir gut!", "en": "The colour suits you!" },
+        { "speaker": 0, "de": "Danke! Aber ist sie nicht zu weit?", "en": "Thanks! But isn't it too loose?" },
+        { "speaker": 1, "de": "Nein, sie passt gut. Was kostet sie?", "en": "No, it fits well. How much is it?" },
+        { "speaker": 0, "de": "Neunundvierzig Euro, aber heute gibt es zwanzig Prozent Rabatt.", "en": "Forty-nine euros, but there's twenty percent off today." },
+        { "speaker": 1, "de": "Dann kauf sie doch!", "en": "Then buy it!" },
+        { "speaker": 0, "de": "Und wenn sie mir zu Hause nicht mehr gefällt?", "en": "And what if I don't like it any more at home?" },
+        { "speaker": 1, "de": "Dann kannst du sie umtauschen. Frag einfach an der Kasse.", "en": "Then you can exchange it. Just ask at the till." }
+      ]
+    }
+  ]
+}

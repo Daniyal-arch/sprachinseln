@@ -1,0 +1,100 @@
+{
+  "id": "a2-flat-search",
+  "level": "A2",
+  "topic": "Housing",
+  "title": "Wohnungssuche",
+  "titleEn": "Looking for a flat",
+  "lines": [
+    { "de": "Ich suche gerade eine neue Wohnung.", "en": "I'm looking for a new flat at the moment." },
+    { "de": "Meine jetzige Wohnung ist zu klein und zu laut.", "en": "My current flat is too small and too noisy." },
+    { "de": "Ich hätte gern zwei Zimmer mit Balkon.", "en": "I'd like two rooms with a balcony." },
+    { "de": "Die Warmmiete sollte nicht mehr als achthundert Euro kosten.", "en": "The rent including heating shouldn't be more than eight hundred euros." },
+    { "de": "Jeden Tag schaue ich mir Anzeigen im Internet an.", "en": "Every day I look at adverts online." },
+    { "de": "Leider suchen sehr viele Leute eine Wohnung.", "en": "Unfortunately a lot of people are looking for a flat." },
+    { "de": "Gestern hatte ich eine Besichtigung.", "en": "Yesterday I had a viewing." },
+    { "de": "Die Wohnung war hell und lag in einer ruhigen Straße.", "en": "The flat was bright and in a quiet street." },
+    { "de": "Aber es waren über zwanzig Leute da.", "en": "But there were over twenty people there." },
+    { "de": "Der Vermieter wollte viele Unterlagen sehen.", "en": "The landlord wanted to see lots of documents." },
+    { "de": "Zum Beispiel meinen Arbeitsvertrag und eine Schufa-Auskunft.", "en": "For example my employment contract and a credit report." },
+    { "de": "Ich habe ihm alles per E-Mail geschickt.", "en": "I sent him everything by email." },
+    { "de": "Jetzt warte ich auf eine Antwort.", "en": "Now I'm waiting for an answer." },
+    { "de": "Die Kaution beträgt drei Monatsmieten.", "en": "The deposit is three months' rent." },
+    { "de": "Das ist viel Geld, aber in Deutschland normal.", "en": "That's a lot of money, but normal in Germany." },
+    { "de": "Ich drücke mir selbst die Daumen!", "en": "I'm keeping my fingers crossed!" },
+    { "de": "Wenn ich die Wohnung bekomme, mache ich eine Party.", "en": "If I get the flat, I'll throw a party." }
+  ],
+  "chunks": [
+    { "de": "Ich hätte gern …", "en": "I'd like …" },
+    { "de": "nicht mehr als …", "en": "not more than …" },
+    { "de": "sich … anschauen", "en": "to have a look at …" },
+    { "de": "auf eine Antwort warten", "en": "to wait for an answer" },
+    { "de": "(jemandem) die Daumen drücken", "en": "to keep your fingers crossed (for someone)" },
+    { "de": "Wenn ich …, mache ich …", "en": "If I …, I'll …" }
+  ],
+  "words": [
+    { "de": "Anzeige", "en": "advert, ad", "type": "noun", "article": "die", "plural": "Anzeigen", "emoji": "📰" },
+    { "de": "Besichtigung", "en": "viewing", "type": "noun", "article": "die", "plural": "Besichtigungen", "emoji": "👀" },
+    { "de": "Vermieter", "en": "landlord", "type": "noun", "article": "der", "plural": "Vermieter", "emoji": "🔑" },
+    { "de": "Kaution", "en": "deposit", "type": "noun", "article": "die", "plural": "Kautionen", "emoji": "💰" },
+    { "de": "Warmmiete", "en": "rent including heating and bills", "type": "noun", "article": "die", "plural": "Warmmieten" },
+    { "de": "Nebenkosten", "en": "additional costs (plural)", "type": "noun", "article": "die", "plural": "–" },
+    { "de": "Unterlagen", "en": "documents, papers (plural)", "type": "noun", "article": "die", "plural": "–", "emoji": "📁" },
+    { "de": "Vertrag", "en": "contract", "type": "noun", "article": "der", "plural": "Verträge", "emoji": "📃" },
+    { "de": "laut", "en": "loud, noisy", "type": "adj", "emoji": "🔊" },
+    { "de": "Umzug", "en": "move (house)", "type": "noun", "article": "der", "plural": "Umzüge", "emoji": "📦" },
+    { "de": "umziehen", "en": "to move (house)", "type": "verb", "emoji": "🚚" },
+    { "de": "Quadratmeter", "en": "square metre", "type": "noun", "article": "der", "plural": "Quadratmeter", "emoji": "📐" },
+    { "de": "Nachbar", "en": "neighbour", "type": "noun", "article": "der", "plural": "Nachbarn", "emoji": "🏘️" },
+    { "de": "Daumen drücken", "en": "to keep your fingers crossed", "type": "phrase", "emoji": "🤞" },
+    { "de": "besichtigen", "en": "to view, to visit (a place)", "type": "verb", "emoji": "👀" },
+    { "de": "Glückwunsch", "en": "congratulations", "type": "noun", "article": "der", "plural": "Glückwünsche", "emoji": "🥳" }
+  ],
+  "dialogues": [
+    {
+      "title": "Anruf wegen der Anzeige",
+      "titleEn": "Calling about the advert",
+      "speakers": ["Frau Hoffmann", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Guten Tag, ich rufe wegen der Wohnungsanzeige an.", "en": "Hello, I'm calling about the flat advert." },
+        { "speaker": 0, "de": "Ja, die Zweizimmerwohnung in der Lindenstraße.", "en": "Yes, the two-room flat in Lindenstraße." },
+        { "speaker": 1, "de": "Genau. Ist die Wohnung noch frei?", "en": "Exactly. Is the flat still available?" },
+        { "speaker": 0, "de": "Ja. Wie viele Personen sind Sie?", "en": "Yes. How many people are you?" },
+        { "speaker": 1, "de": "Nur ich. Wie hoch sind die Nebenkosten?", "en": "Just me. How much are the additional costs?" },
+        { "speaker": 0, "de": "Etwa hundertfünfzig Euro im Monat.", "en": "About a hundred and fifty euros a month." },
+        { "speaker": 1, "de": "Kann ich die Wohnung besichtigen?", "en": "Can I view the flat?" },
+        { "speaker": 0, "de": "Am Donnerstag um achtzehn Uhr gibt es eine Besichtigung.", "en": "There's a viewing on Thursday at six pm." },
+        { "speaker": 1, "de": "Prima, da komme ich gern.", "en": "Great, I'll be there." }
+      ]
+    },
+    {
+      "title": "Bei der Besichtigung",
+      "titleEn": "At the viewing",
+      "speakers": ["Vermieter", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hier ist das Wohnzimmer. Es hat fünfundzwanzig Quadratmeter.", "en": "This is the living room. It's twenty-five square metres." },
+        { "speaker": 1, "de": "Schön hell! Und wohin geht der Balkon?", "en": "Nice and bright! And which way does the balcony face?" },
+        { "speaker": 0, "de": "Nach Süden. Sie haben also viel Sonne.", "en": "South. So you get lots of sun." },
+        { "speaker": 1, "de": "Bleibt die Küche in der Wohnung?", "en": "Does the kitchen stay in the flat?" },
+        { "speaker": 0, "de": "Ja, die Einbauküche bleibt hier.", "en": "Yes, the fitted kitchen stays." },
+        { "speaker": 1, "de": "Ab wann ist die Wohnung frei?", "en": "From when is the flat available?" },
+        { "speaker": 0, "de": "Ab dem ersten März.", "en": "From the first of March." },
+        { "speaker": 1, "de": "Ich bin sehr interessiert. Was brauchen Sie von mir?", "en": "I'm very interested. What do you need from me?" },
+        { "speaker": 0, "de": "Bitte schicken Sie mir Ihre Unterlagen per E-Mail.", "en": "Please send me your documents by email." }
+      ]
+    },
+    {
+      "title": "Gute Nachrichten",
+      "titleEn": "Good news",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Lena, ich habe die Wohnung bekommen!", "en": "Lena, I got the flat!" },
+        { "speaker": 0, "de": "Wirklich? Herzlichen Glückwunsch!", "en": "Really? Congratulations!" },
+        { "speaker": 1, "de": "Danke! Ich kann es noch gar nicht glauben.", "en": "Thanks! I still can't believe it." },
+        { "speaker": 0, "de": "Wann ziehst du um?", "en": "When are you moving?" },
+        { "speaker": 1, "de": "Anfang März. Hilfst du mir beim Umzug?", "en": "At the beginning of March. Will you help me move?" },
+        { "speaker": 0, "de": "Klar! Ich bringe auch meinen Bruder mit. Er hat ein Auto.", "en": "Of course! I'll bring my brother too. He has a car." },
+        { "speaker": 1, "de": "Super, und danach mache ich eine Party!", "en": "Great, and afterwards I'll throw a party!" }
+      ]
+    }
+  ]
+}

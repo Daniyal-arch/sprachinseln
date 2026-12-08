@@ -1,0 +1,97 @@
+{
+  "id": "c1-language-identity",
+  "level": "C1",
+  "topic": "Language and identity",
+  "title": "Sprache und Identität",
+  "titleEn": "Language and identity",
+  "lines": [
+    { "de": "Eine Sprache zu lernen bedeutet weit mehr, als Vokabeln und Grammatikregeln zu beherrschen.", "en": "Learning a language means far more than mastering vocabulary and grammar rules." },
+    { "de": "Mit jeder neuen Sprache eröffnet sich gewissermaßen ein neuer Blick auf die Welt.", "en": "With every new language a new view of the world opens up, so to speak." },
+    { "de": "Manche Wörter lassen sich kaum übersetzen, weil sie tief in der Kultur verwurzelt sind.", "en": "Some words can hardly be translated because they are deeply rooted in the culture." },
+    { "de": "Man denke nur an Begriffe wie „Feierabend“ oder „Gemütlichkeit“.", "en": "Just think of terms like “Feierabend” or “Gemütlichkeit”." },
+    { "de": "Wer solche Wörter verinnerlicht, versteht zugleich etwas über die Mentalität der Menschen.", "en": "Anyone who internalises such words simultaneously understands something about people's mentality." },
+    { "de": "Ich habe den Eindruck, dass sich meine Persönlichkeit je nach Sprache leicht verändert.", "en": "I have the impression that my personality changes slightly depending on the language." },
+    { "de": "Auf Deutsch formuliere ich präziser und bisweilen auch direkter.", "en": "In German I express myself more precisely and at times more directly." },
+    { "de": "In meiner Muttersprache hingegen bin ich spontaner und emotionaler.", "en": "In my mother tongue, on the other hand, I'm more spontaneous and emotional." },
+    { "de": "Sprachwissenschaftler streiten seit Langem darüber, inwiefern Sprache unser Denken prägt.", "en": "Linguists have long argued about the extent to which language shapes our thinking." },
+    { "de": "Unbestritten ist jedoch, dass Sprache ein zentraler Bestandteil unserer Identität ist.", "en": "What is undisputed, however, is that language is a central part of our identity." },
+    { "de": "Mit der Mehrsprachigkeit geht allerdings auch eine gewisse Zerrissenheit einher.", "en": "Multilingualism does, however, come with a certain inner conflict." },
+    { "de": "Mitunter fehlen mir in beiden Sprachen die passenden Worte.", "en": "At times I lack the right words in both languages." },
+    { "de": "Dann ertappe ich mich dabei, wie ich beide Sprachen miteinander vermische.", "en": "Then I catch myself mixing the two languages together." },
+    { "de": "Früher habe ich das als Defizit betrachtet.", "en": "I used to regard that as a deficit." },
+    { "de": "Inzwischen sehe ich darin eher einen Ausdruck meiner vielschichtigen Identität.", "en": "Now I see it more as an expression of my multi-layered identity." },
+    { "de": "Ein Akzent ist schließlich kein Makel, sondern ein Zeichen dafür, dass man mehrere Welten kennt.", "en": "After all, an accent isn't a flaw but a sign that you know several worlds." },
+    { "de": "Je tiefer ich in die deutsche Sprache eintauche, desto mehr schätze ich auch meine eigene.", "en": "The deeper I immerse myself in German, the more I appreciate my own language too." },
+    { "de": "Inwiefern hat das Erlernen einer Fremdsprache Ihr Denken verändert?", "en": "To what extent has learning a foreign language changed your thinking?" }
+  ],
+  "chunks": [
+    { "de": "weit mehr, als …", "en": "far more than …" },
+    { "de": "gewissermaßen", "en": "so to speak, to a certain extent" },
+    { "de": "Man denke nur an …", "en": "Just think of …" },
+    { "de": "je nach …", "en": "depending on …" },
+    { "de": "inwiefern", "en": "to what extent" },
+    { "de": "mit etwas einhergehen", "en": "to go hand in hand with something" }
+  ],
+  "words": [
+    { "de": "beherrschen", "en": "to master; to control", "type": "verb" },
+    { "de": "verwurzelt", "en": "rooted", "type": "adj", "emoji": "🌳" },
+    { "de": "verinnerlichen", "en": "to internalise", "type": "verb" },
+    { "de": "Mentalität", "en": "mentality", "type": "noun", "article": "die", "plural": "Mentalitäten" },
+    { "de": "Eindruck", "en": "impression", "type": "noun", "article": "der", "plural": "Eindrücke" },
+    { "de": "Persönlichkeit", "en": "personality", "type": "noun", "article": "die", "plural": "Persönlichkeiten", "emoji": "🎭" },
+    { "de": "präzise", "en": "precise", "type": "adj", "emoji": "🎯" },
+    { "de": "bisweilen", "en": "at times, occasionally", "type": "adv" },
+    { "de": "Muttersprache", "en": "mother tongue", "type": "noun", "article": "die", "plural": "Muttersprachen", "emoji": "🗣️" },
+    { "de": "hingegen", "en": "on the other hand, however", "type": "adv" },
+    { "de": "prägen", "en": "to shape, to influence", "type": "verb" },
+    { "de": "unbestritten", "en": "undisputed", "type": "adj" },
+    { "de": "Bestandteil", "en": "component, part", "type": "noun", "article": "der", "plural": "Bestandteile", "emoji": "🧩" },
+    { "de": "Mehrsprachigkeit", "en": "multilingualism", "type": "noun", "article": "die", "plural": "–", "emoji": "🌐" },
+    { "de": "Zerrissenheit", "en": "inner conflict, being torn", "type": "noun", "article": "die", "plural": "–" },
+    { "de": "mitunter", "en": "sometimes, now and then", "type": "adv" },
+    { "de": "vielschichtig", "en": "multi-layered, complex", "type": "adj" },
+    { "de": "Makel", "en": "flaw, blemish", "type": "noun", "article": "der", "plural": "Makel" },
+    { "de": "eintauchen", "en": "to immerse, to dive in", "type": "verb", "emoji": "🤿" }
+  ],
+  "dialogues": [
+    {
+      "title": "Ein anderer Mensch auf Deutsch?",
+      "titleEn": "A different person in German?",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Mir ist aufgefallen, dass du auf Deutsch viel sachlicher klingst als auf Englisch.", "en": "I've noticed that you sound much more matter-of-fact in German than in English." },
+        { "speaker": 1, "de": "Das höre ich öfter. Ich habe tatsächlich das Gefühl, je nach Sprache ein bisschen anders zu sein.", "en": "I hear that quite often. I actually feel like I'm a bit different depending on the language." },
+        { "speaker": 0, "de": "Woran liegt das deiner Meinung nach?", "en": "Why do you think that is?" },
+        { "speaker": 1, "de": "Vermutlich daran, dass ich Deutsch vor allem im beruflichen Kontext gelernt habe.", "en": "Probably because I learned German mainly in a professional context." },
+        { "speaker": 0, "de": "Das leuchtet ein. Deine Witze funktionieren auf Deutsch auch noch nicht ganz.", "en": "That makes sense. Your jokes don't quite work in German yet, either." },
+        { "speaker": 1, "de": "Humor ist die Königsdisziplin! Daran arbeite ich noch.", "en": "Humour is the ultimate challenge! I'm still working on it." }
+      ]
+    },
+    {
+      "title": "Unübersetzbare Wörter",
+      "titleEn": "Untranslatable words",
+      "speakers": ["Paul", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Welches deutsche Wort findest du am schönsten?", "en": "Which German word do you find the most beautiful?" },
+        { "speaker": 1, "de": "„Fernweh“. Im Englischen gibt es kein Wort, das genau dasselbe ausdrückt.", "en": "“Fernweh”. In English there's no word that expresses exactly the same thing." },
+        { "speaker": 0, "de": "Und gibt es in deiner Muttersprache auch so ein Wort?", "en": "And is there a word like that in your mother tongue too?" },
+        { "speaker": 1, "de": "Ja, mehrere. Aber sie zu erklären, würde einen ganzen Abend dauern.", "en": "Yes, several. But explaining them would take a whole evening." },
+        { "speaker": 0, "de": "Dann machen wir das beim nächsten Treffen. Ich bin neugierig.", "en": "Then let's do that at our next meeting. I'm curious." },
+        { "speaker": 1, "de": "Abgemacht. Sprache ist eben mehr als nur Kommunikation.", "en": "Deal. Language is simply more than just communication." }
+      ]
+    },
+    {
+      "title": "Der Akzent",
+      "titleEn": "The accent",
+      "speakers": ["Kollege", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Manchmal ärgere ich mich über meinen Akzent. Man hört sofort, dass ich kein Muttersprachler bin.", "en": "Sometimes my accent annoys me. You can tell immediately that I'm not a native speaker." },
+        { "speaker": 0, "de": "Ehrlich gesagt finde ich deinen Akzent sympathisch.", "en": "Honestly, I find your accent likeable." },
+        { "speaker": 1, "de": "Wirklich? Ich habe immer befürchtet, dass man mich deshalb weniger ernst nimmt.", "en": "Really? I always feared that people would take me less seriously because of it." },
+        { "speaker": 0, "de": "Im Gegenteil. Er zeigt doch, dass du mehrere Sprachen beherrschst.", "en": "On the contrary. It shows that you've mastered several languages." },
+        { "speaker": 1, "de": "So habe ich das noch nie betrachtet.", "en": "I've never looked at it that way." },
+        { "speaker": 0, "de": "Entscheidend ist, dass man dich versteht – und das tut jeder.", "en": "What matters is that people understand you – and everyone does." }
+      ]
+    }
+  ]
+}

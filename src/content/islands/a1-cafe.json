@@ -1,0 +1,101 @@
+{
+  "id": "a1-cafe",
+  "level": "A1",
+  "topic": "Food and drink",
+  "title": "Im Café",
+  "titleEn": "At the café",
+  "lines": [
+    { "de": "Am Wochenende gehe ich gern ins Café.", "en": "At the weekend I like going to the café." },
+    { "de": "Guten Tag! Ist hier noch frei?", "en": "Hello! Is this seat free?" },
+    { "de": "Ich hätte gern die Karte, bitte.", "en": "I'd like the menu, please." },
+    { "de": "Ich nehme einen Kaffee.", "en": "I'll have a coffee." },
+    { "de": "Mit Milch, aber ohne Zucker.", "en": "With milk, but without sugar." },
+    { "de": "Haben Sie auch Kuchen?", "en": "Do you have cake too?" },
+    { "de": "Dann hätte ich gern ein Stück Apfelkuchen.", "en": "Then I'd like a piece of apple cake." },
+    { "de": "Und ein Glas Wasser, bitte.", "en": "And a glass of water, please." },
+    { "de": "Nicht zum Mitnehmen, ich bleibe hier.", "en": "Not to take away, I'm staying here." },
+    { "de": "Der Kuchen schmeckt sehr gut!", "en": "The cake tastes very good!" },
+    { "de": "Entschuldigung, die Rechnung, bitte.", "en": "Excuse me, the bill, please." },
+    { "de": "Was macht das zusammen?", "en": "How much is that altogether?" },
+    { "de": "Kann ich mit Karte zahlen?", "en": "Can I pay by card?" },
+    { "de": "Machen Sie zehn Euro, bitte.", "en": "Make it ten euros, please." },
+    { "de": "Danke, schönen Tag noch!", "en": "Thanks, have a nice day!" }
+  ],
+  "chunks": [
+    { "de": "Ich hätte gern …", "en": "I'd like …" },
+    { "de": "Ist hier noch frei?", "en": "Is this seat free?" },
+    { "de": "zum Mitnehmen", "en": "to take away" },
+    { "de": "Was macht das zusammen?", "en": "How much is that altogether?" },
+    { "de": "die Karte", "en": "the menu – or – the (bank) card" },
+    { "de": "Machen Sie … Euro.", "en": "Make it … euros (to give a tip)." }
+  ],
+  "words": [
+    { "de": "Café", "en": "café", "type": "noun", "article": "das", "plural": "Cafés", "emoji": "☕" },
+    { "de": "Kaffee", "en": "coffee", "type": "noun", "article": "der", "plural": "Kaffees", "emoji": "☕" },
+    { "de": "Milch", "en": "milk", "type": "noun", "article": "die", "plural": "–", "emoji": "🥛" },
+    { "de": "Zucker", "en": "sugar", "type": "noun", "article": "der", "plural": "–", "emoji": "🍬" },
+    { "de": "Kuchen", "en": "cake", "type": "noun", "article": "der", "plural": "Kuchen", "emoji": "🍰" },
+    { "de": "Apfel", "en": "apple", "type": "noun", "article": "der", "plural": "Äpfel", "emoji": "🍎" },
+    { "de": "Glas", "en": "glass", "type": "noun", "article": "das", "plural": "Gläser", "emoji": "🥃" },
+    { "de": "Wasser", "en": "water", "type": "noun", "article": "das", "plural": "–", "emoji": "💧" },
+    { "de": "Rechnung", "en": "bill, invoice", "type": "noun", "article": "die", "plural": "Rechnungen", "emoji": "🧾" },
+    { "de": "Karte", "en": "menu; card", "type": "noun", "article": "die", "plural": "Karten", "emoji": "💳" },
+    { "de": "zahlen", "en": "to pay", "type": "verb", "emoji": "💶" },
+    { "de": "schmecken", "en": "to taste", "type": "verb", "emoji": "😋" },
+    { "de": "nehmen", "en": "to take; to have (food)", "type": "verb", "emoji": "✋" },
+    { "de": "frei", "en": "free, available", "type": "adj", "emoji": "🪑" },
+    { "de": "Stück", "en": "piece", "type": "noun", "article": "das", "plural": "Stücke", "emoji": "🍰" },
+    { "de": "Euro", "en": "euro", "type": "noun", "article": "der", "plural": "Euro", "emoji": "💶" },
+    { "de": "Sahne", "en": "cream", "type": "noun", "article": "die", "plural": "–" }
+  ],
+  "dialogues": [
+    {
+      "title": "Bestellen",
+      "titleEn": "Ordering",
+      "speakers": ["Kellnerin", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hallo! Was darf ich Ihnen bringen?", "en": "Hello! What can I bring you?" },
+        { "speaker": 1, "de": "Ich hätte gern einen Cappuccino, bitte.", "en": "I'd like a cappuccino, please." },
+        { "speaker": 0, "de": "Gern. Möchten Sie auch etwas essen?", "en": "Sure. Would you like something to eat as well?" },
+        { "speaker": 1, "de": "Was für Kuchen haben Sie heute?", "en": "What kinds of cake do you have today?" },
+        { "speaker": 0, "de": "Apfelkuchen und Käsekuchen.", "en": "Apple cake and cheesecake." },
+        { "speaker": 1, "de": "Dann nehme ich ein Stück Käsekuchen.", "en": "Then I'll have a piece of cheesecake." },
+        { "speaker": 0, "de": "Mit Sahne?", "en": "With cream?" },
+        { "speaker": 1, "de": "Nein, danke. Ohne Sahne.", "en": "No, thanks. Without cream." },
+        { "speaker": 0, "de": "Kommt sofort!", "en": "Coming right up!" }
+      ]
+    },
+    {
+      "title": "Bezahlen",
+      "titleEn": "Paying",
+      "speakers": ["Kellner", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Entschuldigung, ich möchte bitte zahlen.", "en": "Excuse me, I'd like to pay, please." },
+        { "speaker": 0, "de": "Zusammen oder getrennt?", "en": "Together or separately?" },
+        { "speaker": 1, "de": "Zusammen, bitte.", "en": "Together, please." },
+        { "speaker": 0, "de": "Das macht acht Euro sechzig.", "en": "That's eight euros sixty." },
+        { "speaker": 1, "de": "Kann ich mit Karte zahlen?", "en": "Can I pay by card?" },
+        { "speaker": 0, "de": "Leider nur bar.", "en": "Unfortunately cash only." },
+        { "speaker": 1, "de": "Kein Problem. Hier sind zehn Euro. Machen Sie neun.", "en": "No problem. Here's ten euros. Make it nine." },
+        { "speaker": 0, "de": "Danke schön! Ein Euro zurück.", "en": "Thank you! One euro back." },
+        { "speaker": 1, "de": "Danke, schönen Tag noch!", "en": "Thanks, have a nice day!" }
+      ]
+    },
+    {
+      "title": "Treffen im Café",
+      "titleEn": "Meeting at the café",
+      "speakers": ["Anna", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hallo Daniyal! Ist hier noch frei?", "en": "Hi Daniyal! Is this seat free?" },
+        { "speaker": 1, "de": "Hallo Anna! Ja, setz dich!", "en": "Hi Anna! Yes, sit down!" },
+        { "speaker": 0, "de": "Was trinkst du?", "en": "What are you drinking?" },
+        { "speaker": 1, "de": "Einen Kaffee mit Milch. Er schmeckt sehr gut.", "en": "A coffee with milk. It tastes very good." },
+        { "speaker": 0, "de": "Dann nehme ich auch einen.", "en": "Then I'll have one too." },
+        { "speaker": 1, "de": "Möchtest du auch Kuchen? Der Apfelkuchen ist super.", "en": "Would you like some cake too? The apple cake is great." },
+        { "speaker": 0, "de": "Nein, danke. Ich esse gerade keinen Zucker.", "en": "No, thanks. I'm not eating sugar at the moment." },
+        { "speaker": 1, "de": "Dann vielleicht ein Glas Wasser?", "en": "Then maybe a glass of water?" },
+        { "speaker": 0, "de": "Ja, gern!", "en": "Yes, please!" }
+      ]
+    }
+  ]
+}

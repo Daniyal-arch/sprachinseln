@@ -1,0 +1,97 @@
+{
+  "id": "c1-presentation",
+  "level": "C1",
+  "topic": "Presenting",
+  "title": "Eine Präsentation halten",
+  "titleEn": "Giving a presentation",
+  "lines": [
+    { "de": "Sehr geehrte Damen und Herren, ich freue mich, Ihnen heute unser neues Projekt vorstellen zu dürfen.", "en": "Ladies and gentlemen, I'm pleased to be able to present our new project to you today." },
+    { "de": "Zunächst gebe ich Ihnen einen kurzen Überblick über die Ausgangslage.", "en": "First I'll give you a brief overview of the initial situation." },
+    { "de": "Anschließend gehe ich auf die wichtigsten Ergebnisse unserer Analyse ein.", "en": "After that I'll go into the most important results of our analysis." },
+    { "de": "Zum Schluss möchte ich Ihnen unsere Empfehlungen präsentieren.", "en": "Finally I'd like to present our recommendations to you." },
+    { "de": "Fragen beantworte ich gern im Anschluss an den Vortrag.", "en": "I'll be happy to answer questions after the talk." },
+    { "de": "Beginnen wir mit der Ausgangssituation.", "en": "Let's begin with the starting situation." },
+    { "de": "Wie Sie dieser Grafik entnehmen können, ist die Nachfrage in den letzten drei Jahren kontinuierlich gestiegen.", "en": "As you can see from this chart, demand has risen steadily over the past three years." },
+    { "de": "Besonders auffällig ist der deutliche Anstieg im vergangenen Quartal.", "en": "Particularly striking is the significant increase in the last quarter." },
+    { "de": "Dies ist in erster Linie auf die neue Marketingstrategie zurückzuführen.", "en": "This is primarily attributable to the new marketing strategy." },
+    { "de": "Damit komme ich zum zweiten Punkt.", "en": "That brings me to my second point." },
+    { "de": "Unsere Analyse hat gezeigt, dass zwei Faktoren ausschlaggebend sind: Preis und Service.", "en": "Our analysis has shown that two factors are decisive: price and service." },
+    { "de": "Ich möchte an dieser Stelle betonen, dass vor allem der Service unterschätzt wird.", "en": "I'd like to emphasise at this point that the service in particular is underestimated." },
+    { "de": "Lassen Sie mich das an einem Beispiel verdeutlichen.", "en": "Let me illustrate this with an example." },
+    { "de": "Kunden, die innerhalb von 24 Stunden eine Antwort erhalten, bleiben uns doppelt so häufig treu.", "en": "Customers who receive an answer within 24 hours stay loyal to us twice as often." },
+    { "de": "Daraus ergibt sich unsere zentrale Empfehlung: Wir sollten gezielt in den Kundenservice investieren.", "en": "This leads to our central recommendation: we should invest specifically in customer service." },
+    { "de": "Fassen wir zusammen: Die Nachfrage wächst, und mit einem besseren Service können wir sie langfristig sichern.", "en": "To sum up: demand is growing, and with better service we can secure it in the long term." },
+    { "de": "Vielen Dank für Ihre Aufmerksamkeit.", "en": "Thank you very much for your attention." },
+    { "de": "Ich bin gespannt auf Ihre Fragen und Anmerkungen.", "en": "I look forward to your questions and comments." }
+  ],
+  "chunks": [
+    { "de": "Zunächst … Anschließend … Zum Schluss …", "en": "First … After that … Finally …" },
+    { "de": "Wie Sie dieser Grafik entnehmen können, …", "en": "As you can see from this chart, …" },
+    { "de": "auf … zurückzuführen sein", "en": "to be attributable to …" },
+    { "de": "Damit komme ich zu …", "en": "That brings me to …" },
+    { "de": "Lassen Sie mich das an einem Beispiel verdeutlichen.", "en": "Let me illustrate this with an example." },
+    { "de": "Fassen wir zusammen: …", "en": "To sum up: …" }
+  ],
+  "words": [
+    { "de": "Präsentation", "en": "presentation", "type": "noun", "article": "die", "plural": "Präsentationen", "emoji": "📊" },
+    { "de": "Überblick", "en": "overview", "type": "noun", "article": "der", "plural": "Überblicke", "emoji": "🔭" },
+    { "de": "Ausgangslage", "en": "initial situation", "type": "noun", "article": "die", "plural": "Ausgangslagen" },
+    { "de": "Ergebnis", "en": "result", "type": "noun", "article": "das", "plural": "Ergebnisse", "emoji": "📋" },
+    { "de": "Empfehlung", "en": "recommendation", "type": "noun", "article": "die", "plural": "Empfehlungen", "emoji": "👉" },
+    { "de": "Vortrag", "en": "talk, lecture", "type": "noun", "article": "der", "plural": "Vorträge", "emoji": "🎤" },
+    { "de": "Grafik", "en": "chart, graphic", "type": "noun", "article": "die", "plural": "Grafiken", "emoji": "📈" },
+    { "de": "entnehmen", "en": "to gather (from), to take (from)", "type": "verb" },
+    { "de": "Nachfrage", "en": "demand", "type": "noun", "article": "die", "plural": "Nachfragen" },
+    { "de": "auffällig", "en": "striking, noticeable", "type": "adj" },
+    { "de": "Anstieg", "en": "increase, rise", "type": "noun", "article": "der", "plural": "Anstiege", "emoji": "📈" },
+    { "de": "Quartal", "en": "quarter (of a year)", "type": "noun", "article": "das", "plural": "Quartale" },
+    { "de": "ausschlaggebend", "en": "decisive", "type": "adj" },
+    { "de": "betonen", "en": "to emphasise", "type": "verb" },
+    { "de": "verdeutlichen", "en": "to illustrate, to make clear", "type": "verb" },
+    { "de": "gezielt", "en": "targeted, specifically", "type": "adj", "emoji": "🎯" },
+    { "de": "Aufmerksamkeit", "en": "attention", "type": "noun", "article": "die", "plural": "–", "emoji": "👀" },
+    { "de": "Anmerkung", "en": "comment, remark", "type": "noun", "article": "die", "plural": "Anmerkungen", "emoji": "💬" }
+  ],
+  "dialogues": [
+    {
+      "title": "Fragen nach dem Vortrag",
+      "titleEn": "Questions after the talk",
+      "speakers": ["Zuhörerin", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Vielen Dank für den spannenden Vortrag. Ich hätte eine Frage zur Grafik auf Folie fünf.", "en": "Thank you for the fascinating talk. I have a question about the chart on slide five." },
+        { "speaker": 1, "de": "Sehr gern. Was genau möchten Sie wissen?", "en": "Certainly. What exactly would you like to know?" },
+        { "speaker": 0, "de": "Haben Sie bei dem Anstieg auch saisonale Schwankungen berücksichtigt?", "en": "Did you take seasonal fluctuations into account with the increase?" },
+        { "speaker": 1, "de": "Das ist ein berechtigter Einwand. Ja, die Zahlen sind saisonbereinigt.", "en": "That's a valid point. Yes, the figures are seasonally adjusted." },
+        { "speaker": 0, "de": "Und wie hoch wären die Kosten für den zusätzlichen Service?", "en": "And how high would the costs for the additional service be?" },
+        { "speaker": 1, "de": "Das kann ich Ihnen im Moment nicht genau beziffern. Ich reiche die Zahlen aber gern nach.", "en": "I can't give you an exact figure at the moment. But I'll gladly send the figures on afterwards." }
+      ]
+    },
+    {
+      "title": "Generalprobe",
+      "titleEn": "Dress rehearsal",
+      "speakers": ["Kollegin", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Kannst du dir meine Präsentation einmal anhören? Ich bin ziemlich nervös.", "en": "Could you listen to my presentation once? I'm pretty nervous." },
+        { "speaker": 0, "de": "Klar. Wie lange darfst du sprechen?", "en": "Sure. How long are you allowed to speak?" },
+        { "speaker": 1, "de": "Fünfzehn Minuten, inklusive Fragen.", "en": "Fifteen minutes, including questions." },
+        { "speaker": 0, "de": "Dann würde ich den Teil zur Analyse kürzen. Er ist etwas zu detailliert.", "en": "Then I'd shorten the analysis part. It's a bit too detailed." },
+        { "speaker": 1, "de": "Gute Idee. Und wie war mein Einstieg?", "en": "Good idea. And how was my opening?" },
+        { "speaker": 0, "de": "Solide, aber du könntest mit einer überraschenden Zahl beginnen, um die Leute abzuholen.", "en": "Solid, but you could start with a surprising figure to grab people's attention." },
+        { "speaker": 1, "de": "Das probiere ich aus. Danke für das ehrliche Feedback!", "en": "I'll try that. Thanks for the honest feedback!" }
+      ]
+    },
+    {
+      "title": "Technische Probleme",
+      "titleEn": "Technical problems",
+      "speakers": ["Moderator", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Entschuldigen Sie bitte, der Beamer scheint nicht zu funktionieren.", "en": "Excuse me, the projector doesn't seem to be working." },
+        { "speaker": 0, "de": "Einen Moment, ich hole sofort jemanden von der Technik.", "en": "One moment, I'll get someone from technical support straight away." },
+        { "speaker": 1, "de": "In der Zwischenzeit kann ich ja schon mit der Einleitung beginnen.", "en": "In the meantime I can start with the introduction." },
+        { "speaker": 0, "de": "Sehr gern, das ist eine gute Lösung.", "en": "By all means, that's a good solution." },
+        { "speaker": 1, "de": "Meine Damen und Herren, manchmal muss man eben improvisieren können.", "en": "Ladies and gentlemen, sometimes you simply have to be able to improvise." },
+        { "speaker": 0, "de": "So, die Technik läuft wieder. Bitte fahren Sie fort.", "en": "There, the technology is working again. Please continue." }
+      ]
+    }
+  ]
+}

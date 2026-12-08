@@ -1,0 +1,102 @@
+{
+  "id": "a1-family",
+  "level": "A1",
+  "topic": "Family",
+  "title": "Meine Familie",
+  "titleEn": "My family",
+  "lines": [
+    { "de": "Ich möchte Ihnen meine Familie vorstellen.", "en": "I'd like to introduce my family to you." },
+    { "de": "Meine Familie wohnt nicht hier.", "en": "My family doesn't live here." },
+    { "de": "Ich vermisse sie oft.", "en": "I often miss them." },
+    { "de": "Mein Vater ist sehr ruhig.", "en": "My father is very calm." },
+    { "de": "Meine Mutter ist lustig und spricht viel.", "en": "My mother is funny and talks a lot." },
+    { "de": "Ich habe einen Bruder und eine Schwester.", "en": "I have a brother and a sister." },
+    { "de": "Mein Bruder ist älter als ich.", "en": "My brother is older than me." },
+    { "de": "Er ist verheiratet und hat zwei Kinder.", "en": "He's married and has two children." },
+    { "de": "Meine Schwester ist jünger.", "en": "My sister is younger." },
+    { "de": "Sie studiert noch.", "en": "She's still at university." },
+    { "de": "Meine Großeltern sind schon alt.", "en": "My grandparents are quite old now." },
+    { "de": "Aber sie sind noch fit.", "en": "But they're still fit." },
+    { "de": "Wir telefonieren jeden Sonntag.", "en": "We talk on the phone every Sunday." },
+    { "de": "Manchmal machen wir einen Videoanruf.", "en": "Sometimes we make a video call." },
+    { "de": "Dann sehe ich alle zusammen.", "en": "Then I see everyone together." },
+    { "de": "Familie ist mir sehr wichtig.", "en": "Family is very important to me." },
+    { "de": "Haben Sie auch Geschwister?", "en": "Do you have brothers and sisters too?" }
+  ],
+  "chunks": [
+    { "de": "Ich möchte Ihnen … vorstellen.", "en": "I'd like to introduce … to you." },
+    { "de": "älter / jünger als ich", "en": "older / younger than me" },
+    { "de": "Ich vermisse …", "en": "I miss …" },
+    { "de": "… ist mir wichtig.", "en": "… is important to me." },
+    { "de": "Haben Sie Geschwister?", "en": "Do you have siblings?" }
+  ],
+  "words": [
+    { "de": "Familie", "en": "family", "type": "noun", "article": "die", "plural": "Familien", "emoji": "👨‍👩‍👧" },
+    { "de": "Vater", "en": "father", "type": "noun", "article": "der", "plural": "Väter", "emoji": "👨" },
+    { "de": "Mutter", "en": "mother", "type": "noun", "article": "die", "plural": "Mütter", "emoji": "👩" },
+    { "de": "Bruder", "en": "brother", "type": "noun", "article": "der", "plural": "Brüder", "emoji": "👦" },
+    { "de": "Schwester", "en": "sister", "type": "noun", "article": "die", "plural": "Schwestern", "emoji": "👧" },
+    { "de": "Eltern", "en": "parents (plural only)", "type": "noun", "article": "die", "plural": "–", "emoji": "👪" },
+    { "de": "Großeltern", "en": "grandparents (plural only)", "type": "noun", "article": "die", "plural": "–", "emoji": "👴" },
+    { "de": "Geschwister", "en": "siblings (plural only)", "type": "noun", "article": "die", "plural": "–" },
+    { "de": "Kind", "en": "child", "type": "noun", "article": "das", "plural": "Kinder", "emoji": "🧒" },
+    { "de": "Sohn", "en": "son", "type": "noun", "article": "der", "plural": "Söhne" },
+    { "de": "Tochter", "en": "daughter", "type": "noun", "article": "die", "plural": "Töchter" },
+    { "de": "verheiratet", "en": "married", "type": "adj", "emoji": "💍" },
+    { "de": "vermissen", "en": "to miss (someone)", "type": "verb", "emoji": "💔" },
+    { "de": "telefonieren", "en": "to talk on the phone", "type": "verb", "emoji": "📞" },
+    { "de": "wichtig", "en": "important", "type": "adj", "emoji": "❗" },
+    { "de": "lustig", "en": "funny", "type": "adj", "emoji": "😄" },
+    { "de": "ruhig", "en": "calm, quiet", "type": "adj", "emoji": "😌" },
+    { "de": "Foto", "en": "photo", "type": "noun", "article": "das", "plural": "Fotos", "emoji": "📷" }
+  ],
+  "dialogues": [
+    {
+      "title": "Fotos zeigen",
+      "titleEn": "Showing photos",
+      "speakers": ["Anna", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Wer ist das auf dem Foto?", "en": "Who's that in the photo?" },
+        { "speaker": 1, "de": "Das ist meine Familie.", "en": "That's my family." },
+        { "speaker": 0, "de": "Und der Mann hier? Ist das dein Vater?", "en": "And the man here? Is that your father?" },
+        { "speaker": 1, "de": "Ja, genau. Und das ist meine Mutter.", "en": "Yes, exactly. And that's my mother." },
+        { "speaker": 0, "de": "Sie sieht sehr nett aus.", "en": "She looks very nice." },
+        { "speaker": 1, "de": "Ja, sie ist sehr lustig.", "en": "Yes, she's very funny." },
+        { "speaker": 0, "de": "Hast du Geschwister?", "en": "Do you have siblings?" },
+        { "speaker": 1, "de": "Ja, einen Bruder und eine Schwester.", "en": "Yes, a brother and a sister." },
+        { "speaker": 0, "de": "Vermisst du sie?", "en": "Do you miss them?" },
+        { "speaker": 1, "de": "Ja, sehr. Aber wir telefonieren oft.", "en": "Yes, a lot. But we talk on the phone often." }
+      ]
+    },
+    {
+      "title": "Eine große Familie",
+      "titleEn": "A big family",
+      "speakers": ["Herr Novak", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Herr Novak, haben Sie Kinder?", "en": "Mr Novak, do you have children?" },
+        { "speaker": 0, "de": "Ja, ich habe drei Kinder: zwei Töchter und einen Sohn.", "en": "Yes, I have three children: two daughters and a son." },
+        { "speaker": 1, "de": "Wie alt sind sie?", "en": "How old are they?" },
+        { "speaker": 0, "de": "Zehn, acht und fünf Jahre alt.", "en": "Ten, eight and five years old." },
+        { "speaker": 1, "de": "Dann ist bei Ihnen immer viel los!", "en": "Then there's always a lot going on at your place!" },
+        { "speaker": 0, "de": "Oh ja! Es ist laut, aber schön.", "en": "Oh yes! It's loud, but lovely." },
+        { "speaker": 1, "de": "Und wohnen Ihre Eltern auch hier?", "en": "And do your parents live here too?" },
+        { "speaker": 0, "de": "Ja, nur zehn Minuten entfernt. Das ist sehr praktisch.", "en": "Yes, only ten minutes away. That's very practical." }
+      ]
+    },
+    {
+      "title": "Besuch bei den Großeltern",
+      "titleEn": "Visiting the grandparents",
+      "speakers": ["Mia", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Am Wochenende besuche ich meine Großeltern.", "en": "At the weekend I'm visiting my grandparents." },
+        { "speaker": 1, "de": "Wo wohnen sie?", "en": "Where do they live?" },
+        { "speaker": 0, "de": "In einem kleinen Dorf bei München.", "en": "In a small village near Munich." },
+        { "speaker": 1, "de": "Wie alt sind sie?", "en": "How old are they?" },
+        { "speaker": 0, "de": "Mein Opa ist achtzig und meine Oma ist achtundsiebzig.", "en": "My grandpa is eighty and my grandma is seventy-eight." },
+        { "speaker": 1, "de": "Und sie sind noch fit?", "en": "And they're still fit?" },
+        { "speaker": 0, "de": "Ja! Mein Opa fährt noch jeden Tag Fahrrad.", "en": "Yes! My grandpa still rides his bike every day." },
+        { "speaker": 1, "de": "Toll! Grüß sie von mir!", "en": "Great! Say hello to them from me!" }
+      ]
+    }
+  ]
+}

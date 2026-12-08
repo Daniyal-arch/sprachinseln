@@ -1,0 +1,104 @@
+{
+  "id": "a2-holiday",
+  "level": "A2",
+  "topic": "Travel",
+  "title": "Mein letzter Urlaub",
+  "titleEn": "My last holiday",
+  "lines": [
+    { "de": "Letzten Sommer habe ich Urlaub am Meer gemacht.", "en": "Last summer I went on holiday by the sea." },
+    { "de": "Ich bin mit zwei Freunden nach Italien gefahren.", "en": "I went to Italy with two friends." },
+    { "de": "Wir sind mit dem Zug gefahren, weil das umweltfreundlicher ist.", "en": "We went by train because it's more environmentally friendly." },
+    { "de": "Die Fahrt hat zwölf Stunden gedauert.", "en": "The journey took twelve hours." },
+    { "de": "Wir haben in einer kleinen Pension gewohnt.", "en": "We stayed in a small guesthouse." },
+    { "de": "Das Zimmer war einfach, aber sauber.", "en": "The room was simple but clean." },
+    { "de": "Vom Balkon konnten wir das Meer sehen.", "en": "We could see the sea from the balcony." },
+    { "de": "Jeden Morgen sind wir schwimmen gegangen.", "en": "Every morning we went swimming." },
+    { "de": "Das Wasser war warm und ganz klar.", "en": "The water was warm and completely clear." },
+    { "de": "Mittags haben wir Pizza und Pasta gegessen.", "en": "At lunchtime we ate pizza and pasta." },
+    { "de": "Einmal haben wir eine Bootstour gemacht.", "en": "Once we went on a boat trip." },
+    { "de": "Leider habe ich einen Sonnenbrand bekommen.", "en": "Unfortunately I got sunburnt." },
+    { "de": "Ich habe meine Sonnencreme in der Pension vergessen.", "en": "I had left my sun cream at the guesthouse." },
+    { "de": "Abends sind wir durch die Altstadt spaziert.", "en": "In the evenings we strolled through the old town." },
+    { "de": "Ich habe viele Fotos gemacht.", "en": "I took lots of photos." },
+    { "de": "Die Leute waren sehr freundlich.", "en": "The people were very friendly." },
+    { "de": "Der Urlaub war viel zu kurz.", "en": "The holiday was much too short." },
+    { "de": "Nächstes Jahr möchte ich wieder hinfahren.", "en": "Next year I'd like to go back there." }
+  ],
+  "chunks": [
+    { "de": "Urlaub machen", "en": "to go on holiday" },
+    { "de": "mit dem Zug / Auto / Flugzeug", "en": "by train / car / plane" },
+    { "de": "Die Fahrt hat … gedauert.", "en": "The journey took …" },
+    { "de": "Ich habe … vergessen.", "en": "I forgot …" },
+    { "de": "viel zu kurz", "en": "much too short" },
+    { "de": "Ich möchte wieder hinfahren.", "en": "I'd like to go back there." }
+  ],
+  "words": [
+    { "de": "Urlaub", "en": "holiday, vacation", "type": "noun", "article": "der", "plural": "Urlaube", "emoji": "🏖️" },
+    { "de": "Meer", "en": "sea", "type": "noun", "article": "das", "plural": "Meere", "emoji": "🌊" },
+    { "de": "Zug", "en": "train", "type": "noun", "article": "der", "plural": "Züge", "emoji": "🚆" },
+    { "de": "Pension", "en": "guesthouse", "type": "noun", "article": "die", "plural": "Pensionen", "emoji": "🏡" },
+    { "de": "Hotel", "en": "hotel", "type": "noun", "article": "das", "plural": "Hotels", "emoji": "🏨" },
+    { "de": "sauber", "en": "clean", "type": "adj", "emoji": "🧼" },
+    { "de": "schwimmen", "en": "to swim", "type": "verb", "emoji": "🏊" },
+    { "de": "Boot", "en": "boat", "type": "noun", "article": "das", "plural": "Boote", "emoji": "🚤" },
+    { "de": "Sonnenbrand", "en": "sunburn", "type": "noun", "article": "der", "plural": "Sonnenbrände" },
+    { "de": "Sonnencreme", "en": "sun cream", "type": "noun", "article": "die", "plural": "Sonnencremes", "emoji": "🧴" },
+    { "de": "vergessen", "en": "to forget", "type": "verb", "emoji": "🤦" },
+    { "de": "Altstadt", "en": "old town", "type": "noun", "article": "die", "plural": "Altstädte", "emoji": "🏛️" },
+    { "de": "spazieren gehen", "en": "to go for a walk", "type": "verb", "emoji": "🚶" },
+    { "de": "freundlich", "en": "friendly", "type": "adj", "emoji": "😊" },
+    { "de": "kurz", "en": "short", "type": "adj" },
+    { "de": "umweltfreundlich", "en": "environmentally friendly", "type": "adj", "emoji": "♻️" },
+    { "de": "dauern", "en": "to last, to take (time)", "type": "verb", "emoji": "⏳" },
+    { "de": "Handtuch", "en": "towel", "type": "noun", "article": "das", "plural": "Handtücher" },
+    { "de": "Berg", "en": "mountain", "type": "noun", "article": "der", "plural": "Berge", "emoji": "⛰️" },
+    { "de": "wandern", "en": "to hike", "type": "verb", "emoji": "🥾" }
+  ],
+  "dialogues": [
+    {
+      "title": "Urlaubsfotos",
+      "titleEn": "Holiday photos",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Du bist so braun! Warst du im Urlaub?", "en": "You're so tanned! Have you been on holiday?" },
+        { "speaker": 1, "de": "Ja, zwei Wochen in Italien am Meer.", "en": "Yes, two weeks in Italy by the sea." },
+        { "speaker": 0, "de": "Wie schön! Bist du geflogen?", "en": "How lovely! Did you fly?" },
+        { "speaker": 1, "de": "Nein, wir sind mit dem Zug gefahren.", "en": "No, we went by train." },
+        { "speaker": 0, "de": "Wie lange hat das gedauert?", "en": "How long did that take?" },
+        { "speaker": 1, "de": "Zwölf Stunden, aber es war gemütlich.", "en": "Twelve hours, but it was comfortable." },
+        { "speaker": 0, "de": "Zeig mal die Fotos!", "en": "Show me the photos!" },
+        { "speaker": 1, "de": "Hier, das ist der Blick vom Balkon.", "en": "Here, this is the view from the balcony." },
+        { "speaker": 0, "de": "Wow, das Wasser ist ja ganz klar!", "en": "Wow, the water is completely clear!" }
+      ]
+    },
+    {
+      "title": "Ein Problem im Hotel",
+      "titleEn": "A problem at the hotel",
+      "speakers": ["Rezeption", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Entschuldigung, in meinem Zimmer funktioniert die Dusche nicht.", "en": "Excuse me, the shower in my room isn't working." },
+        { "speaker": 0, "de": "Oh, das tut mir leid. Welche Zimmernummer haben Sie?", "en": "Oh, I'm sorry. What's your room number?" },
+        { "speaker": 1, "de": "Zimmer zwölf.", "en": "Room twelve." },
+        { "speaker": 0, "de": "Ich schicke sofort jemanden.", "en": "I'll send someone straight away." },
+        { "speaker": 1, "de": "Danke. Und kann ich noch ein Handtuch bekommen?", "en": "Thanks. And could I have another towel?" },
+        { "speaker": 0, "de": "Natürlich. Brauchen Sie sonst noch etwas?", "en": "Of course. Do you need anything else?" },
+        { "speaker": 1, "de": "Nein, das ist alles. Vielen Dank!", "en": "No, that's all. Thank you very much!" }
+      ]
+    },
+    {
+      "title": "Meer oder Berge?",
+      "titleEn": "Sea or mountains?",
+      "speakers": ["Tobias", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Wohin fährst du nächstes Jahr in den Urlaub?", "en": "Where are you going on holiday next year?" },
+        { "speaker": 1, "de": "Ich möchte wieder ans Meer. Und du?", "en": "I'd like to go to the sea again. And you?" },
+        { "speaker": 0, "de": "Ich fahre lieber in die Berge.", "en": "I prefer going to the mountains." },
+        { "speaker": 1, "de": "Warum?", "en": "Why?" },
+        { "speaker": 0, "de": "Am Strand ist es mir zu heiß. In den Bergen kann ich wandern.", "en": "The beach is too hot for me. In the mountains I can go hiking." },
+        { "speaker": 1, "de": "Das stimmt. Aber ich schwimme so gern!", "en": "That's true. But I love swimming so much!" },
+        { "speaker": 0, "de": "Wir könnten an einen See in den Alpen fahren!", "en": "We could go to a lake in the Alps!" },
+        { "speaker": 1, "de": "Gute Idee! Da gibt es beides.", "en": "Good idea! You get both there." }
+      ]
+    }
+  ]
+}

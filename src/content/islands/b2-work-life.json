@@ -1,0 +1,102 @@
+{
+  "id": "b2-work-life",
+  "level": "B2",
+  "topic": "Work and life",
+  "title": "Work-Life-Balance",
+  "titleEn": "Work-life balance",
+  "lines": [
+    { "de": "In den letzten Jahren wird immer häufiger über Work-Life-Balance gesprochen.", "en": "In recent years, people have been talking more and more about work-life balance." },
+    { "de": "Gemeint ist ein gesundes Gleichgewicht zwischen Beruf und Privatleben.", "en": "What's meant is a healthy balance between work and private life." },
+    { "de": "Ich selbst habe lange Zeit fast nur für meine Arbeit gelebt.", "en": "For a long time I myself lived almost only for my work." },
+    { "de": "Ich habe regelmäßig Überstunden gemacht und auch am Wochenende E-Mails beantwortet.", "en": "I regularly worked overtime and answered emails at weekends too." },
+    { "de": "Irgendwann habe ich gemerkt, dass ich ständig erschöpft war.", "en": "At some point I noticed that I was constantly exhausted." },
+    { "de": "Ich konnte mich schlecht konzentrieren und war oft gereizt.", "en": "I found it hard to concentrate and was often irritable." },
+    { "de": "Das war für mich ein Warnsignal, das ich ernst nehmen musste.", "en": "For me that was a warning sign that I had to take seriously." },
+    { "de": "Seitdem setze ich mir klare Grenzen.", "en": "Since then I've been setting myself clear boundaries." },
+    { "de": "Nach Feierabend schalte ich das Diensthandy aus.", "en": "After work I switch off my work phone." },
+    { "de": "Außerdem plane ich feste Zeiten für Sport und Freunde ein.", "en": "I also schedule fixed times for sport and friends." },
+    { "de": "Anfangs hatte ich ein schlechtes Gewissen, wenn ich pünktlich nach Hause gegangen bin.", "en": "At first I had a guilty conscience when I went home on time." },
+    { "de": "Mittlerweile weiß ich jedoch, dass ich dadurch sogar produktiver bin.", "en": "By now, however, I know that it actually makes me more productive." },
+    { "de": "Allerdings hängt vieles auch vom Arbeitgeber ab.", "en": "However, a lot also depends on the employer." },
+    { "de": "Flexible Arbeitszeiten und Homeoffice können sehr hilfreich sein.", "en": "Flexible working hours and working from home can be very helpful." },
+    { "de": "Andererseits verschwimmt dadurch manchmal die Grenze zwischen Arbeit und Freizeit.", "en": "On the other hand, this sometimes blurs the line between work and free time." },
+    { "de": "Meiner Meinung nach ist es eine Frage der Selbstdisziplin.", "en": "In my opinion it's a question of self-discipline." },
+    { "de": "Niemand sollte seine Gesundheit für seine Karriere opfern.", "en": "Nobody should sacrifice their health for their career." },
+    { "de": "Letztendlich arbeiten wir, um zu leben – und nicht umgekehrt.", "en": "Ultimately, we work to live – and not the other way round." },
+    { "de": "Wie gelingt es Ihnen, Beruf und Privatleben in Einklang zu bringen?", "en": "How do you manage to reconcile work and private life?" }
+  ],
+  "chunks": [
+    { "de": "Gemeint ist …", "en": "What's meant is …" },
+    { "de": "etwas ernst nehmen", "en": "to take something seriously" },
+    { "de": "sich Grenzen setzen", "en": "to set yourself boundaries" },
+    { "de": "ein schlechtes Gewissen haben", "en": "to have a guilty conscience" },
+    { "de": "einerseits … andererseits …", "en": "on the one hand … on the other hand …" },
+    { "de": "… und nicht umgekehrt", "en": "… and not the other way round" }
+  ],
+  "words": [
+    { "de": "Gleichgewicht", "en": "balance", "type": "noun", "article": "das", "plural": "–", "emoji": "⚖️" },
+    { "de": "Privatleben", "en": "private life", "type": "noun", "article": "das", "plural": "–", "emoji": "🏠" },
+    { "de": "Überstunde", "en": "hour of overtime", "type": "noun", "article": "die", "plural": "Überstunden", "emoji": "⏰" },
+    { "de": "erschöpft", "en": "exhausted", "type": "adj", "emoji": "🥱" },
+    { "de": "sich konzentrieren", "en": "to concentrate", "type": "verb", "emoji": "🎯" },
+    { "de": "gereizt", "en": "irritable", "type": "adj", "emoji": "😠" },
+    { "de": "Warnsignal", "en": "warning sign", "type": "noun", "article": "das", "plural": "Warnsignale", "emoji": "⚠️" },
+    { "de": "Grenze", "en": "boundary, limit; border", "type": "noun", "article": "die", "plural": "Grenzen", "emoji": "🚧" },
+    { "de": "Gewissen", "en": "conscience", "type": "noun", "article": "das", "plural": "Gewissen" },
+    { "de": "mittlerweile", "en": "by now, in the meantime", "type": "adv" },
+    { "de": "produktiv", "en": "productive", "type": "adj", "emoji": "📈" },
+    { "de": "abhängen von", "en": "to depend on", "type": "verb" },
+    { "de": "Arbeitgeber", "en": "employer", "type": "noun", "article": "der", "plural": "Arbeitgeber", "emoji": "🏢" },
+    { "de": "verschwimmen", "en": "to blur", "type": "verb", "emoji": "🌫️" },
+    { "de": "Selbstdisziplin", "en": "self-discipline", "type": "noun", "article": "die", "plural": "–" },
+    { "de": "opfern", "en": "to sacrifice", "type": "verb" },
+    { "de": "letztendlich", "en": "ultimately, in the end", "type": "adv" },
+    { "de": "Burnout", "en": "burnout", "type": "noun", "article": "das", "plural": "Burnouts", "emoji": "🔥" },
+    { "de": "Teilzeit", "en": "part-time", "type": "noun", "article": "die", "plural": "–" }
+  ],
+  "dialogues": [
+    {
+      "title": "Schon wieder Überstunden?",
+      "titleEn": "Overtime again?",
+      "speakers": ["Ali", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Du bist ja immer noch im Büro! Es ist schon nach sieben.", "en": "You're still at the office! It's already past seven." },
+        { "speaker": 1, "de": "Ich weiß, aber das Projekt muss bis Freitag fertig sein.", "en": "I know, but the project has to be finished by Friday." },
+        { "speaker": 0, "de": "Das sagst du jede Woche. Du siehst ziemlich erschöpft aus.", "en": "You say that every week. You look pretty exhausted." },
+        { "speaker": 1, "de": "Ehrlich gesagt fühle ich mich auch so.", "en": "To be honest, that's how I feel too." },
+        { "speaker": 0, "de": "Sprich doch mal mit der Chefin. Vielleicht kann jemand dich unterstützen.", "en": "Why don't you talk to the boss? Maybe someone can support you." },
+        { "speaker": 1, "de": "Du hast recht. Auf Dauer geht das so nicht weiter.", "en": "You're right. It can't go on like this in the long run." },
+        { "speaker": 0, "de": "Genau. Und jetzt mach Feierabend!", "en": "Exactly. And now call it a day!" }
+      ]
+    },
+    {
+      "title": "Gespräch mit der Chefin",
+      "titleEn": "Talking to the boss",
+      "speakers": ["Frau Schneider", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Hätten Sie kurz Zeit? Ich würde gern über meine Arbeitsbelastung sprechen.", "en": "Have you got a moment? I'd like to talk about my workload." },
+        { "speaker": 0, "de": "Natürlich. Was liegt Ihnen auf dem Herzen?", "en": "Of course. What's on your mind?" },
+        { "speaker": 1, "de": "In den letzten Monaten habe ich fast jede Woche Überstunden gemacht.", "en": "In recent months I've done overtime almost every week." },
+        { "speaker": 0, "de": "Das ist mir aufgefallen. Ich schätze Ihr Engagement sehr.", "en": "I've noticed that. I really appreciate your commitment." },
+        { "speaker": 1, "de": "Danke. Aber auf Dauer geht das zulasten meiner Gesundheit.", "en": "Thank you. But in the long run it's at the expense of my health." },
+        { "speaker": 0, "de": "Das verstehe ich. Wir könnten einige Aufgaben im Team neu verteilen.", "en": "I understand. We could redistribute some tasks within the team." },
+        { "speaker": 1, "de": "Das wäre eine große Erleichterung.", "en": "That would be a huge relief." },
+        { "speaker": 0, "de": "Gut, dann setzen wir uns nächste Woche zusammen und planen das.", "en": "Good, then let's sit down next week and plan it." }
+      ]
+    },
+    {
+      "title": "Vier-Tage-Woche?",
+      "titleEn": "A four-day week?",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hast du gehört? Meine Firma testet die Vier-Tage-Woche.", "en": "Have you heard? My company is trialling the four-day week." },
+        { "speaker": 1, "de": "Bei vollem Gehalt?", "en": "On full pay?" },
+        { "speaker": 0, "de": "Ja, unter der Bedingung, dass die Produktivität gleich bleibt.", "en": "Yes, on condition that productivity stays the same." },
+        { "speaker": 1, "de": "Klingt traumhaft. Aber ist das nicht stressiger an den anderen Tagen?", "en": "Sounds like a dream. But isn't it more stressful on the other days?" },
+        { "speaker": 0, "de": "Ein bisschen schon. Dafür habe ich ein langes Wochenende.", "en": "A bit, yes. But in return I get a long weekend." },
+        { "speaker": 1, "de": "Ich glaube, ich würde das auch gern ausprobieren.", "en": "I think I'd like to try that too." },
+        { "speaker": 0, "de": "Frag doch mal nach, ob das bei euch auch möglich wäre.", "en": "Why don't you ask whether that would be possible at your company too?" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "b1-job-interview",
+  "level": "B1",
+  "topic": "Work",
+  "title": "Das Vorstellungsgespräch",
+  "titleEn": "The job interview",
+  "lines": [
+    { "de": "Vielen Dank für die Einladung zum Vorstellungsgespräch.", "en": "Thank you very much for inviting me to the interview." },
+    { "de": "Ich möchte mich kurz vorstellen.", "en": "I'd like to briefly introduce myself." },
+    { "de": "Ich habe Wirtschaft studiert und schon drei Jahre Berufserfahrung.", "en": "I studied economics and already have three years of work experience." },
+    { "de": "Zuletzt habe ich in einem internationalen Team gearbeitet.", "en": "Most recently I worked in an international team." },
+    { "de": "Dort war ich für die Kommunikation mit Kunden zuständig.", "en": "There I was responsible for communication with customers." },
+    { "de": "Ihre Stellenanzeige hat mich sofort angesprochen.", "en": "Your job advert appealed to me immediately." },
+    { "de": "Ich interessiere mich besonders für Projekte im Bereich Nachhaltigkeit.", "en": "I'm particularly interested in projects in the area of sustainability." },
+    { "de": "Meine Stärken sind Zuverlässigkeit und Teamfähigkeit.", "en": "My strengths are reliability and being a good team player." },
+    { "de": "Außerdem kann ich gut unter Zeitdruck arbeiten.", "en": "I can also work well under time pressure." },
+    { "de": "Eine Schwäche von mir ist, dass ich manchmal zu perfektionistisch bin.", "en": "One of my weaknesses is that I'm sometimes too much of a perfectionist." },
+    { "de": "Ich arbeite aber daran, Prioritäten zu setzen.", "en": "But I'm working on setting priorities." },
+    { "de": "Mein Deutsch ist noch nicht perfekt, aber ich lerne jeden Tag dazu.", "en": "My German isn't perfect yet, but I learn something new every day." },
+    { "de": "Ich bin bereit, mich schnell in neue Aufgaben einzuarbeiten.", "en": "I'm prepared to familiarise myself quickly with new tasks." },
+    { "de": "In fünf Jahren sehe ich mich in einer Position mit mehr Verantwortung.", "en": "In five years I see myself in a position with more responsibility." },
+    { "de": "Darf ich auch eine Frage stellen?", "en": "May I ask a question too?" },
+    { "de": "Wie sieht ein typischer Arbeitstag in Ihrem Team aus?", "en": "What does a typical working day look like in your team?" },
+    { "de": "Gibt es Möglichkeiten zur Weiterbildung?", "en": "Are there opportunities for further training?" },
+    { "de": "Ab wann wäre die Stelle zu besetzen?", "en": "From when would the position need to be filled?" },
+    { "de": "Ich würde mich sehr freuen, von Ihnen zu hören.", "en": "I would be very happy to hear from you." }
+  ],
+  "chunks": [
+    { "de": "Ich möchte mich kurz vorstellen.", "en": "I'd like to briefly introduce myself." },
+    { "de": "für … zuständig sein", "en": "to be responsible for …" },
+    { "de": "sich für … interessieren", "en": "to be interested in …" },
+    { "de": "Meine Stärken / Schwächen sind …", "en": "My strengths / weaknesses are …" },
+    { "de": "Ich arbeite daran, … zu …", "en": "I'm working on …-ing" },
+    { "de": "Ich würde mich freuen, …", "en": "I would be happy to …" }
+  ],
+  "words": [
+    { "de": "Vorstellungsgespräch", "en": "job interview", "type": "noun", "article": "das", "plural": "Vorstellungsgespräche", "emoji": "🤝" },
+    { "de": "Berufserfahrung", "en": "work experience", "type": "noun", "article": "die", "plural": "–", "emoji": "💼" },
+    { "de": "zuständig", "en": "responsible (for)", "type": "adj" },
+    { "de": "Stellenanzeige", "en": "job advert", "type": "noun", "article": "die", "plural": "Stellenanzeigen", "emoji": "📰" },
+    { "de": "Bereich", "en": "area, field", "type": "noun", "article": "der", "plural": "Bereiche" },
+    { "de": "Nachhaltigkeit", "en": "sustainability", "type": "noun", "article": "die", "plural": "–", "emoji": "🌱" },
+    { "de": "Stärke", "en": "strength", "type": "noun", "article": "die", "plural": "Stärken", "emoji": "💪" },
+    { "de": "Schwäche", "en": "weakness", "type": "noun", "article": "die", "plural": "Schwächen" },
+    { "de": "zuverlässig", "en": "reliable", "type": "adj", "emoji": "✅" },
+    { "de": "Zeitdruck", "en": "time pressure", "type": "noun", "article": "der", "plural": "–", "emoji": "⏱️" },
+    { "de": "Aufgabe", "en": "task", "type": "noun", "article": "die", "plural": "Aufgaben", "emoji": "📋" },
+    { "de": "Verantwortung", "en": "responsibility", "type": "noun", "article": "die", "plural": "Verantwortungen" },
+    { "de": "Weiterbildung", "en": "further training", "type": "noun", "article": "die", "plural": "Weiterbildungen", "emoji": "🎓" },
+    { "de": "Gehalt", "en": "salary", "type": "noun", "article": "das", "plural": "Gehälter", "emoji": "💶" },
+    { "de": "Bewerbung", "en": "application", "type": "noun", "article": "die", "plural": "Bewerbungen", "emoji": "📨" },
+    { "de": "sich bewerben", "en": "to apply (for a job)", "type": "verb", "emoji": "✍️" },
+    { "de": "Lebenslauf", "en": "CV, résumé", "type": "noun", "article": "der", "plural": "Lebensläufe", "emoji": "📄" },
+    { "de": "einarbeiten", "en": "to train in, to familiarise (oneself)", "type": "verb" }
+  ],
+  "dialogues": [
+    {
+      "title": "Erzählen Sie etwas über sich",
+      "titleEn": "Tell us about yourself",
+      "speakers": ["Frau Lange", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Herzlich willkommen! Erzählen Sie doch bitte etwas über sich.", "en": "Welcome! Please tell us a little about yourself." },
+        { "speaker": 1, "de": "Gern. Ich habe Wirtschaft studiert und drei Jahre im Kundenservice gearbeitet.", "en": "Of course. I studied economics and worked in customer service for three years." },
+        { "speaker": 0, "de": "Warum haben Sie sich bei uns beworben?", "en": "Why did you apply to us?" },
+        { "speaker": 1, "de": "Mich interessieren Ihre Projekte im Bereich Nachhaltigkeit sehr.", "en": "I'm very interested in your sustainability projects." },
+        { "speaker": 0, "de": "Was sind Ihre Stärken?", "en": "What are your strengths?" },
+        { "speaker": 1, "de": "Ich bin zuverlässig und arbeite gern im Team.", "en": "I'm reliable and I like working in a team." },
+        { "speaker": 0, "de": "Und wie gehen Sie mit Zeitdruck um?", "en": "And how do you deal with time pressure?" },
+        { "speaker": 1, "de": "Ich mache mir eine Liste und setze Prioritäten. So bleibe ich ruhig.", "en": "I make a list and set priorities. That way I stay calm." }
+      ]
+    },
+    {
+      "title": "Fragen an die Firma",
+      "titleEn": "Questions for the company",
+      "speakers": ["Herr Vogel", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Haben Sie noch Fragen an uns?", "en": "Do you have any questions for us?" },
+        { "speaker": 1, "de": "Ja. Wie groß ist das Team, in dem ich arbeiten würde?", "en": "Yes. How big is the team I would be working in?" },
+        { "speaker": 0, "de": "Wir sind acht Personen aus sechs Ländern.", "en": "We're eight people from six countries." },
+        { "speaker": 1, "de": "Gibt es auch Möglichkeiten zur Weiterbildung?", "en": "Are there also opportunities for further training?" },
+        { "speaker": 0, "de": "Ja, jeder Mitarbeiter hat ein Budget für Kurse, auch für Deutschkurse.", "en": "Yes, every employee has a budget for courses, including German courses." },
+        { "speaker": 1, "de": "Das klingt sehr gut. Ab wann wäre die Stelle zu besetzen?", "en": "That sounds very good. From when would the position need to be filled?" },
+        { "speaker": 0, "de": "Ab dem ersten April. Sie hören bis Ende nächster Woche von uns.", "en": "From the first of April. You'll hear from us by the end of next week." }
+      ]
+    },
+    {
+      "title": "Wie war's?",
+      "titleEn": "How did it go?",
+      "speakers": ["Sophie", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Und, wie war dein Vorstellungsgespräch?", "en": "So, how was your interview?" },
+        { "speaker": 1, "de": "Ich glaube, ganz gut. Am Anfang war ich ziemlich nervös.", "en": "Pretty good, I think. I was quite nervous at the beginning." },
+        { "speaker": 0, "de": "Das ist normal. Welche Fragen haben sie gestellt?", "en": "That's normal. What questions did they ask?" },
+        { "speaker": 1, "de": "Die üblichen: Stärken, Schwächen und wo ich mich in fünf Jahren sehe.", "en": "The usual ones: strengths, weaknesses and where I see myself in five years." },
+        { "speaker": 0, "de": "Und hast du nach dem Gehalt gefragt?", "en": "And did you ask about the salary?" },
+        { "speaker": 1, "de": "Nein, das kommt erst im zweiten Gespräch, hoffe ich.", "en": "No, that comes in the second interview, I hope." },
+        { "speaker": 0, "de": "Ich drücke dir die Daumen!", "en": "I'll keep my fingers crossed for you!" }
+      ]
+    }
+  ]
+}

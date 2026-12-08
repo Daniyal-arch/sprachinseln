@@ -1,0 +1,98 @@
+{
+  "id": "b2-remote-work",
+  "level": "B2",
+  "topic": "Work",
+  "title": "Homeoffice: Fluch oder Segen?",
+  "titleEn": "Working from home: curse or blessing?",
+  "lines": [
+    { "de": "Seit der Pandemie arbeiten viel mehr Menschen von zu Hause aus.", "en": "Since the pandemic, many more people have been working from home." },
+    { "de": "Für viele ist das Homeoffice inzwischen selbstverständlich geworden.", "en": "For many, working from home has now become a matter of course." },
+    { "de": "Die Vorteile liegen auf der Hand.", "en": "The advantages are obvious." },
+    { "de": "Man spart sich den Arbeitsweg und hat dadurch mehr Freizeit.", "en": "You save yourself the commute and therefore have more free time." },
+    { "de": "Außerdem kann man sich seine Zeit flexibler einteilen.", "en": "You can also organise your time more flexibly." },
+    { "de": "Viele Menschen können sich zu Hause besser konzentrieren, weil sie weniger gestört werden.", "en": "Many people can concentrate better at home because they're disturbed less." },
+    { "de": "Allerdings gibt es auch Nachteile, die man nicht unterschätzen sollte.", "en": "However, there are also disadvantages that shouldn't be underestimated." },
+    { "de": "Der persönliche Austausch mit den Kollegen fehlt vielen.", "en": "Many people miss personal interaction with their colleagues." },
+    { "de": "Spontane Gespräche in der Kaffeeküche lassen sich nicht ersetzen.", "en": "Spontaneous conversations in the office kitchen can't be replaced." },
+    { "de": "Manche fühlen sich auf Dauer isoliert.", "en": "Some feel isolated in the long run." },
+    { "de": "Hinzu kommt, dass nicht jeder zu Hause einen ruhigen Arbeitsplatz hat.", "en": "On top of that, not everyone has a quiet workspace at home." },
+    { "de": "Wer mit Kindern in einer kleinen Wohnung lebt, hat es besonders schwer.", "en": "Those who live with children in a small flat have a particularly hard time." },
+    { "de": "Ich persönlich bevorzuge eine Mischung aus beidem.", "en": "Personally, I prefer a mix of both." },
+    { "de": "Zwei Tage pro Woche arbeite ich zu Hause, drei Tage im Büro.", "en": "I work at home two days a week and in the office three days." },
+    { "de": "Im Büro nutze ich die Zeit für Besprechungen und Teamarbeit.", "en": "In the office I use the time for meetings and teamwork." },
+    { "de": "Zu Hause erledige ich Aufgaben, für die ich Ruhe brauche.", "en": "At home I do tasks for which I need peace and quiet." },
+    { "de": "Entscheidend ist, dass man klare Regeln vereinbart.", "en": "What's crucial is agreeing on clear rules." },
+    { "de": "Dann kann das hybride Arbeiten für alle Beteiligten ein Gewinn sein.", "en": "Then hybrid working can be a win for everyone involved." },
+    { "de": "Würden Sie lieber ganz im Homeoffice oder im Büro arbeiten?", "en": "Would you rather work fully from home or in the office?" }
+  ],
+  "chunks": [
+    { "de": "Die Vorteile liegen auf der Hand.", "en": "The advantages are obvious." },
+    { "de": "sich etwas sparen", "en": "to save yourself (the trouble of) something" },
+    { "de": "nicht unterschätzen", "en": "not to underestimate" },
+    { "de": "Hinzu kommt, dass …", "en": "On top of that, …" },
+    { "de": "Entscheidend ist, dass …", "en": "What's crucial is that …" },
+    { "de": "eine Mischung aus beidem", "en": "a mix of both" }
+  ],
+  "words": [
+    { "de": "Pandemie", "en": "pandemic", "type": "noun", "article": "die", "plural": "Pandemien", "emoji": "😷" },
+    { "de": "selbstverständlich", "en": "taken for granted, a matter of course", "type": "adj" },
+    { "de": "Arbeitsweg", "en": "commute", "type": "noun", "article": "der", "plural": "Arbeitswege", "emoji": "🚇" },
+    { "de": "einteilen", "en": "to divide up, to organise (time)", "type": "verb", "emoji": "🗓️" },
+    { "de": "stören", "en": "to disturb", "type": "verb", "emoji": "🔕" },
+    { "de": "unterschätzen", "en": "to underestimate", "type": "verb" },
+    { "de": "Austausch", "en": "exchange, interaction", "type": "noun", "article": "der", "plural": "–", "emoji": "🔄" },
+    { "de": "spontan", "en": "spontaneous", "type": "adj" },
+    { "de": "ersetzen", "en": "to replace", "type": "verb" },
+    { "de": "isoliert", "en": "isolated", "type": "adj", "emoji": "🏝️" },
+    { "de": "Arbeitsplatz", "en": "workplace, workspace; job", "type": "noun", "article": "der", "plural": "Arbeitsplätze", "emoji": "🧑‍💻" },
+    { "de": "bevorzugen", "en": "to prefer", "type": "verb" },
+    { "de": "Mischung", "en": "mix, mixture", "type": "noun", "article": "die", "plural": "Mischungen" },
+    { "de": "erledigen", "en": "to get done, to deal with", "type": "verb", "emoji": "✅" },
+    { "de": "entscheidend", "en": "crucial, decisive", "type": "adj" },
+    { "de": "vereinbaren", "en": "to agree on, to arrange", "type": "verb", "emoji": "🤝" },
+    { "de": "Beteiligte", "en": "person involved", "type": "noun", "article": "der", "plural": "Beteiligten" },
+    { "de": "Gewinn", "en": "gain, win; profit", "type": "noun", "article": "der", "plural": "Gewinne", "emoji": "🏆" }
+  ],
+  "dialogues": [
+    {
+      "title": "Wer kommt ins Büro?",
+      "titleEn": "Who's coming into the office?",
+      "speakers": ["Frau Schneider", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Wir müssen unsere Bürotage besser abstimmen. Manchmal ist niemand da.", "en": "We need to coordinate our office days better. Sometimes nobody's here." },
+        { "speaker": 1, "de": "Wie wäre es mit einem festen Teamtag, an dem alle im Büro sind?", "en": "How about a fixed team day when everyone's in the office?" },
+        { "speaker": 0, "de": "Gute Idee. Welcher Tag würde sich anbieten?", "en": "Good idea. Which day would be suitable?" },
+        { "speaker": 1, "de": "Dienstag, dann könnten wir auch die Wochenplanung zusammen machen.", "en": "Tuesday, then we could do the weekly planning together too." },
+        { "speaker": 0, "de": "Einverstanden. Und die übrigen Tage kann jeder selbst einteilen.", "en": "Agreed. And everyone can organise the remaining days themselves." },
+        { "speaker": 1, "de": "Das klingt nach einem fairen Kompromiss.", "en": "That sounds like a fair compromise." }
+      ]
+    },
+    {
+      "title": "Allein am Schreibtisch",
+      "titleEn": "Alone at the desk",
+      "speakers": ["Sophie", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ich arbeite seit Monaten nur von zu Hause und fühle mich langsam isoliert.", "en": "I've been working only from home for months and I'm starting to feel isolated." },
+        { "speaker": 1, "de": "Das kann ich gut nachvollziehen. Mir ging es am Anfang genauso.", "en": "I can really relate to that. I felt exactly the same at first." },
+        { "speaker": 0, "de": "Was hast du dagegen gemacht?", "en": "What did you do about it?" },
+        { "speaker": 1, "de": "Ich habe angefangen, ab und zu in einem Coworking-Space zu arbeiten.", "en": "I started working in a coworking space every now and then." },
+        { "speaker": 0, "de": "Ist das nicht teuer?", "en": "Isn't that expensive?" },
+        { "speaker": 1, "de": "Es gibt Tageskarten. Und man lernt dort viele interessante Leute kennen.", "en": "There are day passes. And you meet lots of interesting people there." },
+        { "speaker": 0, "de": "Das probiere ich nächste Woche aus.", "en": "I'll try that next week." }
+      ]
+    },
+    {
+      "title": "Pro und Contra",
+      "titleEn": "Pros and cons",
+      "speakers": ["Herr Vogel", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ich halte nicht viel vom Homeoffice. Die Leute arbeiten zu Hause doch weniger.", "en": "I don't think much of working from home. People work less at home, after all." },
+        { "speaker": 1, "de": "Da bin ich anderer Meinung. Studien zeigen oft das Gegenteil.", "en": "I disagree. Studies often show the opposite." },
+        { "speaker": 0, "de": "Aber wie kann man die Leistung kontrollieren?", "en": "But how can you monitor performance?" },
+        { "speaker": 1, "de": "Indem man auf Ergebnisse achtet und nicht auf Anwesenheit.", "en": "By focusing on results rather than presence." },
+        { "speaker": 0, "de": "Hm, das ist ein Argument. Trotzdem fehlt mir der persönliche Kontakt.", "en": "Hm, that's a point. Still, I miss the personal contact." },
+        { "speaker": 1, "de": "Da gebe ich Ihnen recht. Deshalb finde ich eine Mischung ideal.", "en": "I agree with you there. That's why I think a mix is ideal." }
+      ]
+    }
+  ]
+}

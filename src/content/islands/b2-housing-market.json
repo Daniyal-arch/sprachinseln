@@ -1,0 +1,100 @@
+{
+  "id": "b2-housing-market",
+  "level": "B2",
+  "topic": "Society",
+  "title": "Wohnen in der Großstadt",
+  "titleEn": "Living in a big city",
+  "lines": [
+    { "de": "In vielen deutschen Großstädten ist bezahlbarer Wohnraum knapp geworden.", "en": "In many big German cities, affordable housing has become scarce." },
+    { "de": "Die Mieten sind in den letzten zehn Jahren deutlich gestiegen.", "en": "Rents have risen significantly over the past ten years." },
+    { "de": "Für eine Zweizimmerwohnung zahlt man in München oft mehr als die Hälfte seines Gehalts.", "en": "In Munich you often pay more than half your salary for a two-room flat." },
+    { "de": "Das hat mehrere Ursachen.", "en": "There are several reasons for this." },
+    { "de": "Einerseits ziehen immer mehr Menschen in die Städte.", "en": "On the one hand, more and more people are moving to the cities." },
+    { "de": "Andererseits wird zu wenig neu gebaut.", "en": "On the other hand, too little new housing is being built." },
+    { "de": "Hinzu kommt, dass Wohnungen oft als Geldanlage gekauft werden.", "en": "In addition, flats are often bought as an investment." },
+    { "de": "Die Folgen sind vor allem für Familien und Studierende spürbar.", "en": "The consequences are felt above all by families and students." },
+    { "de": "Viele müssen an den Stadtrand oder ins Umland ziehen.", "en": "Many have to move to the outskirts or the surrounding area." },
+    { "de": "Dadurch werden die Arbeitswege länger und der Verkehr nimmt zu.", "en": "As a result, commutes get longer and traffic increases." },
+    { "de": "Die Politik versucht, mit der Mietpreisbremse gegenzusteuern.", "en": "Politicians are trying to counteract this with rent controls." },
+    { "de": "Kritiker meinen jedoch, dass diese Maßnahme nicht ausreicht.", "en": "Critics, however, believe that this measure isn't enough." },
+    { "de": "Sie fordern, dass mehr Sozialwohnungen gebaut werden.", "en": "They demand that more social housing be built." },
+    { "de": "Ich selbst habe fast ein halbes Jahr gesucht, bis ich eine Wohnung gefunden habe.", "en": "I myself searched for almost half a year until I found a flat." },
+    { "de": "Am Ende hatte ich nur Glück, weil ich einen Bekannten hatte.", "en": "In the end I was just lucky because I knew someone." },
+    { "de": "Das zeigt, wie ungerecht der Wohnungsmarkt manchmal ist.", "en": "That shows how unfair the housing market sometimes is." },
+    { "de": "Neue Wohnformen wie Wohngemeinschaften für Berufstätige werden deshalb immer beliebter.", "en": "New forms of living, such as flat shares for working people, are therefore becoming more and more popular." },
+    { "de": "Ich bin überzeugt, dass Wohnen ein Grundrecht und keine Luxusware sein sollte.", "en": "I'm convinced that housing should be a basic right and not a luxury good." },
+    { "de": "Wie ist die Wohnungssituation in Ihrer Stadt?", "en": "What's the housing situation like in your city?" }
+  ],
+  "chunks": [
+    { "de": "Das hat mehrere Ursachen.", "en": "There are several reasons for this." },
+    { "de": "einerseits … andererseits …", "en": "on the one hand … on the other hand …" },
+    { "de": "Die Folgen sind … spürbar.", "en": "The consequences are felt …" },
+    { "de": "gegensteuern", "en": "to counteract, to take countermeasures" },
+    { "de": "Kritiker meinen, dass …", "en": "Critics believe that …" },
+    { "de": "Ich bin überzeugt, dass …", "en": "I'm convinced that …" }
+  ],
+  "words": [
+    { "de": "bezahlbar", "en": "affordable", "type": "adj", "emoji": "💶" },
+    { "de": "Wohnraum", "en": "housing, living space", "type": "noun", "article": "der", "plural": "Wohnräume", "emoji": "🏘️" },
+    { "de": "knapp", "en": "scarce, tight", "type": "adj" },
+    { "de": "steigen", "en": "to rise", "type": "verb", "emoji": "📈" },
+    { "de": "Hälfte", "en": "half", "type": "noun", "article": "die", "plural": "Hälften", "emoji": "🌓" },
+    { "de": "Ursache", "en": "cause", "type": "noun", "article": "die", "plural": "Ursachen" },
+    { "de": "Geldanlage", "en": "investment", "type": "noun", "article": "die", "plural": "Geldanlagen", "emoji": "💹" },
+    { "de": "Folge", "en": "consequence", "type": "noun", "article": "die", "plural": "Folgen" },
+    { "de": "spürbar", "en": "noticeable, tangible", "type": "adj" },
+    { "de": "Stadtrand", "en": "outskirts", "type": "noun", "article": "der", "plural": "Stadtränder" },
+    { "de": "Verkehr", "en": "traffic", "type": "noun", "article": "der", "plural": "–", "emoji": "🚗" },
+    { "de": "zunehmen", "en": "to increase", "type": "verb" },
+    { "de": "Maßnahme", "en": "measure", "type": "noun", "article": "die", "plural": "Maßnahmen" },
+    { "de": "ausreichen", "en": "to be enough", "type": "verb" },
+    { "de": "fordern", "en": "to demand", "type": "verb", "emoji": "📢" },
+    { "de": "ungerecht", "en": "unfair, unjust", "type": "adj" },
+    { "de": "Wohngemeinschaft", "en": "flat share (WG)", "type": "noun", "article": "die", "plural": "Wohngemeinschaften", "emoji": "🏠" },
+    { "de": "überzeugt", "en": "convinced", "type": "adj" },
+    { "de": "Grundrecht", "en": "basic right", "type": "noun", "article": "das", "plural": "Grundrechte" }
+  ],
+  "dialogues": [
+    {
+      "title": "WG-Casting",
+      "titleEn": "Flat-share interview",
+      "speakers": ["Jana", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Schön, dass du da bist! Erzähl doch mal, warum du in eine WG ziehen möchtest.", "en": "Nice to have you here! Tell us why you want to move into a flat share." },
+        { "speaker": 1, "de": "Ehrlich gesagt sind Einzimmerwohnungen hier kaum bezahlbar. Aber ich mag auch Gesellschaft.", "en": "To be honest, one-room flats are barely affordable here. But I also like company." },
+        { "speaker": 0, "de": "Wie stellst du dir das Zusammenleben vor?", "en": "How do you imagine living together?" },
+        { "speaker": 1, "de": "Ab und zu zusammen kochen, aber jeder hat auch seine Ruhe.", "en": "Cooking together now and then, but everyone also gets their peace and quiet." },
+        { "speaker": 0, "de": "Wir haben einen Putzplan. Wäre das okay für dich?", "en": "We have a cleaning rota. Would that be okay for you?" },
+        { "speaker": 1, "de": "Auf jeden Fall. Ich finde klare Regeln sogar sehr sinnvoll.", "en": "Definitely. I actually think clear rules make a lot of sense." },
+        { "speaker": 0, "de": "Super. Wir melden uns bis Sonntag bei dir.", "en": "Great. We'll get back to you by Sunday." }
+      ]
+    },
+    {
+      "title": "Die Mieterhöhung",
+      "titleEn": "The rent increase",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Mein Vermieter will die Miete schon wieder um zehn Prozent erhöhen.", "en": "My landlord wants to raise the rent by ten percent again." },
+        { "speaker": 1, "de": "Schon wieder? Darf er das überhaupt?", "en": "Again? Is he even allowed to do that?" },
+        { "speaker": 0, "de": "Das weiß ich eben nicht. Ich habe Angst, dass ich ausziehen muss.", "en": "That's just it, I don't know. I'm afraid I'll have to move out." },
+        { "speaker": 1, "de": "Lass dich doch beim Mieterverein beraten. Die kennen sich mit der Mietpreisbremse aus.", "en": "Why don't you get advice from the tenants' association? They know all about rent controls." },
+        { "speaker": 0, "de": "Kostet das etwas?", "en": "Does that cost anything?" },
+        { "speaker": 1, "de": "Ein kleiner Jahresbeitrag, aber das lohnt sich auf jeden Fall.", "en": "A small annual fee, but it's definitely worth it." },
+        { "speaker": 0, "de": "Danke, das mache ich gleich morgen.", "en": "Thanks, I'll do that first thing tomorrow." }
+      ]
+    },
+    {
+      "title": "Stadt oder Land?",
+      "titleEn": "City or countryside?",
+      "speakers": ["Tobias", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Wir überlegen, aufs Land zu ziehen. In der Stadt finden wir nichts Bezahlbares.", "en": "We're thinking about moving to the countryside. We can't find anything affordable in the city." },
+        { "speaker": 1, "de": "Und wie würdest du dann zur Arbeit kommen?", "en": "And how would you get to work then?" },
+        { "speaker": 0, "de": "Mit dem Regionalzug. Das dauert ungefähr eine Stunde.", "en": "By regional train. That takes about an hour." },
+        { "speaker": 1, "de": "Das ist schon lang. Würde dich das nicht stressen?", "en": "That's quite long. Wouldn't that stress you out?" },
+        { "speaker": 0, "de": "Vielleicht. Aber dafür hätten wir einen Garten und mehr Platz für die Kinder.", "en": "Maybe. But in return we'd have a garden and more space for the kids." },
+        { "speaker": 1, "de": "Das ist natürlich ein starkes Argument.", "en": "That's a strong argument, of course." }
+      ]
+    }
+  ]
+}

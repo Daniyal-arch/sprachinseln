@@ -1,0 +1,100 @@
+{
+  "id": "b1-environment",
+  "level": "B1",
+  "topic": "Environment",
+  "title": "Umweltschutz im Alltag",
+  "titleEn": "Protecting the environment in everyday life",
+  "lines": [
+    { "de": "Umweltschutz ist mir in den letzten Jahren immer wichtiger geworden.", "en": "Protecting the environment has become more and more important to me in recent years." },
+    { "de": "Ich glaube, dass jeder einen kleinen Beitrag leisten kann.", "en": "I believe that everyone can make a small contribution." },
+    { "de": "Ich fahre zum Beispiel fast überall mit dem Fahrrad.", "en": "For example, I cycle almost everywhere." },
+    { "de": "Für längere Strecken nehme ich den Zug statt des Flugzeugs.", "en": "For longer distances I take the train instead of the plane." },
+    { "de": "Beim Einkaufen versuche ich, Plastik zu vermeiden.", "en": "When shopping I try to avoid plastic." },
+    { "de": "Ich nehme immer eine Stofftasche mit.", "en": "I always take a cloth bag with me." },
+    { "de": "Obst und Gemüse kaufe ich am liebsten regional und saisonal.", "en": "I prefer to buy fruit and vegetables that are regional and seasonal." },
+    { "de": "Außerdem esse ich weniger Fleisch als früher.", "en": "I also eat less meat than I used to." },
+    { "de": "Zu Hause achte ich darauf, Strom und Wasser zu sparen.", "en": "At home I make sure to save electricity and water." },
+    { "de": "Wenn ich den Raum verlasse, mache ich das Licht aus.", "en": "When I leave the room, I turn off the light." },
+    { "de": "Kaputte Sachen lasse ich reparieren, anstatt sie wegzuwerfen.", "en": "I get broken things repaired instead of throwing them away." },
+    { "de": "Kleidung kaufe ich oft gebraucht.", "en": "I often buy second-hand clothes." },
+    { "de": "Natürlich bin ich nicht perfekt.", "en": "Of course I'm not perfect." },
+    { "de": "Manchmal bestelle ich auch Dinge, die ich eigentlich nicht brauche.", "en": "Sometimes I also order things that I don't really need." },
+    { "de": "Aber ich finde, kleine Schritte sind besser als gar keine.", "en": "But I think small steps are better than none at all." },
+    { "de": "Gleichzeitig muss auch die Politik mehr tun.", "en": "At the same time, politicians must do more too." },
+    { "de": "Der Einzelne allein kann den Klimawandel nicht stoppen.", "en": "The individual alone can't stop climate change." },
+    { "de": "Wir brauchen mehr erneuerbare Energien und einen besseren Nahverkehr.", "en": "We need more renewable energy and better local public transport." },
+    { "de": "Was tun Sie persönlich für die Umwelt?", "en": "What do you personally do for the environment?" }
+  ],
+  "chunks": [
+    { "de": "… ist mir immer wichtiger geworden.", "en": "… has become more and more important to me." },
+    { "de": "einen Beitrag leisten", "en": "to make a contribution" },
+    { "de": "statt / anstatt … zu …", "en": "instead of …" },
+    { "de": "darauf achten, … zu …", "en": "to make sure to …, to pay attention to …" },
+    { "de": "weniger … als früher", "en": "less … than before" },
+    { "de": "besser als gar keine", "en": "better than none at all" }
+  ],
+  "words": [
+    { "de": "Umwelt", "en": "environment", "type": "noun", "article": "die", "plural": "–", "emoji": "🌍" },
+    { "de": "Umweltschutz", "en": "environmental protection", "type": "noun", "article": "der", "plural": "–", "emoji": "🌱" },
+    { "de": "Beitrag", "en": "contribution", "type": "noun", "article": "der", "plural": "Beiträge" },
+    { "de": "Strecke", "en": "distance, route", "type": "noun", "article": "die", "plural": "Strecken", "emoji": "🛤️" },
+    { "de": "Flugzeug", "en": "plane", "type": "noun", "article": "das", "plural": "Flugzeuge", "emoji": "✈️" },
+    { "de": "Plastik", "en": "plastic", "type": "noun", "article": "das", "plural": "–", "emoji": "🧴" },
+    { "de": "vermeiden", "en": "to avoid", "type": "verb", "emoji": "🚫" },
+    { "de": "regional", "en": "regional, local", "type": "adj", "emoji": "📍" },
+    { "de": "Strom", "en": "electricity", "type": "noun", "article": "der", "plural": "–", "emoji": "⚡" },
+    { "de": "sparen", "en": "to save", "type": "verb", "emoji": "🐷" },
+    { "de": "reparieren", "en": "to repair", "type": "verb", "emoji": "🔧" },
+    { "de": "wegwerfen", "en": "to throw away", "type": "verb", "emoji": "🗑️" },
+    { "de": "gebraucht", "en": "second-hand, used", "type": "adj", "emoji": "♻️" },
+    { "de": "Klimawandel", "en": "climate change", "type": "noun", "article": "der", "plural": "–", "emoji": "🌡️" },
+    { "de": "erneuerbar", "en": "renewable", "type": "adj", "emoji": "☀️" },
+    { "de": "Energie", "en": "energy", "type": "noun", "article": "die", "plural": "Energien", "emoji": "🔋" },
+    { "de": "Nahverkehr", "en": "local public transport", "type": "noun", "article": "der", "plural": "–", "emoji": "🚌" },
+    { "de": "Politik", "en": "politics; politicians", "type": "noun", "article": "die", "plural": "–", "emoji": "🏛️" }
+  ],
+  "dialogues": [
+    {
+      "title": "Das neue Fahrrad",
+      "titleEn": "The new bike",
+      "speakers": ["Tobias", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hast du ein neues Fahrrad?", "en": "Have you got a new bike?" },
+        { "speaker": 1, "de": "Ja, ich habe es gebraucht gekauft. Ich will kaum noch Bus fahren.", "en": "Yes, I bought it second-hand. I hardly want to take the bus any more." },
+        { "speaker": 0, "de": "Auch im Winter?", "en": "Even in winter?" },
+        { "speaker": 1, "de": "Mal sehen. Wenn es schneit, nehme ich lieber die Straßenbahn.", "en": "We'll see. When it snows, I'd rather take the tram." },
+        { "speaker": 0, "de": "Ich finde es super, dass du so auf die Umwelt achtest.", "en": "I think it's great that you care so much about the environment." },
+        { "speaker": 1, "de": "Es spart auch Geld! Und ich bin fitter als früher.", "en": "It saves money too! And I'm fitter than I used to be." },
+        { "speaker": 0, "de": "Vielleicht sollte ich das auch mal ausprobieren.", "en": "Maybe I should try that too." }
+      ]
+    },
+    {
+      "title": "Diskussion in der WG",
+      "titleEn": "Discussion in the flat share",
+      "speakers": ["Mia", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Daniyal, du hast schon wieder Licht in der Küche angelassen.", "en": "Daniyal, you've left the kitchen light on again." },
+        { "speaker": 1, "de": "Oh, sorry! Ich vergesse das immer.", "en": "Oh, sorry! I always forget." },
+        { "speaker": 0, "de": "Die Stromrechnung war letzten Monat ziemlich hoch.", "en": "The electricity bill was pretty high last month." },
+        { "speaker": 1, "de": "Ich weiß. Sollen wir Zettel an die Tür kleben?", "en": "I know. Shall we stick notes on the door?" },
+        { "speaker": 0, "de": "Gute Idee. Und wir könnten zu einem Ökostromanbieter wechseln.", "en": "Good idea. And we could switch to a green electricity provider." },
+        { "speaker": 1, "de": "Ist das nicht teurer?", "en": "Isn't that more expensive?" },
+        { "speaker": 0, "de": "Kaum. Ich habe es verglichen, der Unterschied ist sehr klein.", "en": "Hardly. I've compared them; the difference is very small." },
+        { "speaker": 1, "de": "Dann lass uns das machen!", "en": "Then let's do it!" }
+      ]
+    },
+    {
+      "title": "Kann man das reparieren?",
+      "titleEn": "Can this be repaired?",
+      "speakers": ["Herr Albers", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Guten Tag, mein Toaster funktioniert nicht mehr. Kann man den reparieren?", "en": "Hello, my toaster doesn't work any more. Can it be repaired?" },
+        { "speaker": 0, "de": "Lassen Sie mal sehen. Wahrscheinlich ist nur ein Kabel kaputt.", "en": "Let me have a look. Probably just a cable is broken." },
+        { "speaker": 1, "de": "Lohnt sich die Reparatur denn?", "en": "Is the repair worth it, though?" },
+        { "speaker": 0, "de": "Auf jeden Fall. Das kostet ungefähr zehn Euro.", "en": "Definitely. It'll cost about ten euros." },
+        { "speaker": 1, "de": "Super. Ein neuer Toaster hätte dreißig gekostet.", "en": "Great. A new toaster would have cost thirty." },
+        { "speaker": 0, "de": "Und Sie produzieren weniger Müll. Kommen Sie morgen wieder.", "en": "And you produce less rubbish. Come back tomorrow." }
+      ]
+    }
+  ]
+}

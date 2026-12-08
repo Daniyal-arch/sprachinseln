@@ -1,0 +1,103 @@
+{
+  "id": "a1-morning",
+  "level": "A1",
+  "topic": "Daily routine",
+  "title": "Mein Tag",
+  "titleEn": "My day",
+  "lines": [
+    { "de": "Ich stehe jeden Tag um sieben Uhr auf.", "en": "I get up at seven o'clock every day." },
+    { "de": "Morgens bin ich oft noch müde.", "en": "In the mornings I'm often still tired." },
+    { "de": "Zuerst gehe ich ins Bad.", "en": "First I go to the bathroom." },
+    { "de": "Ich dusche und putze mir die Zähne.", "en": "I shower and brush my teeth." },
+    { "de": "Dann ziehe ich mich an.", "en": "Then I get dressed." },
+    { "de": "Ich frühstücke in der Küche.", "en": "I have breakfast in the kitchen." },
+    { "de": "Ich esse Brot mit Käse und trinke Tee.", "en": "I eat bread with cheese and drink tea." },
+    { "de": "Um halb acht gehe ich aus dem Haus.", "en": "At half past seven I leave the house." },
+    { "de": "Ich nehme den Bus.", "en": "I take the bus." },
+    { "de": "Die Fahrt dauert zwanzig Minuten.", "en": "The journey takes twenty minutes." },
+    { "de": "Mittags esse ich etwas Kleines.", "en": "At midday I eat something small." },
+    { "de": "Am Nachmittag lerne ich Deutsch.", "en": "In the afternoon I study German." },
+    { "de": "Gegen sechs Uhr komme ich nach Hause.", "en": "Around six o'clock I come home." },
+    { "de": "Dann koche ich das Abendessen.", "en": "Then I cook dinner." },
+    { "de": "Nach dem Essen rufe ich meine Familie an.", "en": "After dinner I call my family." },
+    { "de": "Abends sehe ich manchmal einen Film.", "en": "In the evenings I sometimes watch a film." },
+    { "de": "Um elf Uhr gehe ich ins Bett.", "en": "At eleven o'clock I go to bed." }
+  ],
+  "chunks": [
+    { "de": "aufstehen – ich stehe … auf", "en": "to get up – I get up" },
+    { "de": "zuerst … dann …", "en": "first … then …" },
+    { "de": "ich ziehe mich an", "en": "I get dressed" },
+    { "de": "um halb acht", "en": "at half past seven (7:30)" },
+    { "de": "gegen sechs Uhr", "en": "around six o'clock" },
+    { "de": "anrufen – ich rufe … an", "en": "to call – I call …" }
+  ],
+  "words": [
+    { "de": "aufstehen", "en": "to get up", "type": "verb", "emoji": "⏰" },
+    { "de": "duschen", "en": "to shower", "type": "verb", "emoji": "🚿" },
+    { "de": "frühstücken", "en": "to have breakfast", "type": "verb", "emoji": "🥐" },
+    { "de": "Zahn", "en": "tooth", "type": "noun", "article": "der", "plural": "Zähne", "emoji": "🦷" },
+    { "de": "Bad", "en": "bathroom; bath", "type": "noun", "article": "das", "plural": "Bäder", "emoji": "🛁" },
+    { "de": "Küche", "en": "kitchen", "type": "noun", "article": "die", "plural": "Küchen", "emoji": "🍳" },
+    { "de": "Brot", "en": "bread", "type": "noun", "article": "das", "plural": "Brote", "emoji": "🍞" },
+    { "de": "Käse", "en": "cheese", "type": "noun", "article": "der", "plural": "Käse", "emoji": "🧀" },
+    { "de": "Tee", "en": "tea", "type": "noun", "article": "der", "plural": "Tees", "emoji": "🍵" },
+    { "de": "Bus", "en": "bus", "type": "noun", "article": "der", "plural": "Busse", "emoji": "🚌" },
+    { "de": "kochen", "en": "to cook", "type": "verb", "emoji": "🍲" },
+    { "de": "anrufen", "en": "to call (on the phone)", "type": "verb", "emoji": "📞" },
+    { "de": "Bett", "en": "bed", "type": "noun", "article": "das", "plural": "Betten", "emoji": "🛏️" },
+    { "de": "müde", "en": "tired", "type": "adj", "emoji": "😴" },
+    { "de": "Abendessen", "en": "dinner, evening meal", "type": "noun", "article": "das", "plural": "Abendessen", "emoji": "🍽️" },
+    { "de": "Film", "en": "film, movie", "type": "noun", "article": "der", "plural": "Filme", "emoji": "🎬" },
+    { "de": "Minute", "en": "minute", "type": "noun", "article": "die", "plural": "Minuten", "emoji": "⏱️" }
+  ],
+  "dialogues": [
+    {
+      "title": "Frühaufsteher",
+      "titleEn": "Early riser",
+      "speakers": ["Mia", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Guten Morgen! Du siehst müde aus.", "en": "Good morning! You look tired." },
+        { "speaker": 1, "de": "Ja, ich bin morgens immer müde.", "en": "Yes, I'm always tired in the mornings." },
+        { "speaker": 0, "de": "Wann stehst du auf?", "en": "When do you get up?" },
+        { "speaker": 1, "de": "Um sieben Uhr. Und du?", "en": "At seven. And you?" },
+        { "speaker": 0, "de": "Ich stehe um halb sechs auf.", "en": "I get up at half past five." },
+        { "speaker": 1, "de": "Was? So früh!", "en": "What? So early!" },
+        { "speaker": 0, "de": "Ja, ich gehe morgens joggen.", "en": "Yes, I go jogging in the mornings." },
+        { "speaker": 1, "de": "Ich trinke lieber Tee und frühstücke in Ruhe.", "en": "I'd rather drink tea and have breakfast in peace." },
+        { "speaker": 0, "de": "Das ist auch gut!", "en": "That's good too!" }
+      ]
+    },
+    {
+      "title": "Ein Anruf am Abend",
+      "titleEn": "A call in the evening",
+      "speakers": ["Sara", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hallo Daniyal! Was machst du gerade?", "en": "Hi Daniyal! What are you doing right now?" },
+        { "speaker": 1, "de": "Ich koche das Abendessen.", "en": "I'm cooking dinner." },
+        { "speaker": 0, "de": "Was kochst du denn?", "en": "What are you cooking?" },
+        { "speaker": 1, "de": "Reis mit Gemüse. Und du?", "en": "Rice with vegetables. And you?" },
+        { "speaker": 0, "de": "Ich komme gerade nach Hause.", "en": "I'm just getting home." },
+        { "speaker": 0, "de": "Sehen wir morgen Abend einen Film?", "en": "Shall we watch a film tomorrow evening?" },
+        { "speaker": 1, "de": "Gern! Um wie viel Uhr?", "en": "I'd love to! At what time?" },
+        { "speaker": 0, "de": "Um acht Uhr bei mir?", "en": "At eight o'clock at my place?" },
+        { "speaker": 1, "de": "Perfekt. Dann bis morgen!", "en": "Perfect. See you tomorrow then!" }
+      ]
+    },
+    {
+      "title": "An der Haltestelle",
+      "titleEn": "At the bus stop",
+      "speakers": ["Herr Yilmaz", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Entschuldigung, hält der Bus Nummer zwölf hier?", "en": "Excuse me, does the number twelve bus stop here?" },
+        { "speaker": 1, "de": "Ja, er kommt um sieben Uhr fünfunddreißig.", "en": "Yes, it comes at seven thirty-five." },
+        { "speaker": 0, "de": "Und wie spät ist es jetzt?", "en": "And what time is it now?" },
+        { "speaker": 1, "de": "Es ist schon sieben Uhr vierzig.", "en": "It's already seven forty." },
+        { "speaker": 0, "de": "Oh nein, der Bus ist spät!", "en": "Oh no, the bus is late!" },
+        { "speaker": 1, "de": "Ja, das passiert morgens oft.", "en": "Yes, that often happens in the mornings." },
+        { "speaker": 0, "de": "Wie lange dauert die Fahrt in die Stadt?", "en": "How long does the journey into town take?" },
+        { "speaker": 1, "de": "Ungefähr zwanzig Minuten.", "en": "About twenty minutes." },
+        { "speaker": 0, "de": "Ah, da kommt er ja!", "en": "Ah, here it comes!" }
+      ]
+    }
+  ]
+}

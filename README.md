@@ -1,56 +1,76 @@
-# Welcome to your Expo app 👋
+# Sprachinseln
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A personal Android app for learning German with language islands (Sprachinseln):
+short texts about your own life that you learn until you can say them freely.
 
-## Get started
+## Screens
 
-1. Install dependencies
+- **Today**: daily plan (reviews due, next island, listening goal) and streak.
+- **Islands**: 44 islands from A1 to C1. Each island has five tabs:
+  - **Learn**: the island text (15–20 lines) to listen to, shadow, and say with the German hidden.
+  - **Conversations**: three short dialogues that use the island's words, spoken with two voices.
+  - **Recordings**: real sentences recorded by native speakers (Tatoeba) that use the island's words.
+  - **Words**: the island's vocabulary with pictures, and flashcards for just these words.
+  - **Transcript**: everything in one text, to listen to again at any time.
+- **Listen**: continuous listening across levels A1–C1, with island texts, conversations and recordings.
+  Modes: German only, German + English, and "Speak it" (English, a pause for you, then German).
+- **Words**: every word from the islands you started, with pictures, search and level filter, and
+  flashcards (picture → German or German → English) with spaced repetition.
+- **History**: learned islands with dates, review schedule, word stats, last 14 days, a progress backup,
+  and the content sources.
 
-   ```bash
-   npm install
-   ```
+Reviews come back after 1, 3, 7, 14, 30, 60 and 120 days. After 4 successful reviews an island is "mastered".
+Progress is stored on the phone only (`expo-sqlite/kv-store`).
 
-2. Start the app
+## Run on your phone (Expo Go)
 
-   ```bash
-   npx expo start
-   ```
+1. Install **Expo Go** from the Play Store.
+2. Run `npx expo start` in this folder.
+3. Scan the QR code with Expo Go. Phone and PC must be on the same Wi-Fi.
 
-In the output, you'll find options to open the app in a
+Audio uses the phone's text-to-speech. If German sounds wrong or silent, install German voice data:
+Settings › Text-to-speech output › Speech Recognition and Synthesis from Google › Install voice data › German.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Build an APK
 
 ```bash
-npm run reset-project
+npx eas-cli@latest login
+npx eas-cli@latest init
+npx eas-cli@latest build --platform android --profile preview
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+Open the build link on the phone, download the APK and install it.
 
-### Other setup steps
+## Content
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+Each island is one JSON file in `src/content/islands/` with `id`, `level`, `topic`, `title`, `titleEn`,
+`lines`, `chunks`, `words` (with article, plural, emoji) and `dialogues`. The order of islands in the app
+comes from `scripts/content/order.json`.
 
-## Learn more
+After adding or changing islands, run:
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+node scripts/content/validate.mjs        # check all files, regenerate src/content/islands/index.ts
+node scripts/content/pictures.mjs        # find pictograms for new words (ARASAAC)
+python -I scripts/content/recordings.py <tatoeba-data-folder>   # pick and download native recordings
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+`recordings.py` explains which Tatoeba files to download. It keeps only recordings licensed CC BY 4.0 or
+CC BY-NC 4.0.
 
-## Join the community
+## Sources and licences
 
-Join our community of developers creating universal apps.
+- Island texts and conversations: written for this app.
+- Native recordings and their English translations: [Tatoeba](https://tatoeba.org). Sentences CC BY 2.0 FR;
+  each recording CC BY 4.0 or CC BY-NC 4.0 by the speaker named in the app.
+- Pictograms: Sergio Palao, [ARASAAC](https://arasaac.org), Government of Aragón, CC BY-NC-SA 4.0.
+  Pictures load from the internet the first time and are then cached on the phone.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+This is a personal, non-commercial app. The NC licences do not allow selling it.
+
+## Checks
+
+```bash
+npx tsc --noEmit
+npx expo lint
+```

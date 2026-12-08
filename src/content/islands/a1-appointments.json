@@ -1,0 +1,96 @@
+{
+  "id": "a1-appointments",
+  "level": "A1",
+  "topic": "Time and appointments",
+  "title": "Uhrzeit und Termine",
+  "titleEn": "Time and appointments",
+  "lines": [
+    { "de": "Mein Kalender ist diese Woche sehr voll.", "en": "My calendar is very full this week." },
+    { "de": "Am Montag habe ich um neun Uhr Deutschkurs.", "en": "On Monday I have German class at nine o'clock." },
+    { "de": "Am Dienstag gehe ich zum Arzt.", "en": "On Tuesday I'm going to the doctor." },
+    { "de": "Der Termin ist um Viertel nach zehn.", "en": "The appointment is at quarter past ten." },
+    { "de": "Am Mittwochabend treffe ich Freunde.", "en": "On Wednesday evening I'm meeting friends." },
+    { "de": "Am Donnerstag muss ich lange arbeiten.", "en": "On Thursday I have to work late." },
+    { "de": "Am Freitag habe ich frei.", "en": "On Friday I'm off." },
+    { "de": "Wie spät ist es?", "en": "What time is it?" },
+    { "de": "Es ist Viertel vor drei.", "en": "It's quarter to three." },
+    { "de": "Ich bin immer pünktlich.", "en": "I'm always on time." },
+    { "de": "In Deutschland ist Pünktlichkeit wichtig.", "en": "In Germany punctuality is important." },
+    { "de": "Wenn ich zu spät komme, rufe ich an.", "en": "If I'm going to be late, I call." },
+    { "de": "Können wir den Termin verschieben?", "en": "Can we move the appointment?" },
+    { "de": "Haben Sie am Freitag Zeit?", "en": "Do you have time on Friday?" },
+    { "de": "Ja, Freitag um elf Uhr passt mir gut.", "en": "Yes, Friday at eleven suits me well." },
+    { "de": "Ich schreibe es gleich in meinen Kalender.", "en": "I'll write it in my calendar right away." }
+  ],
+  "chunks": [
+    { "de": "am Montag / am Dienstag …", "en": "on Monday / on Tuesday …" },
+    { "de": "um Viertel nach / vor …", "en": "at quarter past / to …" },
+    { "de": "Wie spät ist es?", "en": "What time is it?" },
+    { "de": "Das passt mir (gut).", "en": "That suits me (well)." },
+    { "de": "zu spät kommen", "en": "to be late" }
+  ],
+  "words": [
+    { "de": "Termin", "en": "appointment", "type": "noun", "article": "der", "plural": "Termine", "emoji": "📅" },
+    { "de": "Kalender", "en": "calendar", "type": "noun", "article": "der", "plural": "Kalender", "emoji": "🗓️" },
+    { "de": "Uhr", "en": "clock; o'clock", "type": "noun", "article": "die", "plural": "Uhren", "emoji": "⏰" },
+    { "de": "Viertel", "en": "quarter", "type": "noun", "article": "das", "plural": "Viertel", "emoji": "🕒" },
+    { "de": "Montag", "en": "Monday", "type": "noun", "article": "der", "plural": "Montage" },
+    { "de": "Mittwoch", "en": "Wednesday", "type": "noun", "article": "der", "plural": "Mittwoche" },
+    { "de": "Freitag", "en": "Friday", "type": "noun", "article": "der", "plural": "Freitage" },
+    { "de": "Wochenende", "en": "weekend", "type": "noun", "article": "das", "plural": "Wochenenden", "emoji": "🎉" },
+    { "de": "pünktlich", "en": "punctual, on time", "type": "adj", "emoji": "⏱️" },
+    { "de": "spät", "en": "late", "type": "adj", "emoji": "🕘" },
+    { "de": "früh", "en": "early", "type": "adj", "emoji": "🌅" },
+    { "de": "verschieben", "en": "to postpone, to move", "type": "verb", "emoji": "↪️" },
+    { "de": "treffen", "en": "to meet", "type": "verb", "emoji": "🤝" },
+    { "de": "Zeit", "en": "time", "type": "noun", "article": "die", "plural": "Zeiten", "emoji": "⌛" },
+    { "de": "Arzt", "en": "doctor (male)", "type": "noun", "article": "der", "plural": "Ärzte", "emoji": "👨‍⚕️" },
+    { "de": "arbeiten", "en": "to work", "type": "verb", "emoji": "💼" },
+    { "de": "passen", "en": "to suit; to fit", "type": "verb", "emoji": "✅" }
+  ],
+  "dialogues": [
+    {
+      "title": "Einen Termin machen",
+      "titleEn": "Making an appointment",
+      "speakers": ["Rezeption", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Praxis Dr. Meier, guten Morgen!", "en": "Dr Meier's practice, good morning!" },
+        { "speaker": 1, "de": "Guten Morgen! Ich möchte einen Termin machen.", "en": "Good morning! I'd like to make an appointment." },
+        { "speaker": 0, "de": "Gern. Geht es am Dienstag um Viertel nach zehn?", "en": "Sure. Is Tuesday at quarter past ten okay?" },
+        { "speaker": 1, "de": "Am Dienstag habe ich leider Kurs. Geht es auch am Nachmittag?", "en": "Unfortunately I have class on Tuesday. Is an afternoon possible?" },
+        { "speaker": 0, "de": "Am Mittwoch um halb drei?", "en": "Wednesday at half past two?" },
+        { "speaker": 1, "de": "Ja, das passt mir gut.", "en": "Yes, that suits me well." },
+        { "speaker": 0, "de": "Wie ist Ihr Name, bitte?", "en": "What's your name, please?" },
+        { "speaker": 1, "de": "Daniyal. D, A, N, I, Y, A, L.", "en": "Daniyal. D, A, N, I, Y, A, L." },
+        { "speaker": 0, "de": "Danke. Also Mittwoch, vierzehn Uhr dreißig.", "en": "Thanks. So Wednesday, two thirty pm." }
+      ]
+    },
+    {
+      "title": "Ich komme zu spät",
+      "titleEn": "I'm running late",
+      "speakers": ["Anna", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Hallo Anna, es tut mir leid. Ich komme zehn Minuten zu spät.", "en": "Hi Anna, I'm sorry. I'll be ten minutes late." },
+        { "speaker": 0, "de": "Kein Problem. Was ist passiert?", "en": "No problem. What happened?" },
+        { "speaker": 1, "de": "Mein Bus ist ausgefallen.", "en": "My bus was cancelled." },
+        { "speaker": 0, "de": "Oh nein. Ich warte im Café.", "en": "Oh no. I'll wait in the café." },
+        { "speaker": 1, "de": "Danke! Bestell schon etwas für dich.", "en": "Thanks! Go ahead and order something for yourself." },
+        { "speaker": 0, "de": "Mache ich. Bis gleich!", "en": "Will do. See you soon!" }
+      ]
+    },
+    {
+      "title": "Einen Termin verschieben",
+      "titleEn": "Moving an appointment",
+      "speakers": ["Herr Braun", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Guten Tag, Herr Braun. Können wir unseren Termin am Donnerstag verschieben?", "en": "Hello Mr Braun. Can we move our appointment on Thursday?" },
+        { "speaker": 0, "de": "Ja, natürlich. Wann haben Sie Zeit?", "en": "Yes, of course. When do you have time?" },
+        { "speaker": 1, "de": "Haben Sie am Freitag Zeit?", "en": "Do you have time on Friday?" },
+        { "speaker": 0, "de": "Freitag um elf Uhr?", "en": "Friday at eleven?" },
+        { "speaker": 1, "de": "Ja, Freitag um elf Uhr passt mir gut.", "en": "Yes, Friday at eleven suits me well." },
+        { "speaker": 0, "de": "Gut, dann bis Freitag.", "en": "Good, see you on Friday then." },
+        { "speaker": 1, "de": "Vielen Dank und bis Freitag!", "en": "Thank you very much, and see you on Friday!" }
+      ]
+    }
+  ]
+}

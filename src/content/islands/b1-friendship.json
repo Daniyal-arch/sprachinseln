@@ -1,0 +1,100 @@
+{
+  "id": "b1-friendship",
+  "level": "B1",
+  "topic": "Relationships",
+  "title": "Freundschaft",
+  "titleEn": "Friendship",
+  "lines": [
+    { "de": "Für mich ist Freundschaft eines der wichtigsten Dinge im Leben.", "en": "For me friendship is one of the most important things in life." },
+    { "de": "Als ich in eine neue Stadt gezogen bin, kannte ich dort niemanden.", "en": "When I moved to a new city, I didn't know anyone there." },
+    { "de": "Die ersten Monate habe ich mich ziemlich einsam gefühlt.", "en": "For the first few months I felt quite lonely." },
+    { "de": "Es ist nicht leicht, als Erwachsener neue Freunde zu finden.", "en": "It isn't easy to find new friends as an adult." },
+    { "de": "Deshalb habe ich angefangen, aktiv auf Leute zuzugehen.", "en": "That's why I started actively approaching people." },
+    { "de": "Ich bin einem Laufverein beigetreten und gehe regelmäßig ins Sprachcafé.", "en": "I joined a running club and go to the language café regularly." },
+    { "de": "Dort habe ich Menschen kennengelernt, die ähnliche Interessen haben.", "en": "There I met people who have similar interests." },
+    { "de": "Aus manchen Bekanntschaften sind echte Freundschaften geworden.", "en": "Some acquaintances have turned into real friendships." },
+    { "de": "Ein guter Freund hört zu, ohne sofort zu urteilen.", "en": "A good friend listens without judging straight away." },
+    { "de": "Er ist ehrlich, auch wenn die Wahrheit unangenehm ist.", "en": "He's honest, even when the truth is uncomfortable." },
+    { "de": "Und er ist für mich da, wenn es mir schlecht geht.", "en": "And he's there for me when I'm not doing well." },
+    { "de": "Mit meinen alten Freunden in der Heimat telefoniere ich regelmäßig.", "en": "I talk regularly on the phone with my old friends back home." },
+    { "de": "Trotz der Entfernung ist unsere Freundschaft nicht kleiner geworden.", "en": "Despite the distance, our friendship hasn't become any less." },
+    { "de": "Manchmal haben wir wochenlang keinen Kontakt.", "en": "Sometimes we don't have any contact for weeks." },
+    { "de": "Aber wenn wir uns dann sprechen, ist es wie früher.", "en": "But when we do talk, it's like old times." },
+    { "de": "Ich habe gelernt, dass Freundschaft Zeit und Pflege braucht.", "en": "I've learned that friendship needs time and care." },
+    { "de": "Man muss sich melden, auch wenn man viel zu tun hat.", "en": "You have to get in touch, even when you're very busy." },
+    { "de": "Was ist für Sie das Wichtigste in einer Freundschaft?", "en": "What is the most important thing in a friendship for you?" }
+  ],
+  "chunks": [
+    { "de": "eines der wichtigsten Dinge", "en": "one of the most important things" },
+    { "de": "auf Leute zugehen", "en": "to approach people" },
+    { "de": "Aus … ist … geworden.", "en": "… has turned into …" },
+    { "de": "ohne … zu …", "en": "without …-ing" },
+    { "de": "für jemanden da sein", "en": "to be there for someone" },
+    { "de": "sich melden", "en": "to get in touch" }
+  ],
+  "words": [
+    { "de": "Freundschaft", "en": "friendship", "type": "noun", "article": "die", "plural": "Freundschaften", "emoji": "🤝" },
+    { "de": "einsam", "en": "lonely", "type": "adj", "emoji": "😔" },
+    { "de": "Erwachsene", "en": "adult", "type": "noun", "article": "der", "plural": "Erwachsenen", "emoji": "🧑" },
+    { "de": "zugehen auf", "en": "to approach", "type": "verb" },
+    { "de": "beitreten", "en": "to join (a club)", "type": "verb" },
+    { "de": "ähnlich", "en": "similar", "type": "adj" },
+    { "de": "Bekanntschaft", "en": "acquaintance", "type": "noun", "article": "die", "plural": "Bekanntschaften" },
+    { "de": "echt", "en": "real, genuine", "type": "adj" },
+    { "de": "zuhören", "en": "to listen", "type": "verb", "emoji": "👂" },
+    { "de": "urteilen", "en": "to judge", "type": "verb", "emoji": "⚖️" },
+    { "de": "Wahrheit", "en": "truth", "type": "noun", "article": "die", "plural": "Wahrheiten" },
+    { "de": "unangenehm", "en": "unpleasant, uncomfortable", "type": "adj" },
+    { "de": "Heimat", "en": "home, homeland", "type": "noun", "article": "die", "plural": "–", "emoji": "🏡" },
+    { "de": "Entfernung", "en": "distance", "type": "noun", "article": "die", "plural": "Entfernungen", "emoji": "📏" },
+    { "de": "Pflege", "en": "care", "type": "noun", "article": "die", "plural": "–" },
+    { "de": "sich melden", "en": "to get in touch", "type": "verb", "emoji": "📲" },
+    { "de": "vertrauen", "en": "to trust", "type": "verb" },
+    { "de": "Streit", "en": "argument, quarrel", "type": "noun", "article": "der", "plural": "Streitigkeiten", "emoji": "💢" }
+  ],
+  "dialogues": [
+    {
+      "title": "Lange nicht gesehen!",
+      "titleEn": "Long time no see!",
+      "speakers": ["Tobias", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Daniyal! Lange nicht gesehen! Wie geht's dir?", "en": "Daniyal! Long time no see! How are you?" },
+        { "speaker": 1, "de": "Tobias! Gut, danke. Tut mir leid, dass ich mich so lange nicht gemeldet habe.", "en": "Tobias! Good, thanks. Sorry I haven't been in touch for so long." },
+        { "speaker": 0, "de": "Kein Problem, ich hatte auch viel zu tun.", "en": "No problem, I've been busy too." },
+        { "speaker": 1, "de": "Sollen wir mal wieder etwas zusammen machen?", "en": "Shall we do something together again soon?" },
+        { "speaker": 0, "de": "Unbedingt! Wie wäre es mit Samstag? Wir könnten wandern gehen.", "en": "Definitely! How about Saturday? We could go hiking." },
+        { "speaker": 1, "de": "Super Idee. Ich bringe Brötchen mit.", "en": "Great idea. I'll bring bread rolls." },
+        { "speaker": 0, "de": "Und ich den Kaffee. Wie früher!", "en": "And I'll bring the coffee. Like old times!" }
+      ]
+    },
+    {
+      "title": "Ein Rat unter Freunden",
+      "titleEn": "Advice between friends",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Du wirkst heute so nachdenklich. Ist alles in Ordnung?", "en": "You seem so thoughtful today. Is everything okay?" },
+        { "speaker": 1, "de": "Ehrlich gesagt vermisse ich meine Familie gerade sehr.", "en": "To be honest, I'm missing my family a lot at the moment." },
+        { "speaker": 0, "de": "Das verstehe ich. Wann hast du sie das letzte Mal gesehen?", "en": "I understand that. When did you last see them?" },
+        { "speaker": 1, "de": "Vor über einem Jahr.", "en": "Over a year ago." },
+        { "speaker": 0, "de": "Das ist lange. Kannst du sie nicht im Sommer besuchen?", "en": "That's a long time. Can't you visit them in the summer?" },
+        { "speaker": 1, "de": "Vielleicht. Ich muss schauen, ob ich Urlaub bekomme.", "en": "Maybe. I have to see whether I can get time off." },
+        { "speaker": 0, "de": "Und bis dahin bin ich für dich da. Du kannst mich immer anrufen.", "en": "And until then I'm here for you. You can always call me." },
+        { "speaker": 1, "de": "Danke, Lena. Das bedeutet mir viel.", "en": "Thanks, Lena. That means a lot to me." }
+      ]
+    },
+    {
+      "title": "Wie findet man Freunde?",
+      "titleEn": "How do you make friends?",
+      "speakers": ["Sophie", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ich bin neu in der Stadt und kenne noch niemanden. Hast du einen Tipp?", "en": "I'm new in town and don't know anyone yet. Do you have any tips?" },
+        { "speaker": 1, "de": "Mir hat ein Verein sehr geholfen. Ich laufe in einem Laufverein.", "en": "A club really helped me. I run with a running club." },
+        { "speaker": 0, "de": "Ich bin leider nicht so sportlich.", "en": "Unfortunately I'm not very sporty." },
+        { "speaker": 1, "de": "Dann komm doch mal mit ins Sprachcafé. Da sind alle offen und nett.", "en": "Then come along to the language café some time. Everyone there is open and friendly." },
+        { "speaker": 0, "de": "Muss man dort gut Deutsch sprechen?", "en": "Do you have to speak good German there?" },
+        { "speaker": 1, "de": "Nein, überhaupt nicht. Jeder lernt etwas.", "en": "No, not at all. Everyone's learning something." },
+        { "speaker": 0, "de": "Okay, dann komme ich am Mittwoch mit!", "en": "Okay, then I'll come with you on Wednesday!" }
+      ]
+    }
+  ]
+}

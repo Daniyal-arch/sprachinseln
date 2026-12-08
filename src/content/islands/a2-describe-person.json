@@ -1,0 +1,102 @@
+{
+  "id": "a2-describe-person",
+  "level": "A2",
+  "topic": "Describing people",
+  "title": "Mein bester Freund",
+  "titleEn": "My best friend",
+  "lines": [
+    { "de": "Ich möchte Ihnen von meinem besten Freund erzählen.", "en": "I'd like to tell you about my best friend." },
+    { "de": "Er heißt Jonas und ist achtundzwanzig Jahre alt.", "en": "His name is Jonas and he's twenty-eight." },
+    { "de": "Wir haben uns vor zwei Jahren kennengelernt.", "en": "We met two years ago." },
+    { "de": "Jonas ist groß und schlank.", "en": "Jonas is tall and slim." },
+    { "de": "Er hat kurze, blonde Haare und blaue Augen.", "en": "He has short blond hair and blue eyes." },
+    { "de": "Meistens trägt er Jeans und einen Pullover.", "en": "He usually wears jeans and a jumper." },
+    { "de": "Er ist sehr hilfsbereit und geduldig.", "en": "He's very helpful and patient." },
+    { "de": "Wenn ich ein Problem habe, kann ich ihn immer anrufen.", "en": "If I have a problem, I can always call him." },
+    { "de": "Außerdem ist er wahnsinnig lustig.", "en": "He's also incredibly funny." },
+    { "de": "Manchmal ist er ein bisschen chaotisch.", "en": "Sometimes he's a bit chaotic." },
+    { "de": "Er kommt zum Beispiel oft zu spät.", "en": "For example, he's often late." },
+    { "de": "Aber das finde ich nicht so schlimm.", "en": "But I don't think that's too bad." },
+    { "de": "Wir haben viele gemeinsame Interessen.", "en": "We have lots of shared interests." },
+    { "de": "Wir kochen beide gern und spielen Fußball.", "en": "We both like cooking and playing football." },
+    { "de": "Mit ihm übe ich auch mein Deutsch.", "en": "I also practise my German with him." },
+    { "de": "Er korrigiert mich immer sehr nett.", "en": "He always corrects me very kindly." },
+    { "de": "Ich finde, ein guter Freund ist wie ein Bruder.", "en": "I think a good friend is like a brother." },
+    { "de": "Wie ist Ihr bester Freund oder Ihre beste Freundin?", "en": "What is your best friend like?" }
+  ],
+  "chunks": [
+    { "de": "von … erzählen", "en": "to tell about …" },
+    { "de": "Er / Sie hat … Haare und … Augen.", "en": "He / She has … hair and … eyes." },
+    { "de": "Er / Sie trägt …", "en": "He / She wears …" },
+    { "de": "Wenn ich …, kann ich …", "en": "If / When I …, I can …" },
+    { "de": "gemeinsame Interessen", "en": "shared interests" },
+    { "de": "Wie ist …?", "en": "What is … like?" }
+  ],
+  "words": [
+    { "de": "groß", "en": "tall, big", "type": "adj", "emoji": "📏" },
+    { "de": "klein", "en": "short, small", "type": "adj" },
+    { "de": "schlank", "en": "slim", "type": "adj" },
+    { "de": "Haar", "en": "hair", "type": "noun", "article": "das", "plural": "Haare", "emoji": "💇" },
+    { "de": "Auge", "en": "eye", "type": "noun", "article": "das", "plural": "Augen", "emoji": "👁️" },
+    { "de": "blond", "en": "blond", "type": "adj", "emoji": "👱" },
+    { "de": "Pullover", "en": "jumper, sweater", "type": "noun", "article": "der", "plural": "Pullover", "emoji": "🧶" },
+    { "de": "Jeans", "en": "jeans", "type": "noun", "article": "die", "plural": "Jeans", "emoji": "👖" },
+    { "de": "Brille", "en": "glasses", "type": "noun", "article": "die", "plural": "Brillen", "emoji": "👓" },
+    { "de": "Bart", "en": "beard", "type": "noun", "article": "der", "plural": "Bärte", "emoji": "🧔" },
+    { "de": "hilfsbereit", "en": "helpful", "type": "adj", "emoji": "🤝" },
+    { "de": "geduldig", "en": "patient", "type": "adj" },
+    { "de": "chaotisch", "en": "chaotic, messy", "type": "adj", "emoji": "🌀" },
+    { "de": "gemeinsam", "en": "shared, together", "type": "adj" },
+    { "de": "Interesse", "en": "interest", "type": "noun", "article": "das", "plural": "Interessen" },
+    { "de": "erzählen", "en": "to tell", "type": "verb", "emoji": "🗨️" },
+    { "de": "tragen", "en": "to wear; to carry", "type": "verb", "emoji": "👕" },
+    { "de": "üben", "en": "to practise", "type": "verb", "emoji": "🔁" }
+  ],
+  "dialogues": [
+    {
+      "title": "Wie sieht er aus?",
+      "titleEn": "What does he look like?",
+      "speakers": ["Mia", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ich hole deinen Freund Jonas heute am Bahnhof ab. Wie sieht er aus?", "en": "I'm picking your friend Jonas up from the station today. What does he look like?" },
+        { "speaker": 1, "de": "Er ist groß und hat kurze, blonde Haare.", "en": "He's tall and has short blond hair." },
+        { "speaker": 0, "de": "Trägt er eine Brille?", "en": "Does he wear glasses?" },
+        { "speaker": 1, "de": "Nein, aber er hat einen Bart.", "en": "No, but he has a beard." },
+        { "speaker": 0, "de": "Und was trägt er heute?", "en": "And what's he wearing today?" },
+        { "speaker": 1, "de": "Eine Jeans und einen grünen Pullover, glaube ich.", "en": "Jeans and a green jumper, I think." },
+        { "speaker": 0, "de": "Okay, ich finde ihn bestimmt.", "en": "Okay, I'm sure I'll find him." },
+        { "speaker": 1, "de": "Aber Achtung: Er kommt oft zu spät!", "en": "But watch out: he's often late!" }
+      ]
+    },
+    {
+      "title": "Die neue Kollegin",
+      "titleEn": "The new colleague",
+      "speakers": ["Jonas", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Wie ist eure neue Kollegin?", "en": "What's your new colleague like?" },
+        { "speaker": 1, "de": "Sehr nett! Sie ist freundlich und geduldig.", "en": "Very nice! She's friendly and patient." },
+        { "speaker": 0, "de": "Woher kommt sie?", "en": "Where's she from?" },
+        { "speaker": 1, "de": "Aus Hamburg. Sie ist erst seit einer Woche hier.", "en": "From Hamburg. She's only been here for a week." },
+        { "speaker": 0, "de": "Und? Versteht ihr euch gut?", "en": "And? Do you get on well?" },
+        { "speaker": 1, "de": "Ja, wir haben viele gemeinsame Interessen. Sie spielt auch Fußball!", "en": "Yes, we have lots in common. She plays football too!" },
+        { "speaker": 0, "de": "Dann bring sie doch am Samstag mit!", "en": "Then bring her along on Saturday!" },
+        { "speaker": 1, "de": "Gute Idee, ich frage sie.", "en": "Good idea, I'll ask her." }
+      ]
+    },
+    {
+      "title": "Stärken und Schwächen",
+      "titleEn": "Strengths and weaknesses",
+      "speakers": ["Sophie", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Wie würdest du dich beschreiben?", "en": "How would you describe yourself?" },
+        { "speaker": 1, "de": "Hmm … ich bin ruhig und ziemlich ordentlich.", "en": "Hmm … I'm calm and fairly tidy." },
+        { "speaker": 0, "de": "Und was sind deine Schwächen?", "en": "And what are your weaknesses?" },
+        { "speaker": 1, "de": "Ich bin manchmal ungeduldig.", "en": "I'm sometimes impatient." },
+        { "speaker": 0, "de": "Beim Deutschlernen auch?", "en": "When learning German too?" },
+        { "speaker": 1, "de": "Ja! Ich möchte immer alles sofort verstehen.", "en": "Yes! I always want to understand everything straight away." },
+        { "speaker": 0, "de": "Das ist normal. Du machst das super!", "en": "That's normal. You're doing great!" },
+        { "speaker": 1, "de": "Danke, das ist lieb von dir.", "en": "Thanks, that's sweet of you." }
+      ]
+    }
+  ]
+}

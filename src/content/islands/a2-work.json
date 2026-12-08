@@ -1,0 +1,102 @@
+{
+  "id": "a2-work",
+  "level": "A2",
+  "topic": "Work",
+  "title": "Mein Arbeitstag",
+  "titleEn": "My working day",
+  "lines": [
+    { "de": "Ich arbeite seit einem Jahr in einem Büro.", "en": "I've been working in an office for a year." },
+    { "de": "Mein Arbeitstag beginnt um halb neun.", "en": "My working day starts at half past eight." },
+    { "de": "Zuerst lese ich meine E-Mails.", "en": "First I read my emails." },
+    { "de": "Dann haben wir oft eine kurze Besprechung.", "en": "Then we often have a short meeting." },
+    { "de": "Mein Team ist sehr international.", "en": "My team is very international." },
+    { "de": "Meine Kollegen kommen aus fünf verschiedenen Ländern.", "en": "My colleagues come from five different countries." },
+    { "de": "Wir sprechen meistens Deutsch, manchmal auch Englisch.", "en": "We mostly speak German, sometimes English too." },
+    { "de": "Ich arbeite viel am Computer.", "en": "I work a lot at the computer." },
+    { "de": "Außerdem telefoniere ich mit Kunden.", "en": "I also talk to customers on the phone." },
+    { "de": "Das war am Anfang schwierig für mich.", "en": "That was difficult for me at the beginning." },
+    { "de": "Aber jetzt klappt es immer besser.", "en": "But now it's going better and better." },
+    { "de": "Um zwölf Uhr gehen wir zusammen in die Kantine.", "en": "At twelve we go to the canteen together." },
+    { "de": "Meine Chefin ist streng, aber fair.", "en": "My boss is strict but fair." },
+    { "de": "Ich habe flexible Arbeitszeiten.", "en": "I have flexible working hours." },
+    { "de": "Freitags arbeite ich im Homeoffice.", "en": "On Fridays I work from home." },
+    { "de": "Ich habe dreißig Tage Urlaub im Jahr.", "en": "I have thirty days' holiday a year." },
+    { "de": "Normalerweise mache ich um fünf Uhr Feierabend.", "en": "Normally I finish work at five." },
+    { "de": "Ich bin mit meiner Arbeit zufrieden.", "en": "I'm happy with my job." }
+  ],
+  "chunks": [
+    { "de": "seit einem Jahr", "en": "for a year (and still now)" },
+    { "de": "am Anfang", "en": "at the beginning" },
+    { "de": "Es klappt immer besser.", "en": "It's going better and better." },
+    { "de": "im Homeoffice arbeiten", "en": "to work from home" },
+    { "de": "Feierabend machen", "en": "to finish work for the day" },
+    { "de": "mit … zufrieden sein", "en": "to be happy / satisfied with …" }
+  ],
+  "words": [
+    { "de": "Büro", "en": "office", "type": "noun", "article": "das", "plural": "Büros", "emoji": "🏢" },
+    { "de": "Arbeit", "en": "work, job", "type": "noun", "article": "die", "plural": "Arbeiten", "emoji": "💼" },
+    { "de": "Kollege", "en": "colleague (male)", "type": "noun", "article": "der", "plural": "Kollegen", "emoji": "👥" },
+    { "de": "Kollegin", "en": "colleague (female)", "type": "noun", "article": "die", "plural": "Kolleginnen" },
+    { "de": "Chefin", "en": "boss (female)", "type": "noun", "article": "die", "plural": "Chefinnen", "emoji": "👩‍💼" },
+    { "de": "Chef", "en": "boss (male)", "type": "noun", "article": "der", "plural": "Chefs", "emoji": "👔" },
+    { "de": "Besprechung", "en": "meeting", "type": "noun", "article": "die", "plural": "Besprechungen", "emoji": "🗣️" },
+    { "de": "Kunde", "en": "customer, client", "type": "noun", "article": "der", "plural": "Kunden", "emoji": "🤝" },
+    { "de": "Computer", "en": "computer", "type": "noun", "article": "der", "plural": "Computer", "emoji": "💻" },
+    { "de": "Kantine", "en": "canteen", "type": "noun", "article": "die", "plural": "Kantinen", "emoji": "🍽️" },
+    { "de": "Feierabend", "en": "end of the working day", "type": "noun", "article": "der", "plural": "Feierabende", "emoji": "🎉" },
+    { "de": "Homeoffice", "en": "working from home", "type": "noun", "article": "das", "plural": "–", "emoji": "🏠" },
+    { "de": "schwierig", "en": "difficult", "type": "adj" },
+    { "de": "zufrieden", "en": "satisfied, happy", "type": "adj", "emoji": "🙂" },
+    { "de": "streng", "en": "strict", "type": "adj" },
+    { "de": "Land", "en": "country", "type": "noun", "article": "das", "plural": "Länder", "emoji": "🌍" },
+    { "de": "beginnen", "en": "to begin, to start", "type": "verb", "emoji": "▶️" },
+    { "de": "klappen", "en": "to work out (informal)", "type": "verb", "emoji": "✅" },
+    { "de": "Bestellung", "en": "order", "type": "noun", "article": "die", "plural": "Bestellungen", "emoji": "📦" }
+  ],
+  "dialogues": [
+    {
+      "title": "Der erste Tag",
+      "titleEn": "The first day",
+      "speakers": ["Frau Schneider", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Herzlich willkommen im Team, Daniyal!", "en": "Welcome to the team, Daniyal!" },
+        { "speaker": 1, "de": "Vielen Dank! Ich freue mich sehr.", "en": "Thank you very much! I'm really pleased." },
+        { "speaker": 0, "de": "Hier sind Ihr Schreibtisch und Ihr Computer.", "en": "Here are your desk and your computer." },
+        { "speaker": 1, "de": "Super. Wann beginnt die Arbeit morgens?", "en": "Great. When does work start in the morning?" },
+        { "speaker": 0, "de": "Wir haben Gleitzeit. Die meisten kommen gegen neun.", "en": "We have flexitime. Most people come in around nine." },
+        { "speaker": 1, "de": "Und wo ist die Kantine?", "en": "And where's the canteen?" },
+        { "speaker": 0, "de": "Im Erdgeschoss. Um zwölf gehen wir zusammen.", "en": "On the ground floor. We go together at twelve." },
+        { "speaker": 1, "de": "Prima, dann komme ich mit.", "en": "Great, then I'll come along." }
+      ]
+    },
+    {
+      "title": "Ein Anruf vom Kunden",
+      "titleEn": "A call from a customer",
+      "speakers": ["Herr Wagner", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Guten Tag, Wagner hier, von der Firma Lux.", "en": "Hello, Wagner here, from the company Lux." },
+        { "speaker": 1, "de": "Guten Tag, Herr Wagner. Wie kann ich Ihnen helfen?", "en": "Hello, Mr Wagner. How can I help you?" },
+        { "speaker": 0, "de": "Ich habe meine Bestellung noch nicht bekommen.", "en": "I haven't received my order yet." },
+        { "speaker": 1, "de": "Das tut mir leid. Haben Sie die Bestellnummer?", "en": "I'm sorry about that. Do you have the order number?" },
+        { "speaker": 0, "de": "Ja, vier, sieben, zwei, eins.", "en": "Yes, four, seven, two, one." },
+        { "speaker": 1, "de": "Einen Moment … Die Lieferung kommt morgen.", "en": "One moment … The delivery is arriving tomorrow." },
+        { "speaker": 0, "de": "Gut, danke für die Information.", "en": "Good, thanks for the information." },
+        { "speaker": 1, "de": "Gern geschehen. Auf Wiederhören!", "en": "You're welcome. Goodbye!" }
+      ]
+    },
+    {
+      "title": "In der Mittagspause",
+      "titleEn": "During the lunch break",
+      "speakers": ["Ali", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Na, wie läuft's bei dir?", "en": "So, how's it going?" },
+        { "speaker": 1, "de": "Gut, aber heute habe ich viele Besprechungen.", "en": "Good, but I have lots of meetings today." },
+        { "speaker": 0, "de": "Ich auch. Und mein Chef ist heute sehr streng.", "en": "Me too. And my boss is very strict today." },
+        { "speaker": 1, "de": "Machst du heute früh Feierabend?", "en": "Are you finishing early today?" },
+        { "speaker": 0, "de": "Leider nicht. Erst um sechs.", "en": "Unfortunately not. Not until six." },
+        { "speaker": 1, "de": "Ich arbeite morgen im Homeoffice.", "en": "I'm working from home tomorrow." },
+        { "speaker": 0, "de": "Du Glücklicher!", "en": "Lucky you!" }
+      ]
+    }
+  ]
+}

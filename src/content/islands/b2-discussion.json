@@ -1,0 +1,102 @@
+{
+  "id": "b2-discussion",
+  "level": "B2",
+  "topic": "Discussing",
+  "title": "Meinungen vertreten",
+  "titleEn": "Expressing and defending opinions",
+  "lines": [
+    { "de": "In Diskussionen fällt es mir inzwischen leichter, meine Meinung zu sagen.", "en": "In discussions I now find it easier to give my opinion." },
+    { "de": "Dafür habe ich mir einige nützliche Formulierungen angeeignet.", "en": "For that I've picked up a few useful phrases." },
+    { "de": "Wenn ich etwas behaupte, beginne ich oft mit „Meiner Meinung nach …“.", "en": "When I claim something, I often start with “In my opinion …”." },
+    { "de": "Wichtig ist, dass man seine Meinung auch begründet.", "en": "It's important to also justify your opinion." },
+    { "de": "Am überzeugendsten sind konkrete Beispiele oder Zahlen.", "en": "Concrete examples or figures are the most convincing." },
+    { "de": "Wenn ich jemandem zustimme, sage ich: „Da haben Sie völlig recht.“", "en": "When I agree with someone, I say: “You're completely right there.”" },
+    { "de": "Widersprechen ist schwieriger, vor allem in einer Fremdsprache.", "en": "Disagreeing is more difficult, especially in a foreign language." },
+    { "de": "Ich versuche, dabei höflich, aber deutlich zu bleiben.", "en": "I try to remain polite but clear." },
+    { "de": "Zum Beispiel: „Das sehe ich etwas anders, und zwar aus folgendem Grund …“", "en": "For example: “I see that a bit differently, for the following reason …”" },
+    { "de": "Manchmal muss man den anderen auch unterbrechen.", "en": "Sometimes you also have to interrupt the other person." },
+    { "de": "Dann sage ich: „Darf ich kurz etwas dazu sagen?“", "en": "Then I say: “May I briefly say something about that?”" },
+    { "de": "Genauso wichtig ist es, gut zuzuhören.", "en": "It's just as important to listen well." },
+    { "de": "Oft entsteht ein Missverständnis, weil man zu schnell antwortet.", "en": "Misunderstandings often arise because people answer too quickly." },
+    { "de": "Deshalb fasse ich die Position des anderen manchmal kurz zusammen.", "en": "That's why I sometimes briefly summarise the other person's position." },
+    { "de": "„Wenn ich Sie richtig verstehe, meinen Sie, dass …“", "en": "“If I understand you correctly, you mean that …”" },
+    { "de": "Das zeigt Respekt und vermeidet unnötigen Streit.", "en": "That shows respect and avoids unnecessary arguments." },
+    { "de": "Am Ende muss man sich nicht immer einigen.", "en": "In the end you don't always have to agree." },
+    { "de": "Man kann auch unterschiedlicher Meinung sein und trotzdem respektvoll bleiben.", "en": "You can also have different opinions and still remain respectful." },
+    { "de": "Wie reagieren Sie, wenn jemand Ihnen widerspricht?", "en": "How do you react when someone disagrees with you?" }
+  ],
+  "chunks": [
+    { "de": "Meiner Meinung nach …", "en": "In my opinion …" },
+    { "de": "Da haben Sie völlig recht.", "en": "You're completely right there." },
+    { "de": "Das sehe ich etwas anders.", "en": "I see that a bit differently." },
+    { "de": "Darf ich kurz etwas dazu sagen?", "en": "May I briefly say something about that?" },
+    { "de": "Wenn ich Sie richtig verstehe, …", "en": "If I understand you correctly, …" },
+    { "de": "unterschiedlicher Meinung sein", "en": "to have different opinions" }
+  ],
+  "words": [
+    { "de": "Diskussion", "en": "discussion", "type": "noun", "article": "die", "plural": "Diskussionen", "emoji": "🗣️" },
+    { "de": "Meinung", "en": "opinion", "type": "noun", "article": "die", "plural": "Meinungen", "emoji": "💭" },
+    { "de": "Formulierung", "en": "wording, phrase", "type": "noun", "article": "die", "plural": "Formulierungen" },
+    { "de": "sich aneignen", "en": "to acquire, to pick up", "type": "verb" },
+    { "de": "behaupten", "en": "to claim, to assert", "type": "verb" },
+    { "de": "begründen", "en": "to justify, to give reasons for", "type": "verb" },
+    { "de": "überzeugend", "en": "convincing", "type": "adj" },
+    { "de": "zustimmen", "en": "to agree", "type": "verb", "emoji": "👍" },
+    { "de": "widersprechen", "en": "to contradict, to disagree", "type": "verb", "emoji": "✋" },
+    { "de": "deutlich", "en": "clear, clearly", "type": "adj" },
+    { "de": "Grund", "en": "reason; ground", "type": "noun", "article": "der", "plural": "Gründe" },
+    { "de": "unterbrechen", "en": "to interrupt", "type": "verb", "emoji": "⏸️" },
+    { "de": "Missverständnis", "en": "misunderstanding", "type": "noun", "article": "das", "plural": "Missverständnisse", "emoji": "❓" },
+    { "de": "zusammenfassen", "en": "to summarise", "type": "verb", "emoji": "📝" },
+    { "de": "Respekt", "en": "respect", "type": "noun", "article": "der", "plural": "–", "emoji": "🙇" },
+    { "de": "unnötig", "en": "unnecessary", "type": "adj" },
+    { "de": "sich einigen", "en": "to come to an agreement", "type": "verb", "emoji": "🤝" },
+    { "de": "respektvoll", "en": "respectful", "type": "adj" },
+    { "de": "Argument", "en": "argument (reason)", "type": "noun", "article": "das", "plural": "Argumente" }
+  ],
+  "dialogues": [
+    {
+      "title": "Autofreie Innenstadt?",
+      "titleEn": "A car-free city centre?",
+      "speakers": ["Herr Vogel", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ich halte eine autofreie Innenstadt für eine schlechte Idee. Die Geschäfte verlieren Kunden.", "en": "I think a car-free city centre is a bad idea. The shops will lose customers." },
+        { "speaker": 1, "de": "Das sehe ich etwas anders. In anderen Städten sind die Umsätze sogar gestiegen.", "en": "I see that a bit differently. In other cities, sales have actually gone up." },
+        { "speaker": 0, "de": "Wirklich? Haben Sie dafür ein Beispiel?", "en": "Really? Do you have an example?" },
+        { "speaker": 1, "de": "Ja, in Kopenhagen kommen viel mehr Menschen zu Fuß oder mit dem Rad in die Innenstadt.", "en": "Yes, in Copenhagen many more people come into the centre on foot or by bike." },
+        { "speaker": 0, "de": "Aber was ist mit älteren Menschen, die nicht gut laufen können?", "en": "But what about older people who can't walk well?" },
+        { "speaker": 1, "de": "Da haben Sie recht. Für sie bräuchte man gute Busverbindungen.", "en": "You're right there. They'd need good bus connections." },
+        { "speaker": 0, "de": "Also wären Sie für einen Kompromiss?", "en": "So you'd be in favour of a compromise?" },
+        { "speaker": 1, "de": "Genau. Weniger Autos, aber gute Alternativen für alle.", "en": "Exactly. Fewer cars, but good alternatives for everyone." }
+      ]
+    },
+    {
+      "title": "Darf ich kurz unterbrechen?",
+      "titleEn": "May I interrupt briefly?",
+      "speakers": ["Kollegin", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "… und deshalb sollten wir das Projekt auf nächstes Jahr verschieben.", "en": "… and that's why we should postpone the project until next year." },
+        { "speaker": 1, "de": "Darf ich kurz etwas dazu sagen?", "en": "May I briefly say something about that?" },
+        { "speaker": 0, "de": "Natürlich, bitte.", "en": "Of course, go ahead." },
+        { "speaker": 1, "de": "Wenn ich Sie richtig verstehe, fehlt uns vor allem Personal.", "en": "If I understand you correctly, what we mainly lack is staff." },
+        { "speaker": 0, "de": "Genau, das ist das Hauptproblem.", "en": "Exactly, that's the main problem." },
+        { "speaker": 1, "de": "Könnten wir nicht mit einem kleineren Teil des Projekts anfangen?", "en": "Couldn't we start with a smaller part of the project?" },
+        { "speaker": 0, "de": "Hm, das ist ein interessanter Vorschlag. Lassen Sie uns das prüfen.", "en": "Hm, that's an interesting suggestion. Let's look into it." }
+      ]
+    },
+    {
+      "title": "Unterschiedlicher Meinung",
+      "titleEn": "Agreeing to disagree",
+      "speakers": ["Tobias", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ich finde, Fleisch sollte viel teurer sein. Dann würden die Leute weniger davon essen.", "en": "I think meat should be much more expensive. Then people would eat less of it." },
+        { "speaker": 1, "de": "Ich verstehe dein Argument, aber das wäre unfair gegenüber Menschen mit wenig Geld.", "en": "I understand your point, but that would be unfair to people with little money." },
+        { "speaker": 0, "de": "Man könnte das Geld ja an die Bürger zurückgeben.", "en": "The money could be given back to the citizens." },
+        { "speaker": 1, "de": "Das klingt interessant, aber auch kompliziert.", "en": "That sounds interesting, but also complicated." },
+        { "speaker": 0, "de": "Ich glaube, wir werden uns heute nicht einigen.", "en": "I don't think we're going to agree today." },
+        { "speaker": 1, "de": "Das macht nichts. Wir können ruhig unterschiedlicher Meinung sein.", "en": "That doesn't matter. It's fine for us to have different opinions." },
+        { "speaker": 0, "de": "Genau. Komm, lass uns trotzdem zusammen essen gehen – vegetarisch!", "en": "Exactly. Come on, let's go and eat together anyway – vegetarian!" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "a1-home",
+  "level": "A1",
+  "topic": "Home",
+  "title": "Meine Wohnung",
+  "titleEn": "My flat",
+  "lines": [
+    { "de": "Ich wohne in einer kleinen Wohnung.", "en": "I live in a small flat." },
+    { "de": "Die Wohnung ist im dritten Stock.", "en": "The flat is on the third floor." },
+    { "de": "Leider gibt es keinen Aufzug.", "en": "Unfortunately there's no lift." },
+    { "de": "Sie hat zwei Zimmer, eine Küche und ein Bad.", "en": "It has two rooms, a kitchen and a bathroom." },
+    { "de": "Das Wohnzimmer ist hell und gemütlich.", "en": "The living room is bright and cosy." },
+    { "de": "Dort stehen ein Sofa, ein Tisch und ein Regal.", "en": "There's a sofa, a table and a shelf in there." },
+    { "de": "Im Schlafzimmer steht mein Bett.", "en": "My bed is in the bedroom." },
+    { "de": "Mein Schreibtisch steht am Fenster.", "en": "My desk is by the window." },
+    { "de": "Dort lerne ich jeden Tag Deutsch.", "en": "That's where I study German every day." },
+    { "de": "Die Küche ist klein, aber praktisch.", "en": "The kitchen is small but practical." },
+    { "de": "Ich habe auch einen Balkon.", "en": "I also have a balcony." },
+    { "de": "Im Sommer sitze ich gern draußen.", "en": "In summer I like sitting outside." },
+    { "de": "Die Miete ist nicht billig.", "en": "The rent isn't cheap." },
+    { "de": "Aber die Lage ist super.", "en": "But the location is great." },
+    { "de": "Der Supermarkt ist nur fünf Minuten entfernt.", "en": "The supermarket is only five minutes away." },
+    { "de": "Ich fühle mich hier wohl.", "en": "I feel at home here." }
+  ],
+  "chunks": [
+    { "de": "im dritten Stock", "en": "on the third floor" },
+    { "de": "Es gibt (keinen) …", "en": "There is (no) …" },
+    { "de": "Dort steht / stehen …", "en": "There is / are … (standing) there" },
+    { "de": "… Minuten entfernt", "en": "… minutes away" },
+    { "de": "Ich fühle mich wohl.", "en": "I feel comfortable / at home." }
+  ],
+  "words": [
+    { "de": "Wohnung", "en": "flat, apartment", "type": "noun", "article": "die", "plural": "Wohnungen", "emoji": "🏠" },
+    { "de": "Zimmer", "en": "room", "type": "noun", "article": "das", "plural": "Zimmer", "emoji": "🚪" },
+    { "de": "Wohnzimmer", "en": "living room", "type": "noun", "article": "das", "plural": "Wohnzimmer", "emoji": "🛋️" },
+    { "de": "Schlafzimmer", "en": "bedroom", "type": "noun", "article": "das", "plural": "Schlafzimmer", "emoji": "🛏️" },
+    { "de": "Sofa", "en": "sofa", "type": "noun", "article": "das", "plural": "Sofas", "emoji": "🛋️" },
+    { "de": "Tisch", "en": "table", "type": "noun", "article": "der", "plural": "Tische" },
+    { "de": "Stuhl", "en": "chair", "type": "noun", "article": "der", "plural": "Stühle", "emoji": "🪑" },
+    { "de": "Regal", "en": "shelf", "type": "noun", "article": "das", "plural": "Regale", "emoji": "📚" },
+    { "de": "Fenster", "en": "window", "type": "noun", "article": "das", "plural": "Fenster", "emoji": "🪟" },
+    { "de": "Schreibtisch", "en": "desk", "type": "noun", "article": "der", "plural": "Schreibtische", "emoji": "🖥️" },
+    { "de": "Balkon", "en": "balcony", "type": "noun", "article": "der", "plural": "Balkone", "emoji": "🌿" },
+    { "de": "Aufzug", "en": "lift, elevator", "type": "noun", "article": "der", "plural": "Aufzüge", "emoji": "🛗" },
+    { "de": "Miete", "en": "rent", "type": "noun", "article": "die", "plural": "Mieten", "emoji": "💶" },
+    { "de": "Heizung", "en": "heating, radiator", "type": "noun", "article": "die", "plural": "Heizungen", "emoji": "🔥" },
+    { "de": "hell", "en": "bright, light", "type": "adj", "emoji": "💡" },
+    { "de": "gemütlich", "en": "cosy, comfortable", "type": "adj", "emoji": "🕯️" },
+    { "de": "wohnen", "en": "to live (somewhere)", "type": "verb", "emoji": "🏡" },
+    { "de": "Lage", "en": "location", "type": "noun", "article": "die", "plural": "Lagen", "emoji": "📍" }
+  ],
+  "dialogues": [
+    {
+      "title": "Wie ist deine Wohnung?",
+      "titleEn": "What's your flat like?",
+      "speakers": ["Tobias", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Wohnst du allein?", "en": "Do you live alone?" },
+        { "speaker": 1, "de": "Ja, ich habe eine kleine Wohnung.", "en": "Yes, I have a small flat." },
+        { "speaker": 0, "de": "Wie viele Zimmer hat sie?", "en": "How many rooms does it have?" },
+        { "speaker": 1, "de": "Zwei Zimmer, Küche und Bad.", "en": "Two rooms, kitchen and bathroom." },
+        { "speaker": 0, "de": "Und ist sie hell?", "en": "And is it bright?" },
+        { "speaker": 1, "de": "Ja, sehr hell. Und ich habe einen Balkon!", "en": "Yes, very bright. And I have a balcony!" },
+        { "speaker": 0, "de": "Toll! Ist die Miete teuer?", "en": "Great! Is the rent expensive?" },
+        { "speaker": 1, "de": "Ein bisschen. Aber die Lage ist super.", "en": "A bit. But the location is great." }
+      ]
+    },
+    {
+      "title": "Hilfe beim Umzug",
+      "titleEn": "Help with the move",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Wohin kommt das Sofa?", "en": "Where does the sofa go?" },
+        { "speaker": 1, "de": "Ins Wohnzimmer, bitte. Neben das Fenster.", "en": "Into the living room, please. Next to the window." },
+        { "speaker": 0, "de": "Und der Schreibtisch?", "en": "And the desk?" },
+        { "speaker": 1, "de": "Der kommt ins Schlafzimmer.", "en": "That goes into the bedroom." },
+        { "speaker": 0, "de": "Puh, es gibt keinen Aufzug, oder?", "en": "Phew, there's no lift, is there?" },
+        { "speaker": 1, "de": "Leider nicht. Dritter Stock!", "en": "Unfortunately not. Third floor!" },
+        { "speaker": 0, "de": "Dann brauche ich gleich eine Pause.", "en": "Then I'll need a break soon." },
+        { "speaker": 1, "de": "Klar! Ich koche uns einen Kaffee.", "en": "Sure! I'll make us a coffee." }
+      ]
+    },
+    {
+      "title": "Die Heizung ist kalt",
+      "titleEn": "The heating is cold",
+      "speakers": ["Hausmeister", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Guten Tag, hier ist Daniyal aus dem dritten Stock.", "en": "Hello, this is Daniyal from the third floor." },
+        { "speaker": 0, "de": "Guten Tag! Was kann ich für Sie tun?", "en": "Hello! What can I do for you?" },
+        { "speaker": 1, "de": "Die Heizung im Wohnzimmer ist kalt.", "en": "The radiator in the living room is cold." },
+        { "speaker": 0, "de": "Seit wann?", "en": "Since when?" },
+        { "speaker": 1, "de": "Seit gestern.", "en": "Since yesterday." },
+        { "speaker": 0, "de": "Okay, ich komme morgen um zehn Uhr. Passt das?", "en": "Okay, I'll come tomorrow at ten. Does that suit you?" },
+        { "speaker": 1, "de": "Ja, das passt. Vielen Dank!", "en": "Yes, that works. Thank you very much!" },
+        { "speaker": 0, "de": "Gern. Bis morgen!", "en": "You're welcome. See you tomorrow!" }
+      ]
+    }
+  ]
+}

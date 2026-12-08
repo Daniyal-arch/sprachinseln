@@ -1,0 +1,99 @@
+{
+  "id": "c1-digital-society",
+  "level": "C1",
+  "topic": "Society and technology",
+  "title": "Die digitale Gesellschaft",
+  "titleEn": "The digital society",
+  "lines": [
+    { "de": "Die Digitalisierung hat sämtliche Lebensbereiche in einem Ausmaß verändert, das noch vor zwanzig Jahren kaum vorstellbar war.", "en": "Digitalisation has changed every area of life to an extent that was barely imaginable twenty years ago." },
+    { "de": "Informationen sind jederzeit und nahezu überall abrufbar.", "en": "Information can be accessed at any time and almost anywhere." },
+    { "de": "Dies birgt zweifellos enorme Chancen, etwa im Bildungs- oder Gesundheitswesen.", "en": "This undoubtedly holds enormous opportunities, for example in education or healthcare." },
+    { "de": "Gleichzeitig stellt uns die ständige Erreichbarkeit vor neue Herausforderungen.", "en": "At the same time, being constantly reachable presents us with new challenges." },
+    { "de": "Viele Menschen klagen über Reizüberflutung und Konzentrationsschwierigkeiten.", "en": "Many people complain of sensory overload and difficulty concentrating." },
+    { "de": "Hinzu kommt, dass Algorithmen zunehmend bestimmen, welche Inhalte wir zu sehen bekommen.", "en": "In addition, algorithms increasingly determine which content we get to see." },
+    { "de": "Dadurch besteht die Gefahr, dass wir uns in sogenannten Filterblasen bewegen.", "en": "As a result, there's a danger that we move in so-called filter bubbles." },
+    { "de": "Wer nur noch Meinungen wahrnimmt, die seine eigene bestätigen, verliert den Blick für andere Perspektiven.", "en": "Anyone who only perceives opinions that confirm their own loses sight of other perspectives." },
+    { "de": "Dies kann langfristig zur Spaltung der Gesellschaft beitragen.", "en": "In the long term this can contribute to the division of society." },
+    { "de": "Darüber hinaus wirft die massenhafte Erhebung persönlicher Daten ethische Fragen auf.", "en": "Furthermore, the mass collection of personal data raises ethical questions." },
+    { "de": "Nicht selten zahlen wir für vermeintlich kostenlose Dienste mit unserer Privatsphäre.", "en": "Not infrequently, we pay for supposedly free services with our privacy." },
+    { "de": "Es wäre jedoch verfehlt, die Digitalisierung pauschal zu verteufeln.", "en": "However, it would be wrong to demonise digitalisation across the board." },
+    { "de": "Entscheidend ist vielmehr, dass wir eine umfassende Medienkompetenz entwickeln.", "en": "What's crucial, rather, is that we develop comprehensive media literacy." },
+    { "de": "Dazu gehört, Quellen kritisch zu prüfen und das eigene Nutzungsverhalten zu reflektieren.", "en": "This includes critically checking sources and reflecting on your own usage behaviour." },
+    { "de": "Schulen spielen dabei eine Schlüsselrolle, aber auch Eltern stehen in der Verantwortung.", "en": "Schools play a key role here, but parents also bear responsibility." },
+    { "de": "Ferner bedarf es verbindlicher gesetzlicher Rahmenbedingungen für große Technologiekonzerne.", "en": "Furthermore, binding legal frameworks are needed for large technology companies." },
+    { "de": "Nur so lässt sich das Potenzial der Digitalisierung verantwortungsvoll nutzen.", "en": "Only in this way can the potential of digitalisation be used responsibly." },
+    { "de": "Wo sehen Sie persönlich die größten Risiken der digitalen Welt?", "en": "Where do you personally see the greatest risks of the digital world?" }
+  ],
+  "chunks": [
+    { "de": "in einem Ausmaß, das …", "en": "to an extent that …" },
+    { "de": "Chancen bergen", "en": "to hold opportunities" },
+    { "de": "jemanden vor eine Herausforderung stellen", "en": "to present someone with a challenge" },
+    { "de": "Fragen aufwerfen", "en": "to raise questions" },
+    { "de": "Es wäre verfehlt, … zu …", "en": "It would be wrong to …" },
+    { "de": "Es bedarf + Genitiv", "en": "… is needed / required" }
+  ],
+  "words": [
+    { "de": "Digitalisierung", "en": "digitalisation", "type": "noun", "article": "die", "plural": "–", "emoji": "💻" },
+    { "de": "Ausmaß", "en": "extent, scale", "type": "noun", "article": "das", "plural": "Ausmaße" },
+    { "de": "abrufbar", "en": "retrievable, accessible", "type": "adj" },
+    { "de": "bergen", "en": "to hold, to contain (risks, chances)", "type": "verb" },
+    { "de": "Erreichbarkeit", "en": "being reachable, availability", "type": "noun", "article": "die", "plural": "–", "emoji": "📶" },
+    { "de": "Herausforderung", "en": "challenge", "type": "noun", "article": "die", "plural": "Herausforderungen", "emoji": "🧗" },
+    { "de": "Reizüberflutung", "en": "sensory overload", "type": "noun", "article": "die", "plural": "–", "emoji": "🤯" },
+    { "de": "Algorithmus", "en": "algorithm", "type": "noun", "article": "der", "plural": "Algorithmen", "emoji": "🧮" },
+    { "de": "Filterblase", "en": "filter bubble", "type": "noun", "article": "die", "plural": "Filterblasen", "emoji": "🫧" },
+    { "de": "wahrnehmen", "en": "to perceive", "type": "verb" },
+    { "de": "Spaltung", "en": "division, split", "type": "noun", "article": "die", "plural": "Spaltungen" },
+    { "de": "Erhebung", "en": "collection (of data); survey", "type": "noun", "article": "die", "plural": "Erhebungen" },
+    { "de": "vermeintlich", "en": "supposed, supposedly", "type": "adj" },
+    { "de": "Privatsphäre", "en": "privacy", "type": "noun", "article": "die", "plural": "–", "emoji": "🔒" },
+    { "de": "verteufeln", "en": "to demonise", "type": "verb" },
+    { "de": "Medienkompetenz", "en": "media literacy", "type": "noun", "article": "die", "plural": "–" },
+    { "de": "verbindlich", "en": "binding", "type": "adj" },
+    { "de": "Rahmenbedingung", "en": "framework condition", "type": "noun", "article": "die", "plural": "Rahmenbedingungen" },
+    { "de": "Konzern", "en": "corporation, group", "type": "noun", "article": "der", "plural": "Konzerne", "emoji": "🏢" }
+  ],
+  "dialogues": [
+    {
+      "title": "Podiumsdiskussion",
+      "titleEn": "Panel discussion",
+      "speakers": ["Moderatorin", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Sind soziale Netzwerke Ihrer Ansicht nach eine Gefahr für die Demokratie?", "en": "In your view, are social networks a danger to democracy?" },
+        { "speaker": 1, "de": "Eine Gefahr an sich sind sie nicht, aber sie können bestehende Konflikte verschärfen.", "en": "They're not a danger in themselves, but they can intensify existing conflicts." },
+        { "speaker": 0, "de": "Inwiefern?", "en": "In what way?" },
+        { "speaker": 1, "de": "Algorithmen belohnen Inhalte, die starke Emotionen auslösen – und das sind oft extreme Positionen.", "en": "Algorithms reward content that triggers strong emotions – and that's often extreme positions." },
+        { "speaker": 0, "de": "Was müsste sich Ihrer Meinung nach ändern?", "en": "What would have to change, in your opinion?" },
+        { "speaker": 1, "de": "Die Plattformen sollten offenlegen müssen, nach welchen Kriterien sie Inhalte anzeigen.", "en": "Platforms should be required to disclose the criteria by which they display content." },
+        { "speaker": 0, "de": "Das fordern viele. Wird das reichen?", "en": "Many people demand that. Will it be enough?" },
+        { "speaker": 1, "de": "Allein sicher nicht. Wir brauchen zusätzlich mehr Medienkompetenz an Schulen.", "en": "Certainly not on its own. We additionally need more media literacy in schools." }
+      ]
+    },
+    {
+      "title": "Ständig erreichbar",
+      "titleEn": "Always available",
+      "speakers": ["Sophie", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ich bekomme selbst im Urlaub Nachrichten von meinem Chef. Das zermürbt mich.", "en": "I get messages from my boss even on holiday. It's wearing me down." },
+        { "speaker": 1, "de": "Hast du ihm schon klargemacht, dass du dann nicht erreichbar bist?", "en": "Have you made it clear to him that you're not available then?" },
+        { "speaker": 0, "de": "Ich traue mich nicht so richtig. Ich will nicht als unmotiviert gelten.", "en": "I don't really dare. I don't want to be seen as unmotivated." },
+        { "speaker": 1, "de": "Das kann ich nachvollziehen, aber Erholung ist schließlich auch im Interesse der Firma.", "en": "I can understand that, but rest is in the company's interest too, after all." },
+        { "speaker": 0, "de": "Stimmt. In Frankreich gibt es ja sogar ein Recht auf Nichterreichbarkeit.", "en": "True. In France there's even a right to disconnect." },
+        { "speaker": 1, "de": "Genau. Vielleicht hilft dir das als Argument im Gespräch.", "en": "Exactly. Maybe that'll help you as an argument in the conversation." }
+      ]
+    },
+    {
+      "title": "Kostenlos?",
+      "titleEn": "Free of charge?",
+      "speakers": ["Jonas", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ich verstehe nicht, warum du für deinen E-Mail-Dienst bezahlst. Es gibt doch kostenlose.", "en": "I don't understand why you pay for your email service. There are free ones, after all." },
+        { "speaker": 1, "de": "Vermeintlich kostenlos. In Wirklichkeit bezahlst du mit deinen Daten.", "en": "Supposedly free. In reality you pay with your data." },
+        { "speaker": 0, "de": "Aber ich habe doch nichts zu verbergen.", "en": "But I have nothing to hide." },
+        { "speaker": 1, "de": "Darum geht es nicht. Es geht darum, wer über deine Informationen bestimmt.", "en": "That's not the point. The point is who has control over your information." },
+        { "speaker": 0, "de": "So habe ich das noch nicht gesehen. Was kostet dein Dienst denn?", "en": "I hadn't seen it like that. So how much does your service cost?" },
+        { "speaker": 1, "de": "Drei Euro im Monat. Das ist mir meine Privatsphäre wert.", "en": "Three euros a month. My privacy is worth that to me." }
+      ]
+    }
+  ]
+}

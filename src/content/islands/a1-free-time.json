@@ -1,0 +1,98 @@
+{
+  "id": "a1-free-time",
+  "level": "A1",
+  "topic": "Hobbies",
+  "title": "Meine Freizeit",
+  "titleEn": "My free time",
+  "lines": [
+    { "de": "In meiner Freizeit mache ich gern Sport.", "en": "In my free time I like doing sport." },
+    { "de": "Zweimal pro Woche gehe ich ins Fitnessstudio.", "en": "Twice a week I go to the gym." },
+    { "de": "Am Wochenende spiele ich manchmal Fußball.", "en": "At the weekend I sometimes play football." },
+    { "de": "Ich koche auch sehr gern.", "en": "I also really like cooking." },
+    { "de": "Am liebsten koche ich für Freunde.", "en": "Most of all I like cooking for friends." },
+    { "de": "Ich lese gern Bücher und höre Musik.", "en": "I like reading books and listening to music." },
+    { "de": "Abends sehe ich oft Serien.", "en": "In the evenings I often watch series." },
+    { "de": "Natürlich auf Deutsch, mit Untertiteln!", "en": "In German, of course, with subtitles!" },
+    { "de": "Im Sommer fahre ich gern Fahrrad.", "en": "In summer I like cycling." },
+    { "de": "Ich mache auch gern Ausflüge.", "en": "I also like going on day trips." },
+    { "de": "Ich möchte mehr Leute kennenlernen.", "en": "I'd like to get to know more people." },
+    { "de": "Deshalb gehe ich jeden Mittwoch ins Sprachcafé.", "en": "That's why I go to the language café every Wednesday." },
+    { "de": "Dort sprechen wir Deutsch und spielen Spiele.", "en": "There we speak German and play games." },
+    { "de": "Das macht viel Spaß.", "en": "That's a lot of fun." },
+    { "de": "Was machen Sie gern in Ihrer Freizeit?", "en": "What do you like doing in your free time?" }
+  ],
+  "chunks": [
+    { "de": "Ich … gern.", "en": "I like …-ing." },
+    { "de": "am liebsten", "en": "most of all" },
+    { "de": "zweimal pro Woche", "en": "twice a week" },
+    { "de": "Fahrrad fahren", "en": "to ride a bike" },
+    { "de": "Das macht Spaß.", "en": "That's fun." }
+  ],
+  "words": [
+    { "de": "Freizeit", "en": "free time", "type": "noun", "article": "die", "plural": "–", "emoji": "🎉" },
+    { "de": "Sport", "en": "sport", "type": "noun", "article": "der", "plural": "–", "emoji": "🏃" },
+    { "de": "Fitnessstudio", "en": "gym", "type": "noun", "article": "das", "plural": "Fitnessstudios", "emoji": "🏋️" },
+    { "de": "Fußball", "en": "football, soccer", "type": "noun", "article": "der", "plural": "Fußbälle", "emoji": "⚽" },
+    { "de": "spielen", "en": "to play", "type": "verb", "emoji": "🎮" },
+    { "de": "lesen", "en": "to read", "type": "verb", "emoji": "📖" },
+    { "de": "Buch", "en": "book", "type": "noun", "article": "das", "plural": "Bücher", "emoji": "📚" },
+    { "de": "Musik", "en": "music", "type": "noun", "article": "die", "plural": "–", "emoji": "🎵" },
+    { "de": "Serie", "en": "series, TV show", "type": "noun", "article": "die", "plural": "Serien", "emoji": "📺" },
+    { "de": "Fahrrad", "en": "bicycle", "type": "noun", "article": "das", "plural": "Fahrräder", "emoji": "🚲" },
+    { "de": "Ausflug", "en": "trip, outing", "type": "noun", "article": "der", "plural": "Ausflüge", "emoji": "🗺️" },
+    { "de": "Freund", "en": "friend (male); boyfriend", "type": "noun", "article": "der", "plural": "Freunde", "emoji": "🧑‍🤝‍🧑" },
+    { "de": "kennenlernen", "en": "to get to know, to meet", "type": "verb", "emoji": "🤝" },
+    { "de": "Spiel", "en": "game", "type": "noun", "article": "das", "plural": "Spiele", "emoji": "🎲" },
+    { "de": "gern", "en": "gladly; (to like doing)", "type": "adv", "emoji": "❤️" },
+    { "de": "Woche", "en": "week", "type": "noun", "article": "die", "plural": "Wochen", "emoji": "📅" },
+    { "de": "See", "en": "lake", "type": "noun", "article": "der", "plural": "Seen", "emoji": "🏞️" }
+  ],
+  "dialogues": [
+    {
+      "title": "Fußball am Samstag",
+      "titleEn": "Football on Saturday",
+      "speakers": ["Jonas", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Was machst du am Wochenende?", "en": "What are you doing at the weekend?" },
+        { "speaker": 1, "de": "Am Samstag spiele ich Fußball.", "en": "On Saturday I'm playing football." },
+        { "speaker": 0, "de": "Cool! Wo spielt ihr?", "en": "Cool! Where do you play?" },
+        { "speaker": 1, "de": "Im Park, um elf Uhr. Kommst du mit?", "en": "In the park, at eleven. Do you want to come?" },
+        { "speaker": 0, "de": "Ich spiele nicht so gut.", "en": "I don't play very well." },
+        { "speaker": 1, "de": "Kein Problem, wir spielen nur zum Spaß.", "en": "No problem, we only play for fun." },
+        { "speaker": 0, "de": "Okay, dann komme ich gern!", "en": "Okay, then I'd love to come!" },
+        { "speaker": 1, "de": "Super! Bring Wasser mit.", "en": "Great! Bring some water." }
+      ]
+    },
+    {
+      "title": "Im Sprachcafé",
+      "titleEn": "At the language café",
+      "speakers": ["Sophie", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hallo! Bist du zum ersten Mal hier?", "en": "Hi! Are you here for the first time?" },
+        { "speaker": 1, "de": "Nein, ich komme jeden Mittwoch.", "en": "No, I come every Wednesday." },
+        { "speaker": 0, "de": "Was machst du gern in deiner Freizeit?", "en": "What do you like doing in your free time?" },
+        { "speaker": 1, "de": "Ich koche gern und ich lese viel.", "en": "I like cooking and I read a lot." },
+        { "speaker": 0, "de": "Was liest du gerade?", "en": "What are you reading at the moment?" },
+        { "speaker": 1, "de": "Ein Buch auf Deutsch, für Anfänger.", "en": "A book in German, for beginners." },
+        { "speaker": 0, "de": "Super! Und siehst du auch Serien?", "en": "Great! And do you watch series too?" },
+        { "speaker": 1, "de": "Ja, mit deutschen Untertiteln.", "en": "Yes, with German subtitles." },
+        { "speaker": 0, "de": "Das ist ein guter Tipp!", "en": "That's a good tip!" }
+      ]
+    },
+    {
+      "title": "Ein Ausflug an den See",
+      "titleEn": "A trip to the lake",
+      "speakers": ["Mia", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Am Sonntag mache ich einen Ausflug an den See. Hast du Lust?", "en": "On Sunday I'm going on a trip to the lake. Do you fancy it?" },
+        { "speaker": 1, "de": "Ja, gern! Wie fahren wir?", "en": "Yes, I'd love to! How are we getting there?" },
+        { "speaker": 0, "de": "Mit dem Fahrrad. Es ist nicht weit.", "en": "By bike. It's not far." },
+        { "speaker": 1, "de": "Ich habe leider kein Fahrrad.", "en": "Unfortunately I don't have a bike." },
+        { "speaker": 0, "de": "Kein Problem, du kannst meins nehmen.", "en": "No problem, you can take mine." },
+        { "speaker": 1, "de": "Danke! Soll ich etwas zu essen mitbringen?", "en": "Thanks! Shall I bring something to eat?" },
+        { "speaker": 0, "de": "Ja, gern. Du kochst doch so gut!", "en": "Yes, please. You cook so well, after all!" },
+        { "speaker": 1, "de": "Okay, ich mache einen Salat.", "en": "Okay, I'll make a salad." }
+      ]
+    }
+  ]
+}

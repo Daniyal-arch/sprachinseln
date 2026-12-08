@@ -1,0 +1,96 @@
+{
+  "id": "a2-birthday",
+  "level": "A2",
+  "topic": "Celebrations",
+  "title": "Eine Geburtstagsparty",
+  "titleEn": "A birthday party",
+  "lines": [
+    { "de": "Am Samstag ist meine Freundin Mia dreißig geworden.", "en": "On Saturday my friend Mia turned thirty." },
+    { "de": "Sie hat am Freitagabend in ihren Geburtstag hineingefeiert.", "en": "On Friday evening she celebrated into her birthday." },
+    { "de": "Sie hat mich vor zwei Wochen eingeladen.", "en": "She invited me two weeks ago." },
+    { "de": "Ich habe mich sehr über die Einladung gefreut.", "en": "I was really pleased about the invitation." },
+    { "de": "Zuerst wusste ich nicht, was ich ihr schenken soll.", "en": "At first I didn't know what to give her." },
+    { "de": "Dann habe ich ihr ein Buch und Blumen gekauft.", "en": "Then I bought her a book and flowers." },
+    { "de": "Die Party war in ihrem Garten.", "en": "The party was in her garden." },
+    { "de": "Es waren ungefähr dreißig Gäste da.", "en": "There were about thirty guests there." },
+    { "de": "Alle haben etwas zu essen mitgebracht.", "en": "Everyone brought something to eat." },
+    { "de": "Ich habe einen Schokoladenkuchen gebacken.", "en": "I baked a chocolate cake." },
+    { "de": "Um Mitternacht haben wir alle „Happy Birthday“ gesungen.", "en": "At midnight we all sang “Happy Birthday”." },
+    { "de": "Vorher darf man nicht gratulieren.", "en": "You mustn't congratulate someone before that." },
+    { "de": "Das bringt in Deutschland Unglück!", "en": "In Germany that brings bad luck!" },
+    { "de": "Ich habe viele neue Leute kennengelernt.", "en": "I met lots of new people." },
+    { "de": "Wir haben bis zwei Uhr morgens getanzt.", "en": "We danced until two in the morning." },
+    { "de": "Am nächsten Tag war ich ziemlich müde.", "en": "The next day I was pretty tired." },
+    { "de": "Aber die Party hat sich wirklich gelohnt.", "en": "But the party was really worth it." }
+  ],
+  "chunks": [
+    { "de": "… Jahre alt werden", "en": "to turn … (years old)" },
+    { "de": "sich über … freuen", "en": "to be pleased about …" },
+    { "de": "jemandem etwas schenken", "en": "to give someone something (as a present)" },
+    { "de": "Herzlichen Glückwunsch zum Geburtstag!", "en": "Happy birthday!" },
+    { "de": "Das hat sich gelohnt.", "en": "That was worth it." }
+  ],
+  "words": [
+    { "de": "Geburtstag", "en": "birthday", "type": "noun", "article": "der", "plural": "Geburtstage", "emoji": "🎂" },
+    { "de": "Einladung", "en": "invitation", "type": "noun", "article": "die", "plural": "Einladungen", "emoji": "💌" },
+    { "de": "einladen", "en": "to invite", "type": "verb", "emoji": "✉️" },
+    { "de": "Geschenk", "en": "present, gift", "type": "noun", "article": "das", "plural": "Geschenke", "emoji": "🎁" },
+    { "de": "schenken", "en": "to give (as a present)", "type": "verb", "emoji": "🎁" },
+    { "de": "Blume", "en": "flower", "type": "noun", "article": "die", "plural": "Blumen", "emoji": "💐" },
+    { "de": "Garten", "en": "garden", "type": "noun", "article": "der", "plural": "Gärten", "emoji": "🌳" },
+    { "de": "Gast", "en": "guest", "type": "noun", "article": "der", "plural": "Gäste", "emoji": "👥" },
+    { "de": "backen", "en": "to bake", "type": "verb", "emoji": "🧁" },
+    { "de": "singen", "en": "to sing", "type": "verb", "emoji": "🎤" },
+    { "de": "tanzen", "en": "to dance", "type": "verb", "emoji": "💃" },
+    { "de": "gratulieren", "en": "to congratulate", "type": "verb", "emoji": "🥳" },
+    { "de": "feiern", "en": "to celebrate, to party", "type": "verb", "emoji": "🎉" },
+    { "de": "Party", "en": "party", "type": "noun", "article": "die", "plural": "Partys", "emoji": "🎊" },
+    { "de": "Mitternacht", "en": "midnight", "type": "noun", "article": "die", "plural": "–", "emoji": "🕛" },
+    { "de": "Kerze", "en": "candle", "type": "noun", "article": "die", "plural": "Kerzen", "emoji": "🕯️" },
+    { "de": "Pflanze", "en": "plant", "type": "noun", "article": "die", "plural": "Pflanzen", "emoji": "🪴" },
+    { "de": "Laune", "en": "mood", "type": "noun", "article": "die", "plural": "Launen", "emoji": "😃" }
+  ],
+  "dialogues": [
+    {
+      "title": "Die Einladung",
+      "titleEn": "The invitation",
+      "speakers": ["Mia", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ich feiere am Freitag in meinen Geburtstag hinein. Kommst du?", "en": "I'm celebrating into my birthday on Friday. Are you coming?" },
+        { "speaker": 1, "de": "Ja, sehr gern! Danke für die Einladung.", "en": "Yes, I'd love to! Thanks for the invitation." },
+        { "speaker": 0, "de": "Die Party beginnt um acht Uhr bei mir im Garten.", "en": "The party starts at eight in my garden." },
+        { "speaker": 1, "de": "Soll ich etwas mitbringen?", "en": "Shall I bring anything?" },
+        { "speaker": 0, "de": "Wenn du willst, einen Salat oder einen Kuchen.", "en": "If you like, a salad or a cake." },
+        { "speaker": 1, "de": "Ich backe einen Kuchen!", "en": "I'll bake a cake!" },
+        { "speaker": 0, "de": "Super! Und bring gute Laune mit!", "en": "Great! And bring a good mood with you!" }
+      ]
+    },
+    {
+      "title": "Was schenken wir?",
+      "titleEn": "What shall we give her?",
+      "speakers": ["Jonas", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hast du schon ein Geschenk für Mia?", "en": "Have you got a present for Mia yet?" },
+        { "speaker": 1, "de": "Nein, ich habe keine Idee. Was mag sie?", "en": "No, I have no idea. What does she like?" },
+        { "speaker": 0, "de": "Sie liest gern und mag Pflanzen.", "en": "She likes reading and she likes plants." },
+        { "speaker": 1, "de": "Dann schenken wir ihr ein Buch und Blumen?", "en": "Then shall we give her a book and flowers?" },
+        { "speaker": 0, "de": "Gute Idee! Wir können es ihr zusammen schenken.", "en": "Good idea! We can give it to her together." },
+        { "speaker": 1, "de": "Okay, ich kaufe das Buch und du die Blumen.", "en": "Okay, I'll buy the book and you get the flowers." },
+        { "speaker": 0, "de": "Abgemacht!", "en": "Deal!" }
+      ]
+    },
+    {
+      "title": "Um Mitternacht",
+      "titleEn": "At midnight",
+      "speakers": ["Mia", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Es ist Mitternacht! Herzlichen Glückwunsch zum Geburtstag, Mia!", "en": "It's midnight! Happy birthday, Mia!" },
+        { "speaker": 0, "de": "Danke! Jetzt darfst du gratulieren.", "en": "Thanks! Now you're allowed to congratulate me." },
+        { "speaker": 1, "de": "Das ist für dich. Von Jonas und mir.", "en": "This is for you. From Jonas and me." },
+        { "speaker": 0, "de": "Oh, ein Buch! Und so schöne Blumen!", "en": "Oh, a book! And such beautiful flowers!" },
+        { "speaker": 1, "de": "Ich hoffe, das Buch gefällt dir.", "en": "I hope you like the book." },
+        { "speaker": 0, "de": "Bestimmt! Vielen Dank. Und jetzt wird getanzt!", "en": "I'm sure I will! Thank you so much. And now let's dance!" }
+      ]
+    }
+  ]
+}

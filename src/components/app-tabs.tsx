@@ -13,19 +13,28 @@ export default function AppTabs() {
       indicatorColor={colors.backgroundElement}
       labelStyle={{ selected: { color: colors.text } }}>
       <NativeTabs.Trigger name="index">
-        <NativeTabs.Trigger.Label>Home</NativeTabs.Trigger.Label>
-        <NativeTabs.Trigger.Icon
-          src={require('@/assets/images/tabIcons/home.png')}
-          renderingMode="template"
-        />
+        <NativeTabs.Trigger.Label>Today</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon sf="calendar" md="today" />
       </NativeTabs.Trigger>
 
-      <NativeTabs.Trigger name="explore">
-        <NativeTabs.Trigger.Label>Explore</NativeTabs.Trigger.Label>
-        <NativeTabs.Trigger.Icon
-          src={require('@/assets/images/tabIcons/explore.png')}
-          renderingMode="template"
-        />
+      <NativeTabs.Trigger name="islands">
+        <NativeTabs.Trigger.Label>Islands</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon sf="map" md="landscape" />
+      </NativeTabs.Trigger>
+
+      <NativeTabs.Trigger name="listen">
+        <NativeTabs.Trigger.Label>Listen</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon sf="headphones" md="headphones" />
+      </NativeTabs.Trigger>
+
+      <NativeTabs.Trigger name="words">
+        <NativeTabs.Trigger.Label>Words</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon sf="textformat.abc" md="translate" />
+      </NativeTabs.Trigger>
+
+      <NativeTabs.Trigger name="history">
+        <NativeTabs.Trigger.Label>History</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon sf="clock" md="history" />
       </NativeTabs.Trigger>
     </NativeTabs>
   );

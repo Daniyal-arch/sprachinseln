@@ -1,0 +1,101 @@
+{
+  "id": "b1-health",
+  "level": "B1",
+  "topic": "Health",
+  "title": "Ein gesunder Lebensstil",
+  "titleEn": "A healthy lifestyle",
+  "lines": [
+    { "de": "Seit einem Jahr versuche ich, gesünder zu leben.", "en": "For a year now I've been trying to live more healthily." },
+    { "de": "Früher habe ich viel Fast Food gegessen und kaum Sport gemacht.", "en": "I used to eat a lot of fast food and hardly did any sport." },
+    { "de": "Ich war oft müde und hatte Rückenschmerzen.", "en": "I was often tired and had back pain." },
+    { "de": "Mein Arzt hat mir geraten, mich mehr zu bewegen.", "en": "My doctor advised me to move more." },
+    { "de": "Jetzt gehe ich dreimal pro Woche joggen.", "en": "Now I go jogging three times a week." },
+    { "de": "Am Anfang war das sehr anstrengend.", "en": "At first it was very exhausting." },
+    { "de": "Nach ein paar Wochen ist es mir aber immer leichter gefallen.", "en": "After a few weeks, though, it became easier and easier for me." },
+    { "de": "Außerdem koche ich fast jeden Abend frisch.", "en": "I also cook fresh food almost every evening." },
+    { "de": "Ich esse mehr Gemüse und trinke weniger Kaffee.", "en": "I eat more vegetables and drink less coffee." },
+    { "de": "Statt Süßigkeiten esse ich lieber Nüsse oder Obst.", "en": "Instead of sweets I prefer to eat nuts or fruit." },
+    { "de": "Genug Schlaf ist mindestens genauso wichtig.", "en": "Enough sleep is at least as important." },
+    { "de": "Ich versuche, jeden Abend zur gleichen Zeit ins Bett zu gehen.", "en": "I try to go to bed at the same time every evening." },
+    { "de": "Gegen Stress hilft mir Meditation.", "en": "Meditation helps me with stress." },
+    { "de": "Schon zehn Minuten am Tag machen einen großen Unterschied.", "en": "Even ten minutes a day make a big difference." },
+    { "de": "Ich fühle mich heute viel fitter und ausgeglichener.", "en": "Today I feel much fitter and more balanced." },
+    { "de": "Die Rückenschmerzen sind fast verschwunden.", "en": "The back pain has almost disappeared." },
+    { "de": "Natürlich gönne ich mir auch mal eine Pizza.", "en": "Of course I treat myself to a pizza now and then." },
+    { "de": "Es geht nicht um Perfektion, sondern um Balance.", "en": "It's not about perfection, it's about balance." },
+    { "de": "Was tun Sie für Ihre Gesundheit?", "en": "What do you do for your health?" }
+  ],
+  "chunks": [
+    { "de": "versuchen, … zu …", "en": "to try to …" },
+    { "de": "jemandem raten, … zu …", "en": "to advise someone to …" },
+    { "de": "Es fällt mir leicht / schwer.", "en": "It's easy / hard for me." },
+    { "de": "statt … lieber …", "en": "instead of … I'd rather …" },
+    { "de": "einen Unterschied machen", "en": "to make a difference" },
+    { "de": "Es geht nicht um …, sondern um …", "en": "It's not about …, but about …" }
+  ],
+  "words": [
+    { "de": "Lebensstil", "en": "lifestyle", "type": "noun", "article": "der", "plural": "Lebensstile" },
+    { "de": "Rücken", "en": "back", "type": "noun", "article": "der", "plural": "Rücken" },
+    { "de": "raten", "en": "to advise; to guess", "type": "verb", "emoji": "💡" },
+    { "de": "sich bewegen", "en": "to move, to exercise", "type": "verb", "emoji": "🏃" },
+    { "de": "joggen", "en": "to jog", "type": "verb", "emoji": "🏃" },
+    { "de": "frisch", "en": "fresh", "type": "adj", "emoji": "🥬" },
+    { "de": "Süßigkeiten", "en": "sweets (plural)", "type": "noun", "article": "die", "plural": "–", "emoji": "🍭" },
+    { "de": "Nuss", "en": "nut", "type": "noun", "article": "die", "plural": "Nüsse", "emoji": "🥜" },
+    { "de": "Schlaf", "en": "sleep", "type": "noun", "article": "der", "plural": "–", "emoji": "😴" },
+    { "de": "Stress", "en": "stress", "type": "noun", "article": "der", "plural": "–", "emoji": "😫" },
+    { "de": "Meditation", "en": "meditation", "type": "noun", "article": "die", "plural": "Meditationen", "emoji": "🧘" },
+    { "de": "Unterschied", "en": "difference", "type": "noun", "article": "der", "plural": "Unterschiede" },
+    { "de": "ausgeglichen", "en": "balanced, calm", "type": "adj", "emoji": "⚖️" },
+    { "de": "verschwinden", "en": "to disappear", "type": "verb" },
+    { "de": "sich gönnen", "en": "to treat yourself to", "type": "verb", "emoji": "🍕" },
+    { "de": "Gesundheit", "en": "health", "type": "noun", "article": "die", "plural": "–", "emoji": "❤️" },
+    { "de": "Ernährung", "en": "diet, nutrition", "type": "noun", "article": "die", "plural": "–", "emoji": "🥗" },
+    { "de": "Physiotherapie", "en": "physiotherapy", "type": "noun", "article": "die", "plural": "–" }
+  ],
+  "dialogues": [
+    {
+      "title": "Kommst du mit joggen?",
+      "titleEn": "Are you coming jogging?",
+      "speakers": ["Mia", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Mia, hast du morgen früh Lust, mit mir joggen zu gehen?", "en": "Mia, do you fancy going jogging with me tomorrow morning?" },
+        { "speaker": 0, "de": "Morgen früh? Um wie viel Uhr denn?", "en": "Tomorrow morning? At what time?" },
+        { "speaker": 1, "de": "Um sieben, bevor die Arbeit anfängt.", "en": "At seven, before work starts." },
+        { "speaker": 0, "de": "Puh, das ist früh. Aber gut, ich versuche es.", "en": "Phew, that's early. But fine, I'll give it a try." },
+        { "speaker": 1, "de": "Wir laufen nur fünf Kilometer, ganz langsam.", "en": "We'll only run five kilometres, really slowly." },
+        { "speaker": 0, "de": "Okay, wenn du nicht zu schnell bist!", "en": "Okay, as long as you're not too fast!" },
+        { "speaker": 1, "de": "Versprochen. Danach frühstücken wir zusammen.", "en": "Promise. Afterwards we'll have breakfast together." }
+      ]
+    },
+    {
+      "title": "Beim Hausarzt",
+      "titleEn": "At the GP",
+      "speakers": ["Dr. Peters", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Wie geht es Ihrem Rücken?", "en": "How's your back?" },
+        { "speaker": 1, "de": "Viel besser. Ich mache jetzt regelmäßig Sport.", "en": "Much better. I do sport regularly now." },
+        { "speaker": 0, "de": "Das freut mich. Was machen Sie genau?", "en": "I'm glad to hear it. What exactly do you do?" },
+        { "speaker": 1, "de": "Ich jogge dreimal pro Woche und mache Übungen für den Rücken.", "en": "I jog three times a week and do exercises for my back." },
+        { "speaker": 0, "de": "Sehr gut. Und wie schlafen Sie?", "en": "Very good. And how are you sleeping?" },
+        { "speaker": 1, "de": "Auch besser, seit ich abends nicht mehr aufs Handy schaue.", "en": "Better too, since I stopped looking at my phone in the evening." },
+        { "speaker": 0, "de": "Perfekt. Machen Sie weiter so!", "en": "Perfect. Keep it up!" }
+      ]
+    },
+    {
+      "title": "Gesund kochen",
+      "titleEn": "Healthy cooking",
+      "speakers": ["Jonas", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Was kochst du da? Das riecht fantastisch!", "en": "What are you cooking? It smells fantastic!" },
+        { "speaker": 1, "de": "Eine Linsensuppe mit viel Gemüse.", "en": "A lentil soup with lots of vegetables." },
+        { "speaker": 0, "de": "Kochst du jetzt jeden Abend frisch?", "en": "Do you cook fresh food every evening now?" },
+        { "speaker": 1, "de": "Fast jeden Abend. Es geht schneller, als man denkt.", "en": "Almost every evening. It's quicker than you think." },
+        { "speaker": 0, "de": "Ich bestelle leider oft Pizza, weil ich keine Zeit habe.", "en": "Unfortunately I often order pizza because I don't have time." },
+        { "speaker": 1, "de": "Ich kann dir ein paar einfache Rezepte schicken.", "en": "I can send you a few easy recipes." },
+        { "speaker": 0, "de": "Gern! Aber ab und zu gönne ich mir trotzdem eine Pizza.", "en": "Yes please! But I'll still treat myself to a pizza now and then." },
+        { "speaker": 1, "de": "Das mache ich auch. Es geht ja um Balance.", "en": "So do I. It's about balance, after all." }
+      ]
+    }
+  ]
+}

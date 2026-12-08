@@ -1,0 +1,99 @@
+{
+  "id": "b1-learning-languages",
+  "level": "B1",
+  "topic": "Learning",
+  "title": "Wie ich Deutsch lerne",
+  "titleEn": "How I learn German",
+  "lines": [
+    { "de": "Viele Leute fragen mich, wie ich Deutsch gelernt habe.", "en": "Lots of people ask me how I learned German." },
+    { "de": "Am Anfang habe ich vor allem Grammatik aus Büchern gelernt.", "en": "At first I mainly learned grammar from books." },
+    { "de": "Das war wichtig, aber sprechen konnte ich trotzdem kaum.", "en": "That was important, but I still could hardly speak." },
+    { "de": "Dann habe ich die Methode der Sprachinseln entdeckt.", "en": "Then I discovered the language island method." },
+    { "de": "Dabei lernt man kurze Texte über das eigene Leben auswendig.", "en": "With it, you learn short texts about your own life by heart." },
+    { "de": "Diese Texte kann man in echten Gesprächen immer wieder benutzen.", "en": "You can use these texts again and again in real conversations." },
+    { "de": "So hat man nicht mehr das Gefühl, dass einem die Worte fehlen.", "en": "That way you no longer feel that you're lost for words." },
+    { "de": "Außerdem höre ich jeden Tag Deutsch, zum Beispiel beim Kochen oder im Bus.", "en": "I also listen to German every day, for example while cooking or on the bus." },
+    { "de": "Am wichtigsten ist aber, so oft wie möglich zu sprechen.", "en": "But the most important thing is to speak as often as possible." },
+    { "de": "Ich treffe mich jede Woche mit einem Tandempartner.", "en": "I meet a tandem partner every week." },
+    { "de": "Eine Stunde sprechen wir Deutsch, eine Stunde Englisch.", "en": "We speak German for an hour and English for an hour." },
+    { "de": "Fehler mache ich natürlich immer noch.", "en": "Of course I still make mistakes." },
+    { "de": "Aber ich habe keine Angst mehr davor.", "en": "But I'm not afraid of them any more." },
+    { "de": "Ohne Fehler kann man nicht lernen.", "en": "You can't learn without making mistakes." },
+    { "de": "Manchmal bin ich frustriert, weil es langsam vorangeht.", "en": "Sometimes I'm frustrated because progress is slow." },
+    { "de": "Dann schaue ich mir alte Notizen an und sehe, wie viel ich schon kann.", "en": "Then I look at old notes and see how much I can already do." },
+    { "de": "Das motiviert mich, weiterzumachen.", "en": "That motivates me to keep going." },
+    { "de": "Mein Tipp: Lernen Sie regelmäßig, lieber jeden Tag ein bisschen als einmal pro Woche viel.", "en": "My tip: study regularly – better a little every day than a lot once a week." },
+    { "de": "Wie lernen Sie Sprachen am liebsten?", "en": "How do you like to learn languages best?" }
+  ],
+  "chunks": [
+    { "de": "vor allem", "en": "above all, mainly" },
+    { "de": "etwas auswendig lernen", "en": "to learn something by heart" },
+    { "de": "Mir fehlen die Worte.", "en": "I'm lost for words." },
+    { "de": "so oft wie möglich", "en": "as often as possible" },
+    { "de": "Angst vor … haben", "en": "to be afraid of …" },
+    { "de": "lieber … als …", "en": "rather … than …" }
+  ],
+  "words": [
+    { "de": "Methode", "en": "method", "type": "noun", "article": "die", "plural": "Methoden" },
+    { "de": "entdecken", "en": "to discover", "type": "verb", "emoji": "🔎" },
+    { "de": "auswendig", "en": "by heart", "type": "adv", "emoji": "🧠" },
+    { "de": "Gespräch", "en": "conversation", "type": "noun", "article": "das", "plural": "Gespräche", "emoji": "💬" },
+    { "de": "Gefühl", "en": "feeling", "type": "noun", "article": "das", "plural": "Gefühle", "emoji": "💭" },
+    { "de": "fehlen", "en": "to be missing, to lack", "type": "verb" },
+    { "de": "Tandempartner", "en": "language exchange partner", "type": "noun", "article": "der", "plural": "Tandempartner", "emoji": "🧑‍🤝‍🧑" },
+    { "de": "Angst", "en": "fear", "type": "noun", "article": "die", "plural": "Ängste", "emoji": "😨" },
+    { "de": "frustriert", "en": "frustrated", "type": "adj", "emoji": "😤" },
+    { "de": "vorangehen", "en": "to progress, to move forward", "type": "verb" },
+    { "de": "Notiz", "en": "note", "type": "noun", "article": "die", "plural": "Notizen", "emoji": "🗒️" },
+    { "de": "motivieren", "en": "to motivate", "type": "verb", "emoji": "🚀" },
+    { "de": "weitermachen", "en": "to carry on", "type": "verb", "emoji": "➡️" },
+    { "de": "regelmäßig", "en": "regular, regularly", "type": "adj", "emoji": "🔁" },
+    { "de": "Fortschritt", "en": "progress", "type": "noun", "article": "der", "plural": "Fortschritte", "emoji": "📈" },
+    { "de": "Aussprache", "en": "pronunciation", "type": "noun", "article": "die", "plural": "–", "emoji": "🗣️" },
+    { "de": "Wortschatz", "en": "vocabulary", "type": "noun", "article": "der", "plural": "–", "emoji": "📚" }
+  ],
+  "dialogues": [
+    {
+      "title": "Das erste Tandem-Treffen",
+      "titleEn": "The first tandem meeting",
+      "speakers": ["Paul", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hi, du bist Daniyal, oder? Ich bin Paul.", "en": "Hi, you're Daniyal, right? I'm Paul." },
+        { "speaker": 1, "de": "Genau, freut mich! Danke, dass du dich gemeldet hast.", "en": "That's right, nice to meet you! Thanks for getting in touch." },
+        { "speaker": 0, "de": "Gern. Wie wollen wir es machen? Erst Deutsch, dann Englisch?", "en": "My pleasure. How shall we do it? German first, then English?" },
+        { "speaker": 1, "de": "Ja, gern. Und bitte korrigier meine Fehler!", "en": "Yes, good. And please correct my mistakes!" },
+        { "speaker": 0, "de": "Mache ich. Aber du sprichst schon sehr gut.", "en": "I will. But you already speak very well." },
+        { "speaker": 1, "de": "Danke! Ich lerne mit Sprachinseln, also kleinen Texten über mein Leben.", "en": "Thanks! I learn with language islands – short texts about my life." },
+        { "speaker": 0, "de": "Interessant! Das probiere ich vielleicht auch für mein Englisch.", "en": "Interesting! Maybe I'll try that for my English too." }
+      ]
+    },
+    {
+      "title": "Frustriert",
+      "titleEn": "Frustrated",
+      "speakers": ["Frau Weber", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Frau Weber, ich habe das Gefühl, dass ich keine Fortschritte mache.", "en": "Ms Weber, I feel like I'm not making any progress." },
+        { "speaker": 0, "de": "Warum denken Sie das?", "en": "Why do you think that?" },
+        { "speaker": 1, "de": "Im Alltag verstehe ich die Leute oft nicht, weil sie so schnell sprechen.", "en": "In everyday life I often don't understand people because they speak so fast." },
+        { "speaker": 0, "de": "Das geht allen so. Aber denken Sie an Ihren ersten Kurstag zurück.", "en": "Everyone feels that way. But think back to your first day of class." },
+        { "speaker": 1, "de": "Stimmt, damals konnte ich mich kaum vorstellen.", "en": "True, back then I could hardly introduce myself." },
+        { "speaker": 0, "de": "Und heute führen wir ein ganzes Gespräch auf Deutsch!", "en": "And today we're having an entire conversation in German!" },
+        { "speaker": 1, "de": "Sie haben recht. Das motiviert mich wieder.", "en": "You're right. That motivates me again." }
+      ]
+    },
+    {
+      "title": "Tipps zum Wortschatz",
+      "titleEn": "Vocabulary tips",
+      "speakers": ["Sophie", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Wie lernst du eigentlich neue Wörter? Ich vergesse sie immer so schnell.", "en": "How do you actually learn new words? I always forget them so quickly." },
+        { "speaker": 1, "de": "Ich lerne sie nie einzeln, sondern immer in einem Satz.", "en": "I never learn them on their own, always in a sentence." },
+        { "speaker": 0, "de": "Und wie wiederholst du sie?", "en": "And how do you review them?" },
+        { "speaker": 1, "de": "Mit Karteikarten in einer App. Schwierige Wörter kommen öfter dran.", "en": "With flashcards in an app. Difficult words come up more often." },
+        { "speaker": 0, "de": "Wie viele Wörter lernst du pro Tag?", "en": "How many words do you learn per day?" },
+        { "speaker": 1, "de": "Nur zehn neue, aber jeden Tag. Regelmäßigkeit ist wichtiger als Menge.", "en": "Only ten new ones, but every day. Regularity matters more than quantity." },
+        { "speaker": 0, "de": "Das klingt machbar. Das probiere ich aus!", "en": "That sounds doable. I'll try it!" }
+      ]
+    }
+  ]
+}

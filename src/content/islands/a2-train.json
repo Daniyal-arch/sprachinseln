@@ -1,0 +1,103 @@
+{
+  "id": "a2-train",
+  "level": "A2",
+  "topic": "Transport",
+  "title": "Mit der Bahn unterwegs",
+  "titleEn": "Travelling by train",
+  "lines": [
+    { "de": "Letzte Woche bin ich mit der Bahn nach Hamburg gefahren.", "en": "Last week I went to Hamburg by train." },
+    { "de": "Die Fahrkarte habe ich online gekauft.", "en": "I bought the ticket online." },
+    { "de": "Mit dem Sparpreis war sie ziemlich günstig.", "en": "With the saver fare it was quite cheap." },
+    { "de": "Ich habe auch einen Sitzplatz reserviert.", "en": "I also reserved a seat." },
+    { "de": "Am Bahnhof habe ich auf die Anzeigetafel geschaut.", "en": "At the station I looked at the departures board." },
+    { "de": "Mein Zug hatte zwanzig Minuten Verspätung.", "en": "My train was twenty minutes late." },
+    { "de": "Dann hat die Bahn auch noch das Gleis geändert.", "en": "Then the railway changed the platform as well." },
+    { "de": "Ich bin schnell zu Gleis sieben gelaufen.", "en": "I ran quickly to platform seven." },
+    { "de": "Im Zug war es sehr voll.", "en": "The train was very full." },
+    { "de": "Zum Glück hatte ich eine Reservierung.", "en": "Luckily I had a reservation." },
+    { "de": "Der Schaffner hat meine Fahrkarte kontrolliert.", "en": "The conductor checked my ticket." },
+    { "de": "Wegen der Verspätung habe ich meinen Anschluss verpasst.", "en": "Because of the delay I missed my connection." },
+    { "de": "Ich musste eine Stunde auf den nächsten Zug warten.", "en": "I had to wait an hour for the next train." },
+    { "de": "Ich habe einen Kaffee getrunken und gelesen.", "en": "I had a coffee and read." },
+    { "de": "Für die Verspätung kann man Geld zurückbekommen.", "en": "You can get money back for the delay." },
+    { "de": "Das habe ich später in der App beantragt.", "en": "I applied for it later in the app." },
+    { "de": "Trotzdem fahre ich gern Zug.", "en": "Even so, I like travelling by train." },
+    { "de": "Es ist entspannter als Autofahren.", "en": "It's more relaxing than driving." }
+  ],
+  "chunks": [
+    { "de": "… Minuten Verspätung haben", "en": "to be … minutes late" },
+    { "de": "den Anschluss verpassen", "en": "to miss the connection" },
+    { "de": "auf … warten", "en": "to wait for …" },
+    { "de": "wegen + Genitiv (wegen der Verspätung)", "en": "because of (the delay)" },
+    { "de": "zum Glück", "en": "luckily" },
+    { "de": "trotzdem", "en": "even so, nevertheless" }
+  ],
+  "words": [
+    { "de": "Bahn", "en": "railway; train", "type": "noun", "article": "die", "plural": "Bahnen", "emoji": "🚆" },
+    { "de": "Gleis", "en": "platform, track", "type": "noun", "article": "das", "plural": "Gleise", "emoji": "🛤️" },
+    { "de": "Verspätung", "en": "delay", "type": "noun", "article": "die", "plural": "Verspätungen", "emoji": "⏰" },
+    { "de": "Anschluss", "en": "connection", "type": "noun", "article": "der", "plural": "Anschlüsse", "emoji": "🔗" },
+    { "de": "verpassen", "en": "to miss (a train, a chance)", "type": "verb", "emoji": "😫" },
+    { "de": "Sitzplatz", "en": "seat", "type": "noun", "article": "der", "plural": "Sitzplätze", "emoji": "💺" },
+    { "de": "Reservierung", "en": "reservation", "type": "noun", "article": "die", "plural": "Reservierungen", "emoji": "🎫" },
+    { "de": "Schaffner", "en": "(train) conductor", "type": "noun", "article": "der", "plural": "Schaffner" },
+    { "de": "umsteigen", "en": "to change (trains)", "type": "verb", "emoji": "🔄" },
+    { "de": "günstig", "en": "cheap, good value", "type": "adj", "emoji": "💰" },
+    { "de": "voll", "en": "full", "type": "adj", "emoji": "👥" },
+    { "de": "warten", "en": "to wait", "type": "verb", "emoji": "⏳" },
+    { "de": "Koffer", "en": "suitcase", "type": "noun", "article": "der", "plural": "Koffer", "emoji": "🧳" },
+    { "de": "entspannt", "en": "relaxed", "type": "adj", "emoji": "😌" },
+    { "de": "trotzdem", "en": "nevertheless, even so", "type": "adv" },
+    { "de": "abholen", "en": "to pick up (someone)", "type": "verb", "emoji": "🚗" },
+    { "de": "Ausgang", "en": "exit", "type": "noun", "article": "der", "plural": "Ausgänge", "emoji": "🚪" },
+    { "de": "Verbindung", "en": "connection, route", "type": "noun", "article": "die", "plural": "Verbindungen" }
+  ],
+  "dialogues": [
+    {
+      "title": "Am Schalter",
+      "titleEn": "At the ticket counter",
+      "speakers": ["Bahnmitarbeiterin", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Guten Tag, ich brauche eine Fahrkarte nach Köln.", "en": "Hello, I need a ticket to Cologne." },
+        { "speaker": 0, "de": "Einfach oder hin und zurück?", "en": "Single or return?" },
+        { "speaker": 1, "de": "Hin und zurück, bitte.", "en": "Return, please." },
+        { "speaker": 0, "de": "Wann möchten Sie fahren?", "en": "When would you like to travel?" },
+        { "speaker": 1, "de": "Morgen früh, gegen acht Uhr.", "en": "Tomorrow morning, around eight." },
+        { "speaker": 0, "de": "Um acht Uhr zwölf fährt ein ICE. Sie müssen in Frankfurt umsteigen.", "en": "There's an ICE at eight twelve. You have to change in Frankfurt." },
+        { "speaker": 1, "de": "Gibt es auch eine direkte Verbindung?", "en": "Is there a direct connection too?" },
+        { "speaker": 0, "de": "Ja, um neun Uhr, aber der Zug ist teurer.", "en": "Yes, at nine, but that train is more expensive." },
+        { "speaker": 1, "de": "Dann nehme ich den Zug um acht Uhr zwölf.", "en": "Then I'll take the eight twelve." }
+      ]
+    },
+    {
+      "title": "Der Zug steht",
+      "titleEn": "The train has stopped",
+      "speakers": ["Mitreisende", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Wissen Sie, warum der Zug steht?", "en": "Do you know why the train has stopped?" },
+        { "speaker": 1, "de": "Der Schaffner hat gesagt, es gibt eine Störung.", "en": "The conductor said there's a technical problem." },
+        { "speaker": 0, "de": "Oh nein, ich muss in Hannover umsteigen!", "en": "Oh no, I have to change in Hanover!" },
+        { "speaker": 1, "de": "Ich auch. Hoffentlich bekommen wir den Anschluss noch.", "en": "Me too. Hopefully we'll still make the connection." },
+        { "speaker": 0, "de": "Wie viel Verspätung haben wir?", "en": "How late are we?" },
+        { "speaker": 1, "de": "Laut App ungefähr fünfzehn Minuten.", "en": "According to the app, about fifteen minutes." },
+        { "speaker": 0, "de": "Das wird knapp.", "en": "That's going to be tight." },
+        { "speaker": 1, "de": "Ja. Dann müssen wir schnell laufen!", "en": "Yes. Then we'll have to run!" }
+      ]
+    },
+    {
+      "title": "Abholen am Bahnhof",
+      "titleEn": "Pick-up at the station",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hallo! Wann kommst du an?", "en": "Hi! When are you arriving?" },
+        { "speaker": 1, "de": "Mein Zug kommt um sechzehn Uhr zwanzig an.", "en": "My train arrives at four twenty pm." },
+        { "speaker": 0, "de": "Auf welchem Gleis?", "en": "On which platform?" },
+        { "speaker": 1, "de": "Gleis vier, glaube ich.", "en": "Platform four, I think." },
+        { "speaker": 0, "de": "Okay, ich hole dich ab. Ich warte am Ausgang.", "en": "Okay, I'll pick you up. I'll wait at the exit." },
+        { "speaker": 1, "de": "Super! Ich habe einen großen Koffer dabei.", "en": "Great! I've got a big suitcase with me." },
+        { "speaker": 0, "de": "Kein Problem, ich komme mit dem Auto.", "en": "No problem, I'm coming by car." },
+        { "speaker": 1, "de": "Danke, bis später!", "en": "Thanks, see you later!" }
+      ]
+    }
+  ]
+}

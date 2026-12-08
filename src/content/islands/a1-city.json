@@ -1,0 +1,98 @@
+{
+  "id": "a1-city",
+  "level": "A1",
+  "topic": "Directions",
+  "title": "In der Stadt",
+  "titleEn": "In town",
+  "lines": [
+    { "de": "Ich bin neu in der Stadt.", "en": "I'm new in town." },
+    { "de": "Ich suche den Bahnhof.", "en": "I'm looking for the station." },
+    { "de": "Entschuldigung, wie komme ich zum Bahnhof?", "en": "Excuse me, how do I get to the station?" },
+    { "de": "Gehen Sie hier geradeaus.", "en": "Go straight ahead here." },
+    { "de": "Dann an der Ampel links.", "en": "Then left at the traffic lights." },
+    { "de": "Danach die zweite Straße rechts.", "en": "After that, the second street on the right." },
+    { "de": "Ist das weit?", "en": "Is it far?" },
+    { "de": "Nein, nur zehn Minuten zu Fuß.", "en": "No, only ten minutes on foot." },
+    { "de": "Oder Sie nehmen die Straßenbahn.", "en": "Or you can take the tram." },
+    { "de": "Die Haltestelle ist gegenüber der Apotheke.", "en": "The stop is opposite the pharmacy." },
+    { "de": "Wo kann ich eine Fahrkarte kaufen?", "en": "Where can I buy a ticket?" },
+    { "de": "Am Automaten oder in der App.", "en": "At the machine or in the app." },
+    { "de": "Die Post ist neben der Bank.", "en": "The post office is next to the bank." },
+    { "de": "Das Rathaus ist in der Nähe vom Markt.", "en": "The town hall is near the market." },
+    { "de": "Vielen Dank! Jetzt finde ich den Weg.", "en": "Thank you! Now I'll find the way." }
+  ],
+  "chunks": [
+    { "de": "Wie komme ich zum / zur …?", "en": "How do I get to the …?" },
+    { "de": "geradeaus – links – rechts", "en": "straight ahead – left – right" },
+    { "de": "an der Ampel", "en": "at the traffic lights" },
+    { "de": "zu Fuß", "en": "on foot" },
+    { "de": "gegenüber / neben / in der Nähe von", "en": "opposite / next to / near" }
+  ],
+  "words": [
+    { "de": "Stadt", "en": "town, city", "type": "noun", "article": "die", "plural": "Städte", "emoji": "🏙️" },
+    { "de": "Bahnhof", "en": "train station", "type": "noun", "article": "der", "plural": "Bahnhöfe", "emoji": "🚉" },
+    { "de": "Straße", "en": "street, road", "type": "noun", "article": "die", "plural": "Straßen", "emoji": "🛣️" },
+    { "de": "Ampel", "en": "traffic lights", "type": "noun", "article": "die", "plural": "Ampeln", "emoji": "🚦" },
+    { "de": "links", "en": "left", "type": "adv", "emoji": "⬅️" },
+    { "de": "rechts", "en": "right", "type": "adv", "emoji": "➡️" },
+    { "de": "geradeaus", "en": "straight ahead", "type": "adv", "emoji": "⬆️" },
+    { "de": "weit", "en": "far; wide", "type": "adj" },
+    { "de": "zu Fuß", "en": "on foot", "type": "phrase", "emoji": "🚶" },
+    { "de": "Straßenbahn", "en": "tram", "type": "noun", "article": "die", "plural": "Straßenbahnen", "emoji": "🚋" },
+    { "de": "Haltestelle", "en": "(bus or tram) stop", "type": "noun", "article": "die", "plural": "Haltestellen", "emoji": "🚏" },
+    { "de": "Apotheke", "en": "pharmacy", "type": "noun", "article": "die", "plural": "Apotheken", "emoji": "💊" },
+    { "de": "Fahrkarte", "en": "ticket", "type": "noun", "article": "die", "plural": "Fahrkarten", "emoji": "🎫" },
+    { "de": "Post", "en": "post office; mail", "type": "noun", "article": "die", "plural": "–", "emoji": "📮" },
+    { "de": "Bank", "en": "bank", "type": "noun", "article": "die", "plural": "Banken", "emoji": "🏦" },
+    { "de": "Markt", "en": "market", "type": "noun", "article": "der", "plural": "Märkte", "emoji": "🧺" },
+    { "de": "suchen", "en": "to look for", "type": "verb", "emoji": "🔍" },
+    { "de": "Weg", "en": "way, path", "type": "noun", "article": "der", "plural": "Wege", "emoji": "🧭" }
+  ],
+  "dialogues": [
+    {
+      "title": "Wo ist die Apotheke?",
+      "titleEn": "Where's the pharmacy?",
+      "speakers": ["Passantin", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Entschuldigung, gibt es hier eine Apotheke?", "en": "Excuse me, is there a pharmacy around here?" },
+        { "speaker": 0, "de": "Ja, in der Bahnhofstraße.", "en": "Yes, in Bahnhofstraße." },
+        { "speaker": 1, "de": "Wie komme ich dahin?", "en": "How do I get there?" },
+        { "speaker": 0, "de": "Gehen Sie geradeaus bis zur Ampel. Dann rechts.", "en": "Go straight ahead to the traffic lights. Then right." },
+        { "speaker": 1, "de": "Geradeaus und dann rechts. Ist es weit?", "en": "Straight on and then right. Is it far?" },
+        { "speaker": 0, "de": "Nein, nur fünf Minuten zu Fuß.", "en": "No, only five minutes on foot." },
+        { "speaker": 1, "de": "Vielen Dank!", "en": "Thank you very much!" },
+        { "speaker": 0, "de": "Gern geschehen!", "en": "You're welcome!" }
+      ]
+    },
+    {
+      "title": "Am Fahrkartenautomaten",
+      "titleEn": "At the ticket machine",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Lena, wie kaufe ich hier eine Fahrkarte?", "en": "Lena, how do I buy a ticket here?" },
+        { "speaker": 0, "de": "Wohin möchtest du fahren?", "en": "Where do you want to go?" },
+        { "speaker": 1, "de": "Zum Hauptbahnhof.", "en": "To the main station." },
+        { "speaker": 0, "de": "Dann drück hier: Einzelfahrkarte.", "en": "Then press here: single ticket." },
+        { "speaker": 1, "de": "Drei Euro zwanzig? Das ist teuer!", "en": "Three euros twenty? That's expensive!" },
+        { "speaker": 0, "de": "Ja. Eine Monatskarte ist billiger.", "en": "Yes. A monthly ticket is cheaper." },
+        { "speaker": 1, "de": "Gute Idee. Die kaufe ich morgen in der App.", "en": "Good idea. I'll buy one tomorrow in the app." },
+        { "speaker": 0, "de": "Da kommt die Straßenbahn. Schnell!", "en": "Here comes the tram. Quick!" }
+      ]
+    },
+    {
+      "title": "Wo bist du?",
+      "titleEn": "Where are you?",
+      "speakers": ["Tim", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Wo bist du gerade?", "en": "Where are you right now?" },
+        { "speaker": 1, "de": "Ich bin am Markt, neben der Bank.", "en": "I'm at the market, next to the bank." },
+        { "speaker": 0, "de": "Okay. Siehst du das Rathaus?", "en": "Okay. Can you see the town hall?" },
+        { "speaker": 1, "de": "Ja, gegenüber.", "en": "Yes, opposite." },
+        { "speaker": 0, "de": "Geh links am Rathaus vorbei. Das Café ist an der Ecke.", "en": "Go left past the town hall. The café is on the corner." },
+        { "speaker": 1, "de": "Links am Rathaus vorbei … ah, ich sehe es!", "en": "Left past the town hall … ah, I can see it!" },
+        { "speaker": 0, "de": "Super, ich sitze draußen.", "en": "Great, I'm sitting outside." },
+        { "speaker": 1, "de": "Bis gleich!", "en": "See you in a minute!" }
+      ]
+    }
+  ]
+}

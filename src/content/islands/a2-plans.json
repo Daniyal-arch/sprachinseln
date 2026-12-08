@@ -1,0 +1,101 @@
+{
+  "id": "a2-plans",
+  "level": "A2",
+  "topic": "Future plans",
+  "title": "Pläne für die Zukunft",
+  "titleEn": "Plans for the future",
+  "lines": [
+    { "de": "Ich habe viele Pläne für die Zukunft.", "en": "I have lots of plans for the future." },
+    { "de": "Zuerst möchte ich mein Deutsch verbessern.", "en": "First I'd like to improve my German." },
+    { "de": "Ende nächsten Jahres will ich die B1-Prüfung machen.", "en": "At the end of next year I want to take the B1 exam." },
+    { "de": "Dafür lerne ich jeden Tag mindestens eine halbe Stunde.", "en": "For that I study at least half an hour every day." },
+    { "de": "Außerdem möchte ich mehr Kontakt zu Deutschen haben.", "en": "I'd also like to have more contact with Germans." },
+    { "de": "Vielleicht trete ich einem Sportverein bei.", "en": "Maybe I'll join a sports club." },
+    { "de": "Beruflich möchte ich mich weiterentwickeln.", "en": "Professionally I'd like to develop further." },
+    { "de": "Ich hoffe, dass ich bald eine bessere Stelle finde.", "en": "I hope that I'll find a better job soon." },
+    { "de": "In ein paar Jahren möchte ich vielleicht eine Wohnung kaufen.", "en": "In a few years I might like to buy a flat." },
+    { "de": "Aber das ist noch ein Traum.", "en": "But that's still a dream." },
+    { "de": "Ich möchte auch mehr reisen.", "en": "I'd also like to travel more." },
+    { "de": "Ich will unbedingt einmal nach Österreich und in die Schweiz fahren.", "en": "I really want to go to Austria and Switzerland some time." },
+    { "de": "Dort spricht man ja auch Deutsch.", "en": "After all, they speak German there too." },
+    { "de": "Nächsten Monat fange ich mit einem Kochkurs an.", "en": "Next month I'm starting a cooking course." },
+    { "de": "Ich möchte lernen, wie man deutsche Gerichte kocht.", "en": "I'd like to learn how to cook German dishes." },
+    { "de": "Und ich will gesünder leben und mehr schlafen.", "en": "And I want to live more healthily and sleep more." },
+    { "de": "Man muss nicht alles auf einmal schaffen.", "en": "You don't have to do everything at once." },
+    { "de": "Schritt für Schritt komme ich ans Ziel.", "en": "Step by step I'll reach my goal." }
+  ],
+  "chunks": [
+    { "de": "Ich möchte / will …", "en": "I'd like to / I want to …" },
+    { "de": "Ich hoffe, dass …", "en": "I hope that …" },
+    { "de": "mindestens", "en": "at least" },
+    { "de": "mit … anfangen", "en": "to start (with) …" },
+    { "de": "nicht alles auf einmal", "en": "not everything at once" },
+    { "de": "Schritt für Schritt", "en": "step by step" }
+  ],
+  "words": [
+    { "de": "Zukunft", "en": "future", "type": "noun", "article": "die", "plural": "–", "emoji": "🔮" },
+    { "de": "Plan", "en": "plan", "type": "noun", "article": "der", "plural": "Pläne", "emoji": "🗺️" },
+    { "de": "verbessern", "en": "to improve", "type": "verb", "emoji": "📈" },
+    { "de": "Prüfung", "en": "exam, test", "type": "noun", "article": "die", "plural": "Prüfungen", "emoji": "📝" },
+    { "de": "mindestens", "en": "at least", "type": "adv" },
+    { "de": "Verein", "en": "club, association", "type": "noun", "article": "der", "plural": "Vereine", "emoji": "⚽" },
+    { "de": "Stelle", "en": "job, position; place", "type": "noun", "article": "die", "plural": "Stellen", "emoji": "💼" },
+    { "de": "hoffen", "en": "to hope", "type": "verb", "emoji": "🤞" },
+    { "de": "Traum", "en": "dream", "type": "noun", "article": "der", "plural": "Träume", "emoji": "💭" },
+    { "de": "reisen", "en": "to travel", "type": "verb", "emoji": "✈️" },
+    { "de": "unbedingt", "en": "absolutely, definitely", "type": "adv" },
+    { "de": "anfangen", "en": "to start, to begin", "type": "verb", "emoji": "▶️" },
+    { "de": "schaffen", "en": "to manage, to achieve", "type": "verb", "emoji": "💪" },
+    { "de": "Ziel", "en": "goal; destination", "type": "noun", "article": "das", "plural": "Ziele", "emoji": "🎯" },
+    { "de": "Schritt", "en": "step", "type": "noun", "article": "der", "plural": "Schritte", "emoji": "👣" },
+    { "de": "Gericht", "en": "dish (food); court", "type": "noun", "article": "das", "plural": "Gerichte", "emoji": "🍛" },
+    { "de": "fließend", "en": "fluent, fluently", "type": "adj", "emoji": "🗣️" },
+    { "de": "sich anmelden", "en": "to sign up, to register", "type": "verb", "emoji": "✍️" }
+  ],
+  "dialogues": [
+    {
+      "title": "Gute Vorsätze",
+      "titleEn": "New Year's resolutions",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hast du gute Vorsätze für das neue Jahr?", "en": "Do you have any New Year's resolutions?" },
+        { "speaker": 1, "de": "Ja! Ich will die B1-Prüfung schaffen.", "en": "Yes! I want to pass the B1 exam." },
+        { "speaker": 0, "de": "Super Ziel! Und sonst?", "en": "Great goal! Anything else?" },
+        { "speaker": 1, "de": "Mehr Sport machen und gesünder essen.", "en": "Do more sport and eat more healthily." },
+        { "speaker": 0, "de": "Das sagt jeder an Silvester!", "en": "Everyone says that on New Year's Eve!" },
+        { "speaker": 1, "de": "Stimmt. Aber dieses Jahr schaffe ich es.", "en": "True. But this year I'll do it." },
+        { "speaker": 0, "de": "Dann machen wir zusammen Sport. Jeden Montag?", "en": "Then let's do sport together. Every Monday?" },
+        { "speaker": 1, "de": "Abgemacht!", "en": "Deal!" }
+      ]
+    },
+    {
+      "title": "Beratung in der Sprachschule",
+      "titleEn": "Advice at the language school",
+      "speakers": ["Beraterin", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Was ist Ihr Ziel, Daniyal?", "en": "What is your goal, Daniyal?" },
+        { "speaker": 1, "de": "Ich möchte nächstes Jahr die B1-Prüfung machen.", "en": "I'd like to take the B1 exam next year." },
+        { "speaker": 0, "de": "Wie viel Zeit haben Sie pro Woche?", "en": "How much time do you have per week?" },
+        { "speaker": 1, "de": "Ungefähr fünf Stunden.", "en": "About five hours." },
+        { "speaker": 0, "de": "Dann empfehle ich unseren Abendkurs. Er findet zweimal pro Woche statt.", "en": "Then I recommend our evening course. It takes place twice a week." },
+        { "speaker": 1, "de": "Wann fängt der nächste Kurs an?", "en": "When does the next course start?" },
+        { "speaker": 0, "de": "Am ersten Februar.", "en": "On the first of February." },
+        { "speaker": 1, "de": "Gut, dann melde ich mich an.", "en": "Good, then I'll sign up." }
+      ]
+    },
+    {
+      "title": "Große Träume",
+      "titleEn": "Big dreams",
+      "speakers": ["Tobias", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Was ist dein großer Traum?", "en": "What's your big dream?" },
+        { "speaker": 1, "de": "Ich möchte einmal fließend Deutsch sprechen.", "en": "I'd like to speak German fluently one day." },
+        { "speaker": 0, "de": "Das schaffst du bestimmt! Und sonst?", "en": "You'll definitely manage that! What else?" },
+        { "speaker": 1, "de": "Ich möchte durch die Alpen reisen.", "en": "I'd like to travel through the Alps." },
+        { "speaker": 0, "de": "Mit dem Zug oder zu Fuß?", "en": "By train or on foot?" },
+        { "speaker": 1, "de": "Mit dem Zug – und dann wandern!", "en": "By train – and then hiking!" },
+        { "speaker": 0, "de": "Da komme ich mit!", "en": "Count me in!" }
+      ]
+    }
+  ]
+}

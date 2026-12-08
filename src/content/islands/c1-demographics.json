@@ -1,0 +1,98 @@
+{
+  "id": "c1-demographics",
+  "level": "C1",
+  "topic": "Society",
+  "title": "Der demografische Wandel",
+  "titleEn": "Demographic change",
+  "lines": [
+    { "de": "Die deutsche Gesellschaft altert in rasantem Tempo.", "en": "German society is ageing at a rapid pace." },
+    { "de": "Einerseits steigt die Lebenserwartung, andererseits werden zu wenige Kinder geboren.", "en": "On the one hand life expectancy is rising, on the other too few children are being born." },
+    { "de": "In den kommenden Jahren wird die geburtenstarke Generation der Babyboomer in Rente gehen.", "en": "In the coming years the large baby-boomer generation will retire." },
+    { "de": "Dadurch werden immer weniger Erwerbstätige für immer mehr Rentner aufkommen müssen.", "en": "As a result, fewer and fewer working people will have to pay for more and more pensioners." },
+    { "de": "Das umlagefinanzierte Rentensystem gerät dadurch zunehmend unter Druck.", "en": "The pay-as-you-go pension system is coming under increasing pressure as a result." },
+    { "de": "Zugleich verschärft sich in vielen Branchen der Fachkräftemangel.", "en": "At the same time, the shortage of skilled workers is getting worse in many sectors." },
+    { "de": "Besonders gravierend ist die Lage in der Pflege.", "en": "The situation in the care sector is particularly serious." },
+    { "de": "Schon heute fehlen Zehntausende Pflegekräfte, und der Bedarf wird weiter steigen.", "en": "Tens of thousands of carers are already missing today, and demand will continue to rise." },
+    { "de": "Um diesen Entwicklungen entgegenzuwirken, werden verschiedene Strategien diskutiert.", "en": "Various strategies are being discussed to counteract these developments." },
+    { "de": "Eine davon ist die gezielte Anwerbung ausländischer Fachkräfte.", "en": "One of them is the targeted recruitment of skilled workers from abroad." },
+    { "de": "Damit Zuwanderung gelingt, müssen allerdings bürokratische Hürden abgebaut werden.", "en": "For immigration to succeed, however, bureaucratic hurdles must be removed." },
+    { "de": "Auch die Anerkennung ausländischer Berufsabschlüsse dauert oft unverhältnismäßig lange.", "en": "The recognition of foreign vocational qualifications also often takes disproportionately long." },
+    { "de": "Ein weiterer Ansatz besteht darin, das Renteneintrittsalter anzuheben.", "en": "Another approach is to raise the retirement age." },
+    { "de": "Dieser Vorschlag stößt jedoch auf erheblichen Widerstand, insbesondere bei körperlich arbeitenden Menschen.", "en": "However, this proposal meets considerable resistance, especially among people who do physical work." },
+    { "de": "Darüber hinaus gilt es, Familie und Beruf besser vereinbar zu machen.", "en": "Beyond that, the aim is to make family and work more compatible." },
+    { "de": "Der demografische Wandel bringt aber nicht nur Probleme mit sich.", "en": "But demographic change doesn't only bring problems." },
+    { "de": "Ältere Menschen verfügen über wertvolle Erfahrung, die stärker genutzt werden könnte.", "en": "Older people have valuable experience that could be used more." },
+    { "de": "Letztlich wird es darauf ankommen, die Solidarität zwischen den Generationen zu stärken.", "en": "Ultimately it will be a matter of strengthening solidarity between the generations." },
+    { "de": "Wie sollte eine Gesellschaft Ihrer Meinung nach auf die Alterung reagieren?", "en": "In your opinion, how should a society respond to ageing?" }
+  ],
+  "chunks": [
+    { "de": "in rasantem Tempo", "en": "at a rapid pace" },
+    { "de": "für … aufkommen", "en": "to pay for …, to bear the cost of …" },
+    { "de": "unter Druck geraten", "en": "to come under pressure" },
+    { "de": "einer Entwicklung entgegenwirken", "en": "to counteract a development" },
+    { "de": "auf Widerstand stoßen", "en": "to meet resistance" },
+    { "de": "Es gilt, … zu …", "en": "The aim is to …, it's important to …" }
+  ],
+  "words": [
+    { "de": "altern", "en": "to age", "type": "verb", "emoji": "👵" },
+    { "de": "Lebenserwartung", "en": "life expectancy", "type": "noun", "article": "die", "plural": "–", "emoji": "📈" },
+    { "de": "geburtenstark", "en": "with a high birth rate (of a generation)", "type": "adj" },
+    { "de": "Rente", "en": "pension", "type": "noun", "article": "die", "plural": "Renten", "emoji": "👴" },
+    { "de": "Erwerbstätige", "en": "employed person", "type": "noun", "article": "der", "plural": "Erwerbstätigen", "emoji": "👷" },
+    { "de": "Rentner", "en": "pensioner, retiree", "type": "noun", "article": "der", "plural": "Rentner", "emoji": "🧓" },
+    { "de": "Branche", "en": "sector, industry", "type": "noun", "article": "die", "plural": "Branchen", "emoji": "🏭" },
+    { "de": "gravierend", "en": "serious, grave", "type": "adj" },
+    { "de": "Pflege", "en": "care (for the elderly, sick)", "type": "noun", "article": "die", "plural": "–", "emoji": "🩺" },
+    { "de": "Bedarf", "en": "demand, need", "type": "noun", "article": "der", "plural": "–" },
+    { "de": "entgegenwirken", "en": "to counteract", "type": "verb" },
+    { "de": "Anwerbung", "en": "recruitment", "type": "noun", "article": "die", "plural": "Anwerbungen" },
+    { "de": "Zuwanderung", "en": "immigration", "type": "noun", "article": "die", "plural": "–", "emoji": "🌍" },
+    { "de": "Anerkennung", "en": "recognition", "type": "noun", "article": "die", "plural": "Anerkennungen", "emoji": "📜" },
+    { "de": "unverhältnismäßig", "en": "disproportionate", "type": "adj" },
+    { "de": "anheben", "en": "to raise", "type": "verb", "emoji": "⬆️" },
+    { "de": "Widerstand", "en": "resistance", "type": "noun", "article": "der", "plural": "Widerstände", "emoji": "✋" },
+    { "de": "vereinbar", "en": "compatible", "type": "adj" },
+    { "de": "Solidarität", "en": "solidarity", "type": "noun", "article": "die", "plural": "–", "emoji": "🤝" }
+  ],
+  "dialogues": [
+    {
+      "title": "Rente mit siebzig?",
+      "titleEn": "Retirement at seventy?",
+      "speakers": ["Herr Brandt", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Jetzt wird schon wieder über die Rente mit siebzig diskutiert. Das ist doch absurd!", "en": "Now they're discussing retirement at seventy again. That's absurd!" },
+        { "speaker": 1, "de": "Für einen Dachdecker sicherlich. Im Büro sieht es vielleicht anders aus.", "en": "For a roofer, certainly. In an office it might be different." },
+        { "speaker": 0, "de": "Aber man kann doch nicht für jeden Beruf ein eigenes Rentenalter festlegen.", "en": "But you can't set a separate retirement age for every profession." },
+        { "speaker": 1, "de": "Warum eigentlich nicht? Einige Länder koppeln es an die Zahl der Beitragsjahre.", "en": "Why not, actually? Some countries link it to the number of years of contributions." },
+        { "speaker": 0, "de": "Das klingt gerechter, wäre aber bürokratisch aufwendig.", "en": "That sounds fairer, but it would be bureaucratically complex." },
+        { "speaker": 1, "de": "Zugegeben. Aber die Alternative wäre ein System, das auf Dauer nicht finanzierbar ist.", "en": "Admittedly. But the alternative would be a system that's not financially sustainable in the long run." }
+      ]
+    },
+    {
+      "title": "In der Pflege",
+      "titleEn": "In care work",
+      "speakers": ["Pflegerin", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Wie erleben Sie den Personalmangel in Ihrem Alltag?", "en": "How do you experience the staff shortage in your daily work?" },
+        { "speaker": 0, "de": "Wir arbeiten ständig am Limit. Für Gespräche mit den Bewohnern bleibt kaum Zeit.", "en": "We're constantly working at the limit. There's hardly any time left for talking to the residents." },
+        { "speaker": 1, "de": "Das muss frustrierend sein.", "en": "That must be frustrating." },
+        { "speaker": 0, "de": "Sehr. Viele Kolleginnen wechseln deshalb den Beruf.", "en": "Very. That's why many colleagues change careers." },
+        { "speaker": 1, "de": "Was müsste sich ändern, damit der Beruf attraktiver wird?", "en": "What would have to change to make the profession more attractive?" },
+        { "speaker": 0, "de": "Bessere Bezahlung, verlässliche Dienstpläne – und mehr Anerkennung.", "en": "Better pay, reliable rotas – and more recognition." }
+      ]
+    },
+    {
+      "title": "Zwischen den Generationen",
+      "titleEn": "Between the generations",
+      "speakers": ["Frau Krüger", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ich bin jetzt seit drei Jahren in Rente und langweile mich manchmal.", "en": "I've been retired for three years now and sometimes I'm bored." },
+        { "speaker": 1, "de": "Haben Sie schon einmal an ein Ehrenamt gedacht?", "en": "Have you ever thought about volunteering?" },
+        { "speaker": 0, "de": "Was schwebt Ihnen denn vor?", "en": "What do you have in mind?" },
+        { "speaker": 1, "de": "Es gibt Projekte, in denen Ältere jungen Leuten bei der Berufswahl helfen.", "en": "There are projects in which older people help young people choose a career." },
+        { "speaker": 0, "de": "Das klingt interessant. Ich war schließlich vierzig Jahre Ingenieurin.", "en": "That sounds interesting. After all, I was an engineer for forty years." },
+        { "speaker": 1, "de": "Genau solche Erfahrungen sind unglaublich wertvoll.", "en": "Precisely that kind of experience is incredibly valuable." }
+      ]
+    }
+  ]
+}

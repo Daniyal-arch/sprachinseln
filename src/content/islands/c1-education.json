@@ -1,0 +1,96 @@
+{
+  "id": "c1-education",
+  "level": "C1",
+  "topic": "Education",
+  "title": "Bildungsgerechtigkeit",
+  "titleEn": "Equal opportunities in education",
+  "lines": [
+    { "de": "In Deutschland hängt der Bildungserfolg nach wie vor stark von der sozialen Herkunft ab.", "en": "In Germany, educational success still depends heavily on social background." },
+    { "de": "Kinder aus Akademikerfamilien besuchen deutlich häufiger ein Gymnasium als Kinder aus Arbeiterfamilien.", "en": "Children from academic families attend a grammar school far more often than children from working-class families." },
+    { "de": "Dieser Befund wird von zahlreichen Studien bestätigt.", "en": "This finding is confirmed by numerous studies." },
+    { "de": "Eine wesentliche Ursache sehen Experten in der frühen Aufteilung nach der vierten Klasse.", "en": "Experts see a major cause in the early streaming after the fourth year of school." },
+    { "de": "Zu diesem Zeitpunkt sind die Kinder gerade einmal zehn Jahre alt.", "en": "At that point the children are only ten years old." },
+    { "de": "Ob ein Kind gefördert wird, hängt oft davon ab, ob die Eltern bei den Hausaufgaben helfen können.", "en": "Whether a child receives support often depends on whether the parents can help with homework." },
+    { "de": "Hinzu kommt, dass Nachhilfe teuer ist und sich nicht jede Familie leisten kann.", "en": "In addition, private tutoring is expensive and not every family can afford it." },
+    { "de": "Kinder mit Migrationshintergrund stehen zudem häufig vor sprachlichen Hürden.", "en": "Children from migrant backgrounds also often face language barriers." },
+    { "de": "Dabei wäre es gerade im Interesse der Gesellschaft, alle Talente bestmöglich zu fördern.", "en": "Yet it would be precisely in society's interest to support all talents as well as possible." },
+    { "de": "Angesichts des Fachkräftemangels kann es sich kein Land leisten, Potenzial zu verschenken.", "en": "In view of the shortage of skilled workers, no country can afford to waste potential." },
+    { "de": "Als mögliche Lösungsansätze werden längeres gemeinsames Lernen und mehr Ganztagsschulen diskutiert.", "en": "Longer shared learning and more all-day schools are being discussed as possible solutions." },
+    { "de": "Auch eine frühe Sprachförderung im Kindergarten gilt als besonders wirksam.", "en": "Early language support in nursery is also considered particularly effective." },
+    { "de": "Kritiker wenden ein, dass Reformen allein nicht genügen, solange Lehrkräfte fehlen.", "en": "Critics object that reforms alone aren't enough as long as there's a shortage of teachers." },
+    { "de": "Tatsächlich ist der Lehrermangel in vielen Bundesländern dramatisch.", "en": "In fact, the teacher shortage is dramatic in many federal states." },
+    { "de": "Ich bin der Auffassung, dass Bildung die wirksamste Investition in die Zukunft ist.", "en": "I'm of the view that education is the most effective investment in the future." },
+    { "de": "Chancengleichheit darf kein leeres Versprechen bleiben.", "en": "Equal opportunities must not remain an empty promise." },
+    { "de": "Welche Rolle hat Ihre Herkunft für Ihren eigenen Bildungsweg gespielt?", "en": "What role did your background play in your own education?" }
+  ],
+  "chunks": [
+    { "de": "nach wie vor", "en": "still, as before" },
+    { "de": "Dieser Befund wird … bestätigt.", "en": "This finding is confirmed by …" },
+    { "de": "gerade einmal", "en": "only, just (emphasising how little)" },
+    { "de": "angesichts + Genitiv", "en": "in view of" },
+    { "de": "Kritiker wenden ein, dass …", "en": "Critics object that …" },
+    { "de": "Ich bin der Auffassung, dass …", "en": "I'm of the view that …" }
+  ],
+  "words": [
+    { "de": "Bildung", "en": "education", "type": "noun", "article": "die", "plural": "–", "emoji": "🎓" },
+    { "de": "Gerechtigkeit", "en": "justice, fairness", "type": "noun", "article": "die", "plural": "–", "emoji": "⚖️" },
+    { "de": "Gymnasium", "en": "grammar school (academic secondary school)", "type": "noun", "article": "das", "plural": "Gymnasien", "emoji": "🏫" },
+    { "de": "Befund", "en": "finding, result", "type": "noun", "article": "der", "plural": "Befunde" },
+    { "de": "zahlreich", "en": "numerous", "type": "adj" },
+    { "de": "wesentlich", "en": "essential, significant", "type": "adj" },
+    { "de": "fördern", "en": "to support, to promote", "type": "verb", "emoji": "🌱" },
+    { "de": "Nachhilfe", "en": "private tutoring", "type": "noun", "article": "die", "plural": "–", "emoji": "📘" },
+    { "de": "sich leisten", "en": "to afford", "type": "verb", "emoji": "💸" },
+    { "de": "Migrationshintergrund", "en": "migrant background", "type": "noun", "article": "der", "plural": "–" },
+    { "de": "Hürde", "en": "hurdle, obstacle", "type": "noun", "article": "die", "plural": "Hürden", "emoji": "🚧" },
+    { "de": "Fachkräftemangel", "en": "shortage of skilled workers", "type": "noun", "article": "der", "plural": "–" },
+    { "de": "verschenken", "en": "to give away; to waste", "type": "verb" },
+    { "de": "Lösungsansatz", "en": "approach to a solution", "type": "noun", "article": "der", "plural": "Lösungsansätze", "emoji": "💡" },
+    { "de": "wirksam", "en": "effective", "type": "adj" },
+    { "de": "einwenden", "en": "to object", "type": "verb" },
+    { "de": "Lehrkraft", "en": "teacher (formal)", "type": "noun", "article": "die", "plural": "Lehrkräfte", "emoji": "🧑‍🏫" },
+    { "de": "Auffassung", "en": "view, opinion", "type": "noun", "article": "die", "plural": "Auffassungen" },
+    { "de": "Chancengleichheit", "en": "equal opportunities", "type": "noun", "article": "die", "plural": "–" }
+  ],
+  "dialogues": [
+    {
+      "title": "Elternabend",
+      "titleEn": "Parents' evening",
+      "speakers": ["Lehrerin", "Vater"],
+      "lines": [
+        { "speaker": 1, "de": "Frau Schulz, unsere Tochter soll eine Realschulempfehlung bekommen. Wir sind ehrlich gesagt enttäuscht.", "en": "Ms Schulz, our daughter is supposed to get a recommendation for a Realschule. Frankly, we're disappointed." },
+        { "speaker": 0, "de": "Das verstehe ich. Ihre Tochter ist sehr kreativ, hat aber in Mathematik noch Schwierigkeiten.", "en": "I understand. Your daughter is very creative but still has difficulties in maths." },
+        { "speaker": 1, "de": "Mit zehn Jahren steht doch noch nicht fest, was aus einem Kind wird.", "en": "At ten years old it's surely not yet clear what will become of a child." },
+        { "speaker": 0, "de": "Da gebe ich Ihnen recht. Die Empfehlung ist auch nicht in allen Bundesländern verbindlich.", "en": "I agree with you there. The recommendation isn't binding in every federal state either." },
+        { "speaker": 1, "de": "Und wenn sie sich später verbessert?", "en": "And if she improves later?" },
+        { "speaker": 0, "de": "Dann kann sie jederzeit wechseln. Das System ist durchlässiger, als viele denken.", "en": "Then she can switch at any time. The system is more flexible than many think." }
+      ]
+    },
+    {
+      "title": "Nachhilfe",
+      "titleEn": "Tutoring",
+      "speakers": ["Mia", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ich gebe seit Kurzem ehrenamtlich Nachhilfe für Kinder aus geflüchteten Familien.", "en": "I've recently started tutoring children from refugee families as a volunteer." },
+        { "speaker": 1, "de": "Das finde ich großartig. Wie viele Kinder betreust du?", "en": "I think that's great. How many children do you look after?" },
+        { "speaker": 0, "de": "Drei. Sie sind unglaublich motiviert, aber die Sprache ist oft eine Hürde.", "en": "Three. They're incredibly motivated, but the language is often an obstacle." },
+        { "speaker": 1, "de": "Das kenne ich. Fachbegriffe in Mathe oder Biologie sind selbst für Erwachsene schwierig.", "en": "I know that. Technical terms in maths or biology are difficult even for adults." },
+        { "speaker": 0, "de": "Könntest du dir vorstellen, auch mitzumachen? Wir suchen dringend Leute.", "en": "Could you imagine joining in too? We urgently need people." },
+        { "speaker": 1, "de": "Durchaus. Gerade weil ich selbst weiß, wie es ist, in einer Fremdsprache zu lernen.", "en": "Absolutely. Precisely because I know myself what it's like to learn in a foreign language." }
+      ]
+    },
+    {
+      "title": "Gemeinsames Lernen",
+      "titleEn": "Learning together",
+      "speakers": ["Herr Vogel", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ich halte die Aufteilung nach der vierten Klasse für sinnvoll. So werden leistungsstarke Kinder gefördert.", "en": "I think the streaming after year four makes sense. That way high-achieving children are supported." },
+        { "speaker": 1, "de": "Das mag sein, aber die Studien zeigen, dass vor allem Kinder aus benachteiligten Familien darunter leiden.", "en": "That may be, but the studies show that it's mainly children from disadvantaged families who suffer." },
+        { "speaker": 0, "de": "Und wie wollen Sie dieses Problem lösen?", "en": "And how do you intend to solve this problem?" },
+        { "speaker": 1, "de": "Länder wie Finnland zeigen, dass längeres gemeinsames Lernen allen zugutekommt.", "en": "Countries like Finland show that longer shared learning benefits everyone." },
+        { "speaker": 0, "de": "Lässt sich das so einfach übertragen?", "en": "Can that be transferred so easily?" },
+        { "speaker": 1, "de": "Eins zu eins sicherlich nicht. Aber wir könnten viel davon lernen.", "en": "Certainly not one-to-one. But we could learn a lot from it." }
+      ]
+    }
+  ]
+}

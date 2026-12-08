@@ -1,0 +1,101 @@
+{
+  "id": "b1-complaint",
+  "level": "B1",
+  "topic": "Problems and complaints",
+  "title": "Ärger mit dem Nachbarn",
+  "titleEn": "Trouble with the neighbour",
+  "lines": [
+    { "de": "Seit ein paar Wochen habe ich ein Problem mit meinem Nachbarn.", "en": "For a few weeks I've had a problem with my neighbour." },
+    { "de": "Er hört fast jede Nacht sehr laut Musik.", "en": "He plays very loud music almost every night." },
+    { "de": "Oft geht das bis zwei oder drei Uhr morgens.", "en": "It often goes on until two or three in the morning." },
+    { "de": "Ich muss aber früh aufstehen, weil ich um acht anfange.", "en": "But I have to get up early because I start at eight." },
+    { "de": "Zuerst habe ich versucht, das Problem freundlich zu lösen.", "en": "At first I tried to solve the problem in a friendly way." },
+    { "de": "Ich habe bei ihm geklingelt und ihn höflich gebeten, leiser zu sein.", "en": "I rang his doorbell and politely asked him to be quieter." },
+    { "de": "Er hat sich entschuldigt und versprochen, Rücksicht zu nehmen.", "en": "He apologised and promised to be considerate." },
+    { "de": "Ein paar Tage lang war es tatsächlich ruhig.", "en": "For a few days it actually was quiet." },
+    { "de": "Doch dann fing der Lärm wieder an.", "en": "But then the noise started again." },
+    { "de": "In Deutschland gilt ab zweiundzwanzig Uhr die Nachtruhe.", "en": "In Germany, quiet hours apply from ten pm." },
+    { "de": "Deshalb habe ich beschlossen, der Hausverwaltung zu schreiben.", "en": "So I decided to write to the property management." },
+    { "de": "In der E-Mail habe ich die Situation sachlich beschrieben.", "en": "In the email I described the situation objectively." },
+    { "de": "Ich habe auch aufgeschrieben, an welchen Tagen es laut war.", "en": "I also noted down on which days it was loud." },
+    { "de": "Die Hausverwaltung hat schnell geantwortet.", "en": "The property management replied quickly." },
+    { "de": "Sie haben dem Nachbarn einen Brief geschickt.", "en": "They sent the neighbour a letter." },
+    { "de": "Seitdem ist es nachts endlich wieder ruhig.", "en": "Since then it's finally been quiet at night again." },
+    { "de": "Wir grüßen uns sogar wieder im Treppenhaus.", "en": "We even greet each other in the stairwell again." },
+    { "de": "Ich finde, man sollte immer zuerst direkt miteinander sprechen.", "en": "I think you should always talk directly to each other first." },
+    { "de": "Wie würden Sie in so einer Situation reagieren?", "en": "How would you react in a situation like that?" }
+  ],
+  "chunks": [
+    { "de": "jemanden bitten, … zu …", "en": "to ask someone to …" },
+    { "de": "Rücksicht nehmen (auf)", "en": "to be considerate (of)" },
+    { "de": "ein Problem lösen", "en": "to solve a problem" },
+    { "de": "beschließen, … zu …", "en": "to decide to …" },
+    { "de": "Ich finde, man sollte …", "en": "I think you should …" },
+    { "de": "Wie würden Sie reagieren?", "en": "How would you react?" }
+  ],
+  "words": [
+    { "de": "Ärger", "en": "trouble, annoyance", "type": "noun", "article": "der", "plural": "–", "emoji": "😠" },
+    { "de": "Lärm", "en": "noise", "type": "noun", "article": "der", "plural": "–", "emoji": "🔊" },
+    { "de": "klingeln", "en": "to ring (the bell)", "type": "verb", "emoji": "🔔" },
+    { "de": "höflich", "en": "polite", "type": "adj", "emoji": "🙂" },
+    { "de": "leise", "en": "quiet", "type": "adj", "emoji": "🤫" },
+    { "de": "sich entschuldigen", "en": "to apologise", "type": "verb", "emoji": "🙏" },
+    { "de": "versprechen", "en": "to promise", "type": "verb", "emoji": "🤞" },
+    { "de": "Rücksicht", "en": "consideration", "type": "noun", "article": "die", "plural": "–" },
+    { "de": "Nachtruhe", "en": "night-time quiet hours", "type": "noun", "article": "die", "plural": "–", "emoji": "🌙" },
+    { "de": "beschließen", "en": "to decide", "type": "verb" },
+    { "de": "Hausverwaltung", "en": "property management", "type": "noun", "article": "die", "plural": "Hausverwaltungen", "emoji": "🏢" },
+    { "de": "Situation", "en": "situation", "type": "noun", "article": "die", "plural": "Situationen" },
+    { "de": "beschreiben", "en": "to describe", "type": "verb" },
+    { "de": "Treppenhaus", "en": "stairwell", "type": "noun", "article": "das", "plural": "Treppenhäuser", "emoji": "🪜" },
+    { "de": "reagieren", "en": "to react", "type": "verb" },
+    { "de": "Beschwerde", "en": "complaint", "type": "noun", "article": "die", "plural": "Beschwerden", "emoji": "📢" },
+    { "de": "sich beschweren", "en": "to complain", "type": "verb", "emoji": "😤" },
+    { "de": "Kompromiss", "en": "compromise", "type": "noun", "article": "der", "plural": "Kompromisse", "emoji": "🤝" }
+  ],
+  "dialogues": [
+    {
+      "title": "An der Tür",
+      "titleEn": "At the door",
+      "speakers": ["Herr Lorenz", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ja, bitte?", "en": "Yes?" },
+        { "speaker": 1, "de": "Guten Abend, ich wohne unter Ihnen. Entschuldigen Sie die Störung.", "en": "Good evening, I live below you. Sorry to disturb you." },
+        { "speaker": 0, "de": "Kein Problem. Was gibt's?", "en": "No problem. What's up?" },
+        { "speaker": 1, "de": "Die Musik ist nachts leider sehr laut. Ich kann nicht schlafen.", "en": "I'm afraid the music is very loud at night. I can't sleep." },
+        { "speaker": 0, "de": "Oh, das war mir nicht klar. Das tut mir leid.", "en": "Oh, I didn't realise. I'm sorry." },
+        { "speaker": 1, "de": "Könnten Sie die Musik ab zweiundzwanzig Uhr etwas leiser machen?", "en": "Could you turn the music down a bit from ten pm?" },
+        { "speaker": 0, "de": "Natürlich. Ich nehme in Zukunft mehr Rücksicht.", "en": "Of course. I'll be more considerate in future." },
+        { "speaker": 1, "de": "Vielen Dank, das ist sehr nett.", "en": "Thank you very much, that's very kind." }
+      ]
+    },
+    {
+      "title": "Anruf bei der Hausverwaltung",
+      "titleEn": "Calling the property management",
+      "speakers": ["Frau Brandt", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hausverwaltung Brandt, guten Tag.", "en": "Brandt property management, good afternoon." },
+        { "speaker": 1, "de": "Guten Tag, ich möchte mich über Lärm in unserem Haus beschweren.", "en": "Hello, I'd like to complain about noise in our building." },
+        { "speaker": 0, "de": "Haben Sie schon mit dem Nachbarn gesprochen?", "en": "Have you already spoken to the neighbour?" },
+        { "speaker": 1, "de": "Ja, zweimal. Es wird immer nur kurz besser.", "en": "Yes, twice. It only ever gets better for a short time." },
+        { "speaker": 0, "de": "Bitte schreiben Sie auf, wann genau es laut war, und schicken Sie uns das per E-Mail.", "en": "Please write down exactly when it was loud and send it to us by email." },
+        { "speaker": 1, "de": "Das mache ich. Was passiert dann?", "en": "I'll do that. What happens then?" },
+        { "speaker": 0, "de": "Wir schreiben dem Mieter einen Brief und erinnern ihn an die Hausordnung.", "en": "We'll write the tenant a letter and remind him of the house rules." }
+      ]
+    },
+    {
+      "title": "Ein Kompromiss",
+      "titleEn": "A compromise",
+      "speakers": ["Herr Lorenz", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hallo! Ich wollte Ihnen sagen, dass ich am Samstag eine Party mache.", "en": "Hello! I wanted to let you know that I'm having a party on Saturday." },
+        { "speaker": 1, "de": "Danke, dass Sie Bescheid sagen.", "en": "Thanks for letting me know." },
+        { "speaker": 0, "de": "Es könnte etwas lauter werden. Ist das in Ordnung?", "en": "It might get a bit louder. Is that okay?" },
+        { "speaker": 1, "de": "Für einen Abend ist das kein Problem. Bis wann ungefähr?", "en": "For one evening that's no problem. Until about when?" },
+        { "speaker": 0, "de": "Ab Mitternacht machen wir die Musik leiser. Versprochen.", "en": "From midnight we'll turn the music down. Promise." },
+        { "speaker": 1, "de": "Das ist ein guter Kompromiss. Viel Spaß!", "en": "That's a good compromise. Have fun!" },
+        { "speaker": 0, "de": "Danke! Kommen Sie doch auch vorbei, wenn Sie Lust haben.", "en": "Thanks! Why don't you drop by too if you feel like it?" }
+      ]
+    }
+  ]
+}

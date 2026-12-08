@@ -1,0 +1,99 @@
+{
+  "id": "a1-weather",
+  "level": "A1",
+  "topic": "Small talk",
+  "title": "Das Wetter",
+  "titleEn": "The weather",
+  "lines": [
+    { "de": "Heute ist es sehr kalt.", "en": "It's very cold today." },
+    { "de": "Es sind nur zwei Grad.", "en": "It's only two degrees." },
+    { "de": "Der Himmel ist grau.", "en": "The sky is grey." },
+    { "de": "Vielleicht schneit es heute Abend.", "en": "Maybe it will snow this evening." },
+    { "de": "Im Winter wird es früh dunkel.", "en": "In winter it gets dark early." },
+    { "de": "Das mag ich nicht so sehr.", "en": "I don't like that very much." },
+    { "de": "Ich trage immer eine warme Jacke.", "en": "I always wear a warm jacket." },
+    { "de": "Und natürlich Mütze und Schal.", "en": "And of course a hat and scarf." },
+    { "de": "Aber ich finde Schnee schön.", "en": "But I think snow is beautiful." },
+    { "de": "Im Frühling ist das Wetter oft wechselhaft.", "en": "In spring the weather is often changeable." },
+    { "de": "Mal scheint die Sonne, mal regnet es.", "en": "Sometimes the sun shines, sometimes it rains." },
+    { "de": "Meine Lieblingsjahreszeit ist der Sommer.", "en": "My favourite season is summer." },
+    { "de": "Dann ist es warm und die Tage sind lang.", "en": "Then it's warm and the days are long." },
+    { "de": "Im Sommer bin ich viel draußen.", "en": "In summer I'm outside a lot." },
+    { "de": "Und Sie? Mögen Sie den Winter?", "en": "And you? Do you like winter?" }
+  ],
+  "chunks": [
+    { "de": "Es ist kalt / warm.", "en": "It is cold / warm." },
+    { "de": "Es sind … Grad.", "en": "It's … degrees." },
+    { "de": "Es wird dunkel.", "en": "It gets dark." },
+    { "de": "Ich finde … schön.", "en": "I think … is beautiful." },
+    { "de": "mal … mal …", "en": "sometimes … sometimes …" },
+    { "de": "Lieblings-…", "en": "favourite …" }
+  ],
+  "words": [
+    { "de": "Wetter", "en": "weather", "type": "noun", "article": "das", "plural": "–", "emoji": "🌦️" },
+    { "de": "kalt", "en": "cold", "type": "adj", "emoji": "🥶" },
+    { "de": "warm", "en": "warm", "type": "adj", "emoji": "🌡️" },
+    { "de": "Grad", "en": "degree", "type": "noun", "article": "der", "plural": "Grad", "emoji": "🌡️" },
+    { "de": "Himmel", "en": "sky", "type": "noun", "article": "der", "plural": "–", "emoji": "☁️" },
+    { "de": "Schnee", "en": "snow", "type": "noun", "article": "der", "plural": "–", "emoji": "❄️" },
+    { "de": "schneien", "en": "to snow", "type": "verb", "emoji": "🌨️" },
+    { "de": "regnen", "en": "to rain", "type": "verb", "emoji": "🌧️" },
+    { "de": "Sonne", "en": "sun", "type": "noun", "article": "die", "plural": "Sonnen", "emoji": "☀️" },
+    { "de": "Winter", "en": "winter", "type": "noun", "article": "der", "plural": "Winter", "emoji": "⛄" },
+    { "de": "Sommer", "en": "summer", "type": "noun", "article": "der", "plural": "Sommer", "emoji": "🏖️" },
+    { "de": "Frühling", "en": "spring", "type": "noun", "article": "der", "plural": "Frühlinge", "emoji": "🌷" },
+    { "de": "Herbst", "en": "autumn", "type": "noun", "article": "der", "plural": "Herbste", "emoji": "🍂" },
+    { "de": "Jacke", "en": "jacket", "type": "noun", "article": "die", "plural": "Jacken", "emoji": "🧥" },
+    { "de": "Mütze", "en": "woolly hat, cap", "type": "noun", "article": "die", "plural": "Mützen", "emoji": "🧢" },
+    { "de": "Schal", "en": "scarf", "type": "noun", "article": "der", "plural": "Schals", "emoji": "🧣" },
+    { "de": "dunkel", "en": "dark", "type": "adj", "emoji": "🌑" },
+    { "de": "draußen", "en": "outside", "type": "adv", "emoji": "🌳" }
+  ],
+  "dialogues": [
+    {
+      "title": "Small Talk an der Haltestelle",
+      "titleEn": "Small talk at the bus stop",
+      "speakers": ["Frau Schulz", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Brr, heute ist es aber kalt!", "en": "Brr, it's really cold today!" },
+        { "speaker": 1, "de": "Ja, nur zwei Grad!", "en": "Yes, only two degrees!" },
+        { "speaker": 0, "de": "Und morgen soll es schneien.", "en": "And it's supposed to snow tomorrow." },
+        { "speaker": 1, "de": "Wirklich? Ich finde Schnee schön.", "en": "Really? I think snow is beautiful." },
+        { "speaker": 0, "de": "Ich nicht. Ich mag den Sommer lieber.", "en": "Not me. I prefer summer." },
+        { "speaker": 1, "de": "Ich auch. Im Winter wird es so früh dunkel.", "en": "Me too. In winter it gets dark so early." },
+        { "speaker": 0, "de": "Genau. Haben Sie eine warme Jacke?", "en": "Exactly. Do you have a warm jacket?" },
+        { "speaker": 1, "de": "Ja, und heute auch Mütze und Schal!", "en": "Yes, and today a hat and scarf too!" }
+      ]
+    },
+    {
+      "title": "Was machen wir am Samstag?",
+      "titleEn": "What shall we do on Saturday?",
+      "speakers": ["Tim", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Am Samstag scheint die Sonne. Gehen wir in den Park?", "en": "The sun's going to shine on Saturday. Shall we go to the park?" },
+        { "speaker": 1, "de": "Gute Idee! Wie warm wird es?", "en": "Good idea! How warm will it be?" },
+        { "speaker": 0, "de": "Fünfzehn Grad.", "en": "Fifteen degrees." },
+        { "speaker": 1, "de": "Perfekt. Und wenn es regnet?", "en": "Perfect. And if it rains?" },
+        { "speaker": 0, "de": "Dann gehen wir ins Museum.", "en": "Then we'll go to the museum." },
+        { "speaker": 1, "de": "Okay. Um wie viel Uhr?", "en": "Okay. At what time?" },
+        { "speaker": 0, "de": "Um zwei Uhr?", "en": "At two o'clock?" },
+        { "speaker": 1, "de": "Super, bis Samstag!", "en": "Great, see you on Saturday!" }
+      ]
+    },
+    {
+      "title": "Lieblingsjahreszeit",
+      "titleEn": "Favourite season",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Was ist deine Lieblingsjahreszeit?", "en": "What's your favourite season?" },
+        { "speaker": 1, "de": "Der Sommer. Dann bin ich viel draußen.", "en": "Summer. Then I'm outside a lot." },
+        { "speaker": 0, "de": "Ich mag den Herbst.", "en": "I like autumn." },
+        { "speaker": 1, "de": "Warum?", "en": "Why?" },
+        { "speaker": 0, "de": "Die Farben sind so schön. Rot, gelb, orange!", "en": "The colours are so beautiful. Red, yellow, orange!" },
+        { "speaker": 1, "de": "Stimmt, aber es regnet oft.", "en": "True, but it often rains." },
+        { "speaker": 0, "de": "Dann trinke ich Tee und lese ein Buch.", "en": "Then I drink tea and read a book." },
+        { "speaker": 1, "de": "Das klingt gemütlich.", "en": "That sounds cosy." }
+      ]
+    }
+  ]
+}

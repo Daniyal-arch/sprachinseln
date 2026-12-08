@@ -1,0 +1,103 @@
+{
+  "id": "b1-life-in-germany",
+  "level": "B1",
+  "topic": "Culture",
+  "title": "Das Leben in Deutschland",
+  "titleEn": "Life in Germany",
+  "lines": [
+    { "de": "Als ich nach Deutschland gekommen bin, war vieles neu für mich.", "en": "When I came to Germany, a lot of things were new to me." },
+    { "de": "Am Anfang hat mich überrascht, wie pünktlich die Leute sind.", "en": "At first I was surprised by how punctual people are." },
+    { "de": "Wenn man sich um acht verabredet, kommt man auch um acht.", "en": "If you arrange to meet at eight, you actually arrive at eight." },
+    { "de": "Auch die Mülltrennung war für mich ungewohnt.", "en": "Separating rubbish was also unfamiliar to me." },
+    { "de": "Es gibt verschiedene Tonnen für Papier, Plastik, Bioabfall und Restmüll.", "en": "There are different bins for paper, plastic, organic waste and general waste." },
+    { "de": "Inzwischen trenne ich den Müll ganz automatisch.", "en": "By now I separate my rubbish completely automatically." },
+    { "de": "Für Flaschen bezahlt man Pfand, das man später zurückbekommt.", "en": "You pay a deposit on bottles, which you get back later." },
+    { "de": "Am Sonntag sind fast alle Geschäfte geschlossen.", "en": "On Sundays almost all shops are closed." },
+    { "de": "Das fand ich zuerst unpraktisch, aber jetzt genieße ich die Ruhe.", "en": "At first I found that impractical, but now I enjoy the peace." },
+    { "de": "Viele Deutsche gehen am Sonntag spazieren oder treffen ihre Familie.", "en": "Many Germans go for a walk or meet their family on Sundays." },
+    { "de": "Am Anfang wirken die Menschen hier manchmal etwas distanziert.", "en": "At first people here sometimes seem a bit distant." },
+    { "de": "Aber wenn man sie besser kennt, sind sie sehr herzlich.", "en": "But once you know them better, they're very warm." },
+    { "de": "Außerdem sind sie sehr direkt.", "en": "They're also very direct." },
+    { "de": "Wenn ihnen etwas nicht gefällt, sagen sie es offen.", "en": "If they don't like something, they say so openly." },
+    { "de": "Das ist nicht unhöflich gemeint, sondern ehrlich.", "en": "That isn't meant to be rude, just honest." },
+    { "de": "Die Bürokratie finde ich allerdings immer noch anstrengend.", "en": "I still find the bureaucracy exhausting, though." },
+    { "de": "Für fast alles braucht man einen Termin und ein Formular.", "en": "You need an appointment and a form for almost everything." },
+    { "de": "Trotzdem fühle ich mich hier inzwischen ziemlich wohl.", "en": "Nevertheless, I now feel quite at home here." },
+    { "de": "Ich habe gelernt, dass man offen und geduldig bleiben muss.", "en": "I've learned that you have to stay open and patient." },
+    { "de": "Was hat Sie in einem anderen Land am meisten überrascht?", "en": "What surprised you most in another country?" }
+  ],
+  "chunks": [
+    { "de": "Als ich …, war …", "en": "When I … (once, in the past), … was …" },
+    { "de": "Es hat mich überrascht, wie / dass …", "en": "I was surprised how / that …" },
+    { "de": "Das fand ich zuerst …, aber jetzt …", "en": "At first I found that …, but now …" },
+    { "de": "nicht …, sondern …", "en": "not …, but (rather) …" },
+    { "de": "inzwischen", "en": "by now, meanwhile" },
+    { "de": "Ich habe gelernt, dass …", "en": "I've learned that …" }
+  ],
+  "words": [
+    { "de": "überraschen", "en": "to surprise", "type": "verb", "emoji": "😮" },
+    { "de": "sich verabreden", "en": "to arrange to meet", "type": "verb", "emoji": "📆" },
+    { "de": "Mülltrennung", "en": "separating rubbish", "type": "noun", "article": "die", "plural": "–", "emoji": "♻️" },
+    { "de": "Müll", "en": "rubbish, trash", "type": "noun", "article": "der", "plural": "–", "emoji": "🗑️" },
+    { "de": "Tonne", "en": "bin; tonne", "type": "noun", "article": "die", "plural": "Tonnen", "emoji": "🗑️" },
+    { "de": "ungewohnt", "en": "unfamiliar", "type": "adj" },
+    { "de": "Flasche", "en": "bottle", "type": "noun", "article": "die", "plural": "Flaschen", "emoji": "🍾" },
+    { "de": "Pfand", "en": "deposit (on bottles)", "type": "noun", "article": "das", "plural": "–", "emoji": "🔄" },
+    { "de": "geschlossen", "en": "closed", "type": "adj", "emoji": "🔒" },
+    { "de": "genießen", "en": "to enjoy", "type": "verb", "emoji": "😌" },
+    { "de": "distanziert", "en": "distant, reserved", "type": "adj" },
+    { "de": "herzlich", "en": "warm, cordial", "type": "adj", "emoji": "🤗" },
+    { "de": "direkt", "en": "direct", "type": "adj", "emoji": "🎯" },
+    { "de": "unhöflich", "en": "rude, impolite", "type": "adj" },
+    { "de": "ehrlich", "en": "honest", "type": "adj" },
+    { "de": "Bürokratie", "en": "bureaucracy", "type": "noun", "article": "die", "plural": "–", "emoji": "📑" },
+    { "de": "anstrengend", "en": "exhausting, tiring", "type": "adj", "emoji": "😩" },
+    { "de": "inzwischen", "en": "by now, meanwhile", "type": "adv" },
+    { "de": "Ruhezeit", "en": "quiet hours", "type": "noun", "article": "die", "plural": "Ruhezeiten", "emoji": "🤫" }
+  ],
+  "dialogues": [
+    {
+      "title": "Warum ist alles zu?",
+      "titleEn": "Why is everything closed?",
+      "speakers": ["Jonas", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Ich wollte gerade einkaufen, aber der Supermarkt ist zu.", "en": "I was just going to go shopping, but the supermarket is closed." },
+        { "speaker": 0, "de": "Na klar, heute ist Sonntag!", "en": "Of course, it's Sunday today!" },
+        { "speaker": 1, "de": "Ach ja, das vergesse ich immer wieder.", "en": "Oh right, I keep forgetting that." },
+        { "speaker": 0, "de": "Am Bahnhof gibt es einen Supermarkt, der auch sonntags offen ist.", "en": "There's a supermarket at the station that's open on Sundays too." },
+        { "speaker": 1, "de": "Gut zu wissen! Findest du das nicht unpraktisch?", "en": "Good to know! Don't you find that impractical?" },
+        { "speaker": 0, "de": "Manchmal schon. Aber ich mag es, dass der Sonntag ein ruhiger Tag ist.", "en": "Sometimes. But I like the fact that Sunday is a quiet day." },
+        { "speaker": 1, "de": "Inzwischen genieße ich das auch.", "en": "I've started to enjoy it too." },
+        { "speaker": 0, "de": "Komm, wir gehen lieber spazieren. Das machen hier sonntags alle.", "en": "Come on, let's go for a walk instead. That's what everyone does here on Sundays." }
+      ]
+    },
+    {
+      "title": "Welche Tonne?",
+      "titleEn": "Which bin?",
+      "speakers": ["Frau Krüger", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Entschuldigung, junger Mann, der Karton gehört nicht in den Restmüll.", "en": "Excuse me, young man, the cardboard box doesn't go in the general waste." },
+        { "speaker": 1, "de": "Oh, Entschuldigung. Wohin gehört er denn?", "en": "Oh, sorry. Where does it go then?" },
+        { "speaker": 0, "de": "In die blaue Tonne. Die ist für Papier und Pappe.", "en": "In the blue bin. That's for paper and cardboard." },
+        { "speaker": 1, "de": "Und die Joghurtbecher?", "en": "And the yoghurt pots?" },
+        { "speaker": 0, "de": "Die kommen in die gelbe Tonne, zum Plastik.", "en": "They go in the yellow bin, with the plastic." },
+        { "speaker": 1, "de": "Danke für die Erklärung. Das ist alles noch ungewohnt für mich.", "en": "Thanks for explaining. It's all still unfamiliar to me." },
+        { "speaker": 0, "de": "Kein Problem. Am Anfang ist das für alle kompliziert.", "en": "No problem. It's complicated for everyone at first." }
+      ]
+    },
+    {
+      "title": "Typisch deutsch?",
+      "titleEn": "Typically German?",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Was findest du typisch deutsch?", "en": "What do you think is typically German?" },
+        { "speaker": 1, "de": "Ehrlich gesagt die Pünktlichkeit. Und dass die Leute so direkt sind.", "en": "To be honest, the punctuality. And that people are so direct." },
+        { "speaker": 0, "de": "Findest du das unhöflich?", "en": "Do you find that rude?" },
+        { "speaker": 1, "de": "Am Anfang schon. Inzwischen weiß ich, dass es nur ehrlich gemeint ist.", "en": "At first, yes. Now I know that it's just meant honestly." },
+        { "speaker": 0, "de": "Und was gefällt dir hier gar nicht?", "en": "And what don't you like at all here?" },
+        { "speaker": 1, "de": "Die Bürokratie! Für alles braucht man ein Formular.", "en": "The bureaucracy! You need a form for everything." },
+        { "speaker": 0, "de": "Da hast du recht. Das nervt uns Deutsche auch.", "en": "You're right about that. It annoys us Germans too." }
+      ]
+    }
+  ]
+}

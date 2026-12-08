@@ -1,0 +1,102 @@
+{
+  "id": "a2-weekend",
+  "level": "A2",
+  "topic": "Talking about the past",
+  "title": "Mein Wochenende",
+  "titleEn": "My weekend",
+  "lines": [
+    { "de": "Letztes Wochenende war richtig schön.", "en": "Last weekend was really nice." },
+    { "de": "Am Samstag habe ich lange geschlafen.", "en": "On Saturday I had a lie-in." },
+    { "de": "Dann habe ich in Ruhe gefrühstückt.", "en": "Then I had breakfast in peace." },
+    { "de": "Mittags bin ich auf den Flohmarkt gegangen.", "en": "At midday I went to the flea market." },
+    { "de": "Dort habe ich eine alte Lampe gekauft.", "en": "I bought an old lamp there." },
+    { "de": "Sie hat nur fünf Euro gekostet.", "en": "It only cost five euros." },
+    { "de": "Am Nachmittag habe ich meine Wohnung aufgeräumt.", "en": "In the afternoon I tidied my flat." },
+    { "de": "Abends haben mich Freunde besucht.", "en": "In the evening some friends visited me." },
+    { "de": "Wir haben zusammen gekocht und viel gelacht.", "en": "We cooked together and laughed a lot." },
+    { "de": "Am Sonntag hat es leider den ganzen Tag geregnet.", "en": "Unfortunately it rained all day on Sunday." },
+    { "de": "Deshalb bin ich zu Hause geblieben.", "en": "So I stayed at home." },
+    { "de": "Ich habe einen Film auf Deutsch gesehen.", "en": "I watched a film in German." },
+    { "de": "Ich habe nicht alles verstanden, aber ziemlich viel.", "en": "I didn't understand everything, but quite a lot." },
+    { "de": "Danach habe ich meine Mutter angerufen.", "en": "After that I called my mother." },
+    { "de": "Wir haben fast eine Stunde telefoniert.", "en": "We talked on the phone for almost an hour." },
+    { "de": "Am Abend habe ich die neue Woche geplant.", "en": "In the evening I planned the new week." },
+    { "de": "Ich bin früh ins Bett gegangen, weil ich müde war.", "en": "I went to bed early because I was tired." },
+    { "de": "Und wie war Ihr Wochenende?", "en": "And how was your weekend?" }
+  ],
+  "chunks": [
+    { "de": "ich habe … gemacht / gekauft / gesehen", "en": "I did / bought / saw … (perfect tense with haben)" },
+    { "de": "ich bin … gegangen / geblieben", "en": "I went / stayed … (perfect tense with sein)" },
+    { "de": "letztes Wochenende", "en": "last weekend" },
+    { "de": "den ganzen Tag", "en": "all day" },
+    { "de": "…, weil ich müde war.", "en": "…, because I was tired." },
+    { "de": "Wie war Ihr / dein …?", "en": "How was your …?" }
+  ],
+  "words": [
+    { "de": "Flohmarkt", "en": "flea market", "type": "noun", "article": "der", "plural": "Flohmärkte", "emoji": "🛍️" },
+    { "de": "Lampe", "en": "lamp", "type": "noun", "article": "die", "plural": "Lampen", "emoji": "💡" },
+    { "de": "aufräumen", "en": "to tidy up", "type": "verb", "emoji": "🧹" },
+    { "de": "besuchen", "en": "to visit", "type": "verb", "emoji": "🚪" },
+    { "de": "lachen", "en": "to laugh", "type": "verb", "emoji": "😂" },
+    { "de": "bleiben", "en": "to stay", "type": "verb", "emoji": "🏠" },
+    { "de": "schlafen", "en": "to sleep", "type": "verb", "emoji": "😴" },
+    { "de": "planen", "en": "to plan", "type": "verb", "emoji": "🗒️" },
+    { "de": "Stunde", "en": "hour", "type": "noun", "article": "die", "plural": "Stunden", "emoji": "⏳" },
+    { "de": "ziemlich", "en": "quite, fairly", "type": "adv" },
+    { "de": "deshalb", "en": "therefore, that's why", "type": "adv" },
+    { "de": "weil", "en": "because", "type": "other" },
+    { "de": "gestern", "en": "yesterday", "type": "adv", "emoji": "⏪" },
+    { "de": "Ruhe", "en": "peace, quiet", "type": "noun", "article": "die", "plural": "–", "emoji": "😌" },
+    { "de": "Schnäppchen", "en": "bargain", "type": "noun", "article": "das", "plural": "Schnäppchen", "emoji": "🏷️" },
+    { "de": "Museum", "en": "museum", "type": "noun", "article": "das", "plural": "Museen", "emoji": "🏛️" }
+  ],
+  "dialogues": [
+    {
+      "title": "Montagmorgen im Kurs",
+      "titleEn": "Monday morning in class",
+      "speakers": ["Sophie", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Na, wie war dein Wochenende?", "en": "So, how was your weekend?" },
+        { "speaker": 1, "de": "Sehr schön! Ich war auf dem Flohmarkt.", "en": "Very nice! I went to the flea market." },
+        { "speaker": 0, "de": "Oh, cool! Hast du etwas gekauft?", "en": "Oh, cool! Did you buy anything?" },
+        { "speaker": 1, "de": "Ja, eine alte Lampe für fünf Euro.", "en": "Yes, an old lamp for five euros." },
+        { "speaker": 0, "de": "Ein Schnäppchen! Und am Sonntag?", "en": "A bargain! And on Sunday?" },
+        { "speaker": 1, "de": "Da hat es geregnet. Ich bin zu Hause geblieben.", "en": "It rained. I stayed at home." },
+        { "speaker": 0, "de": "Ich auch. Ich habe nur Serien geschaut.", "en": "Me too. I just watched series." },
+        { "speaker": 1, "de": "Ich habe einen Film auf Deutsch gesehen!", "en": "I watched a film in German!" },
+        { "speaker": 0, "de": "Und? Hast du alles verstanden?", "en": "And? Did you understand everything?" },
+        { "speaker": 1, "de": "Nicht alles, aber ziemlich viel.", "en": "Not everything, but quite a lot." }
+      ]
+    },
+    {
+      "title": "Danke für den Abend",
+      "titleEn": "Thanks for the evening",
+      "speakers": ["Jonas", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Danke für den tollen Abend gestern!", "en": "Thanks for the great evening yesterday!" },
+        { "speaker": 1, "de": "Gern! Hat dir das Essen geschmeckt?", "en": "You're welcome! Did you like the food?" },
+        { "speaker": 0, "de": "Ja, sehr! Was hast du gekocht?", "en": "Yes, very much! What did you cook?" },
+        { "speaker": 1, "de": "Ein Rezept von meiner Mutter.", "en": "A recipe from my mother." },
+        { "speaker": 0, "de": "Kannst du es mir schicken?", "en": "Can you send it to me?" },
+        { "speaker": 1, "de": "Klar, ich schicke es dir heute Abend.", "en": "Sure, I'll send it to you this evening." },
+        { "speaker": 0, "de": "Super. Nächstes Mal koche ich!", "en": "Great. Next time I'll cook!" },
+        { "speaker": 1, "de": "Abgemacht!", "en": "Deal!" }
+      ]
+    },
+    {
+      "title": "Ein Wochenende in Berlin",
+      "titleEn": "A weekend in Berlin",
+      "speakers": ["Frau Klein", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Frau Klein, wie war Ihr Wochenende?", "en": "Ms Klein, how was your weekend?" },
+        { "speaker": 0, "de": "Sehr schön, danke. Ich war in Berlin.", "en": "Very nice, thank you. I was in Berlin." },
+        { "speaker": 1, "de": "Toll! Was haben Sie dort gemacht?", "en": "Great! What did you do there?" },
+        { "speaker": 0, "de": "Ich habe meine Schwester besucht. Wir sind viel spazieren gegangen.", "en": "I visited my sister. We went for lots of walks." },
+        { "speaker": 1, "de": "Und haben Sie auch ein Museum besucht?", "en": "And did you visit a museum too?" },
+        { "speaker": 0, "de": "Ja, ein Museum über die Berliner Mauer. Sehr interessant!", "en": "Yes, a museum about the Berlin Wall. Very interesting!" },
+        { "speaker": 1, "de": "Da möchte ich auch einmal hinfahren.", "en": "I'd like to go there some time too." },
+        { "speaker": 0, "de": "Das sollten Sie unbedingt!", "en": "You definitely should!" }
+      ]
+    }
+  ]
+}

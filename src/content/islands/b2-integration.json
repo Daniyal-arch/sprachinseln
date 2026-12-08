@@ -1,0 +1,100 @@
+{
+  "id": "b2-integration",
+  "level": "B2",
+  "topic": "Identity",
+  "title": "Ankommen und Heimat",
+  "titleEn": "Arriving and home",
+  "lines": [
+    { "de": "Was bedeutet eigentlich Heimat?", "en": "What does home actually mean?" },
+    { "de": "Diese Frage stelle ich mir, seit ich in Deutschland lebe.", "en": "I've been asking myself this question since I've been living in Germany." },
+    { "de": "Für mich ist Heimat nicht unbedingt ein Ort, sondern ein Gefühl.", "en": "For me, home isn't necessarily a place, but a feeling." },
+    { "de": "Es ist das Gefühl, irgendwo dazuzugehören.", "en": "It's the feeling of belonging somewhere." },
+    { "de": "Am Anfang habe ich mich hier oft wie ein Fremder gefühlt.", "en": "At the beginning I often felt like a stranger here." },
+    { "de": "Ich habe die Sprache kaum verstanden und kannte die ungeschriebenen Regeln nicht.", "en": "I hardly understood the language and didn't know the unwritten rules." },
+    { "de": "Mit der Zeit hat sich das allmählich verändert.", "en": "Over time, that gradually changed." },
+    { "de": "Je besser ich Deutsch sprach, desto mehr Kontakte konnte ich knüpfen.", "en": "The better I spoke German, the more contacts I was able to make." },
+    { "de": "Die Sprache ist für mich der Schlüssel zur Integration.", "en": "For me, language is the key to integration." },
+    { "de": "Integration bedeutet aber nicht, dass man seine Herkunft vergessen muss.", "en": "But integration doesn't mean you have to forget where you come from." },
+    { "de": "Ich koche weiterhin die Gerichte meiner Kindheit und feiere meine Feste.", "en": "I still cook the dishes of my childhood and celebrate my holidays." },
+    { "de": "Gleichzeitig habe ich viele deutsche Gewohnheiten übernommen.", "en": "At the same time I've adopted many German habits." },
+    { "de": "Inzwischen bin ich sogar pünktlicher als manche meiner deutschen Freunde.", "en": "By now I'm even more punctual than some of my German friends." },
+    { "de": "Manchmal fühle ich mich zwischen zwei Welten.", "en": "Sometimes I feel caught between two worlds." },
+    { "de": "Doch immer öfter sehe ich das als Bereicherung und nicht als Verlust.", "en": "But more and more often I see it as an enrichment and not as a loss." },
+    { "de": "Integration ist kein einseitiger Prozess.", "en": "Integration isn't a one-sided process." },
+    { "de": "Sie gelingt nur, wenn beide Seiten offen aufeinander zugehen.", "en": "It only succeeds when both sides approach each other openly." },
+    { "de": "Heute kann ich sagen: Ich habe zwei Heimaten.", "en": "Today I can say: I have two homes." },
+    { "de": "Was bedeutet Heimat für Sie?", "en": "What does home mean to you?" }
+  ],
+  "chunks": [
+    { "de": "nicht unbedingt …, sondern …", "en": "not necessarily …, but …" },
+    { "de": "irgendwo dazugehören", "en": "to belong somewhere" },
+    { "de": "je …, desto …", "en": "the more …, the more …" },
+    { "de": "Kontakte knüpfen", "en": "to make contacts" },
+    { "de": "der Schlüssel zu …", "en": "the key to …" },
+    { "de": "zwischen zwei Welten", "en": "between two worlds" }
+  ],
+  "words": [
+    { "de": "dazugehören", "en": "to belong", "type": "verb", "emoji": "🧩" },
+    { "de": "Fremde", "en": "stranger, foreigner", "type": "noun", "article": "der", "plural": "Fremden" },
+    { "de": "ungeschrieben", "en": "unwritten", "type": "adj" },
+    { "de": "allmählich", "en": "gradually", "type": "adv" },
+    { "de": "knüpfen", "en": "to tie; to make (contacts)", "type": "verb", "emoji": "🪢" },
+    { "de": "Schlüssel", "en": "key", "type": "noun", "article": "der", "plural": "Schlüssel", "emoji": "🔑" },
+    { "de": "Integration", "en": "integration", "type": "noun", "article": "die", "plural": "–", "emoji": "🤝" },
+    { "de": "Herkunft", "en": "origin, background", "type": "noun", "article": "die", "plural": "–" },
+    { "de": "Kindheit", "en": "childhood", "type": "noun", "article": "die", "plural": "–", "emoji": "🧸" },
+    { "de": "Fest", "en": "festival, celebration", "type": "noun", "article": "das", "plural": "Feste", "emoji": "🎆" },
+    { "de": "Gewohnheit", "en": "habit", "type": "noun", "article": "die", "plural": "Gewohnheiten" },
+    { "de": "übernehmen", "en": "to adopt, to take over", "type": "verb" },
+    { "de": "Bereicherung", "en": "enrichment", "type": "noun", "article": "die", "plural": "Bereicherungen", "emoji": "🌈" },
+    { "de": "Verlust", "en": "loss", "type": "noun", "article": "der", "plural": "Verluste" },
+    { "de": "einseitig", "en": "one-sided", "type": "adj" },
+    { "de": "gelingen", "en": "to succeed", "type": "verb", "emoji": "✅" },
+    { "de": "Wurzel", "en": "root", "type": "noun", "article": "die", "plural": "Wurzeln", "emoji": "🌳" },
+    { "de": "Vorbild", "en": "role model", "type": "noun", "article": "das", "plural": "Vorbilder", "emoji": "⭐" }
+  ],
+  "dialogues": [
+    {
+      "title": "Wo ist dein Zuhause?",
+      "titleEn": "Where is your home?",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Fühlst du dich hier inzwischen zu Hause?", "en": "Do you feel at home here by now?" },
+        { "speaker": 1, "de": "Immer mehr. Aber wenn ich meine Familie besuche, bin ich auch dort zu Hause.", "en": "More and more. But when I visit my family, I'm at home there too." },
+        { "speaker": 0, "de": "Ist das nicht manchmal schwierig?", "en": "Isn't that difficult sometimes?" },
+        { "speaker": 1, "de": "Manchmal schon. Aber ich sehe es eher als Bereicherung.", "en": "Sometimes, yes. But I tend to see it as an enrichment." },
+        { "speaker": 0, "de": "Was vermisst du hier am meisten?", "en": "What do you miss most here?" },
+        { "speaker": 1, "de": "Das Essen meiner Mutter – und das Wetter!", "en": "My mother's cooking – and the weather!" },
+        { "speaker": 0, "de": "Das Wetter verstehe ich gut. Und was würdest du dort vermissen?", "en": "I can understand the weather. And what would you miss there?" },
+        { "speaker": 1, "de": "Meine Freunde hier. Und ehrlich gesagt auch die Pünktlichkeit.", "en": "My friends here. And to be honest, the punctuality too." }
+      ]
+    },
+    {
+      "title": "Ein Fest feiern",
+      "titleEn": "Celebrating a festival",
+      "speakers": ["Jonas", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Nächste Woche feiere ich ein wichtiges Fest aus meiner Heimat. Möchtest du kommen?", "en": "Next week I'm celebrating an important festival from back home. Would you like to come?" },
+        { "speaker": 0, "de": "Sehr gern! Was erwartet mich da?", "en": "I'd love to! What can I expect?" },
+        { "speaker": 1, "de": "Viel Essen, Musik und Familie. Wir kochen den ganzen Tag.", "en": "Lots of food, music and family. We cook all day." },
+        { "speaker": 0, "de": "Soll ich etwas mitbringen?", "en": "Shall I bring anything?" },
+        { "speaker": 1, "de": "Nur Hunger und gute Laune!", "en": "Just an appetite and a good mood!" },
+        { "speaker": 0, "de": "Toll, dass du deine Traditionen hier weiterlebst.", "en": "It's great that you keep your traditions alive here." },
+        { "speaker": 1, "de": "Das ist mir wichtig. Und ich teile sie gern mit Freunden.", "en": "That's important to me. And I like sharing them with friends." }
+      ]
+    },
+    {
+      "title": "Sprache als Schlüssel",
+      "titleEn": "Language as the key",
+      "speakers": ["Frau Weber", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Was hat Ihnen beim Ankommen in Deutschland am meisten geholfen?", "en": "What helped you most when you arrived in Germany?" },
+        { "speaker": 1, "de": "Ganz klar die Sprache. Ohne Deutsch wäre ich immer ein Außenseiter geblieben.", "en": "The language, without a doubt. Without German I'd always have remained an outsider." },
+        { "speaker": 0, "de": "Und was war am schwierigsten?", "en": "And what was the most difficult?" },
+        { "speaker": 1, "de": "Die ungeschriebenen Regeln. Zum Beispiel, wann man jemanden duzt.", "en": "The unwritten rules. For example, when to use du with someone." },
+        { "speaker": 0, "de": "Das ist sogar für Deutsche manchmal schwierig!", "en": "That's sometimes difficult even for Germans!" },
+        { "speaker": 1, "de": "Das beruhigt mich. Inzwischen frage ich einfach.", "en": "That's reassuring. These days I just ask." }
+      ]
+    }
+  ]
+}

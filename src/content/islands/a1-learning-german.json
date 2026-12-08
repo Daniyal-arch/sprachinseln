@@ -1,0 +1,105 @@
+{
+  "id": "a1-learning-german",
+  "level": "A1",
+  "topic": "Conversation",
+  "title": "Ich lerne Deutsch",
+  "titleEn": "I'm learning German",
+  "lines": [
+    { "de": "Hallo! Ich heiße Daniyal.", "en": "Hello! My name is Daniyal." },
+    { "de": "Ich lerne Deutsch.", "en": "I'm learning German." },
+    { "de": "Ich lerne noch nicht lange Deutsch.", "en": "I haven't been learning German for long." },
+    { "de": "Mein Deutsch ist noch nicht so gut.", "en": "My German isn't very good yet." },
+    { "de": "Aber ich lerne jeden Tag.", "en": "But I learn every day." },
+    { "de": "Morgens höre ich Deutsch im Bus.", "en": "In the mornings I listen to German on the bus." },
+    { "de": "Abends lerne ich neue Wörter.", "en": "In the evenings I learn new words." },
+    { "de": "Ich mache auch einen Deutschkurs.", "en": "I'm also doing a German course." },
+    { "de": "Grammatik finde ich schwer.", "en": "I find grammar difficult." },
+    { "de": "Aber Sprechen macht mir Spaß.", "en": "But I enjoy speaking." },
+    { "de": "Ich möchte viel Deutsch sprechen.", "en": "I want to speak a lot of German." },
+    { "de": "Darum spreche ich gern mit Ihnen.", "en": "That's why I like talking with you." },
+    { "de": "Bitte sprechen Sie langsam.", "en": "Please speak slowly." },
+    { "de": "Und bitte korrigieren Sie mich!", "en": "And please correct me!" },
+    { "de": "Ich mache noch viele Fehler.", "en": "I still make a lot of mistakes." },
+    { "de": "Aber das ist normal.", "en": "But that's normal." },
+    { "de": "Vielen Dank für Ihre Hilfe!", "en": "Thank you very much for your help!" }
+  ],
+  "chunks": [
+    { "de": "Ich heiße …", "en": "My name is …" },
+    { "de": "noch nicht", "en": "not yet" },
+    { "de": "jeden Tag", "en": "every day" },
+    { "de": "… macht mir Spaß.", "en": "I enjoy …" },
+    { "de": "Ich finde … schwer.", "en": "I find … difficult." },
+    { "de": "Bitte sprechen Sie langsam.", "en": "Please speak slowly." }
+  ],
+  "words": [
+    { "de": "lernen", "en": "to learn", "type": "verb", "emoji": "📚" },
+    { "de": "Deutsch", "en": "German (language)", "type": "noun", "article": "das", "plural": "–", "emoji": "🇩🇪" },
+    { "de": "Wort", "en": "word", "type": "noun", "article": "das", "plural": "Wörter", "emoji": "🔤" },
+    { "de": "Kurs", "en": "course, class", "type": "noun", "article": "der", "plural": "Kurse", "emoji": "🏫" },
+    { "de": "Grammatik", "en": "grammar", "type": "noun", "article": "die", "plural": "–" },
+    { "de": "Fehler", "en": "mistake", "type": "noun", "article": "der", "plural": "Fehler", "emoji": "❌" },
+    { "de": "sprechen", "en": "to speak", "type": "verb", "emoji": "🗣️" },
+    { "de": "hören", "en": "to hear, to listen", "type": "verb", "emoji": "👂" },
+    { "de": "schwer", "en": "difficult; heavy", "type": "adj" },
+    { "de": "morgens", "en": "in the mornings", "type": "adv", "emoji": "🌅" },
+    { "de": "abends", "en": "in the evenings", "type": "adv", "emoji": "🌙" },
+    { "de": "langsam", "en": "slow, slowly", "type": "adj", "emoji": "🐢" },
+    { "de": "korrigieren", "en": "to correct", "type": "verb", "emoji": "✏️" },
+    { "de": "Hilfe", "en": "help", "type": "noun", "article": "die", "plural": "–", "emoji": "🆘" },
+    { "de": "Spaß", "en": "fun", "type": "noun", "article": "der", "plural": "–", "emoji": "😄" },
+    { "de": "jeden Tag", "en": "every day", "type": "phrase", "emoji": "📅" }
+  ],
+  "dialogues": [
+    {
+      "title": "Im Sprachcafé",
+      "titleEn": "At the language café",
+      "speakers": ["Lena", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hallo! Ich bin Lena. Und wie heißt du?", "en": "Hi! I'm Lena. And what's your name?" },
+        { "speaker": 1, "de": "Hallo Lena, ich heiße Daniyal.", "en": "Hi Lena, my name is Daniyal." },
+        { "speaker": 0, "de": "Freut mich! Lernst du Deutsch?", "en": "Nice to meet you! Are you learning German?" },
+        { "speaker": 1, "de": "Ja, ich lerne noch nicht lange Deutsch.", "en": "Yes, I haven't been learning German for long." },
+        { "speaker": 0, "de": "Aber du sprichst schon gut!", "en": "But you already speak well!" },
+        { "speaker": 1, "de": "Danke! Ich lerne jeden Tag.", "en": "Thanks! I learn every day." },
+        { "speaker": 0, "de": "Was findest du schwer?", "en": "What do you find difficult?" },
+        { "speaker": 1, "de": "Die Grammatik finde ich schwer.", "en": "I find the grammar difficult." },
+        { "speaker": 0, "de": "Das ist normal. Sprechen ist wichtig.", "en": "That's normal. Speaking is important." },
+        { "speaker": 1, "de": "Genau! Bitte korrigier mich, okay?", "en": "Exactly! Please correct me, okay?" }
+      ]
+    },
+    {
+      "title": "Der neue Nachbar",
+      "titleEn": "The new neighbour",
+      "speakers": ["Herr Becker", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Guten Tag! Sind Sie neu hier?", "en": "Hello! Are you new here?" },
+        { "speaker": 1, "de": "Guten Tag! Ja, ich wohne jetzt hier. Ich heiße Daniyal.", "en": "Hello! Yes, I live here now. My name is Daniyal." },
+        { "speaker": 0, "de": "Ich bin Herr Becker. Sprechen Sie Deutsch?", "en": "I'm Mr Becker. Do you speak German?" },
+        { "speaker": 1, "de": "Ein bisschen. Ich lerne noch.", "en": "A little. I'm still learning." },
+        { "speaker": 0, "de": "Kein Problem. Ich spreche langsam.", "en": "No problem. I'll speak slowly." },
+        { "speaker": 1, "de": "Danke, das ist nett.", "en": "Thank you, that's kind." },
+        { "speaker": 0, "de": "Machen Sie einen Deutschkurs?", "en": "Are you doing a German course?" },
+        { "speaker": 1, "de": "Ja, und ich höre jeden Morgen Deutsch.", "en": "Yes, and I listen to German every morning." },
+        { "speaker": 0, "de": "Sehr gut! Dann bis bald!", "en": "Very good! See you soon then!" },
+        { "speaker": 1, "de": "Bis bald, Herr Becker!", "en": "See you soon, Mr Becker!" }
+      ]
+    },
+    {
+      "title": "Im Deutschkurs",
+      "titleEn": "In the German class",
+      "speakers": ["Lehrerin", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Daniyal, wie lange lernen Sie schon Deutsch?", "en": "Daniyal, how long have you been learning German?" },
+        { "speaker": 1, "de": "Ich lerne seit zwei Monaten Deutsch.", "en": "I've been learning German for two months." },
+        { "speaker": 0, "de": "Und wie lernen Sie zu Hause?", "en": "And how do you study at home?" },
+        { "speaker": 1, "de": "Ich lerne jeden Abend neue Wörter.", "en": "I learn new words every evening." },
+        { "speaker": 0, "de": "Sehr gut. Hören Sie auch Deutsch?", "en": "Very good. Do you also listen to German?" },
+        { "speaker": 1, "de": "Ja, morgens im Bus.", "en": "Yes, in the mornings on the bus." },
+        { "speaker": 0, "de": "Und was macht Ihnen Spaß?", "en": "And what do you enjoy?" },
+        { "speaker": 1, "de": "Sprechen macht mir Spaß.", "en": "I enjoy speaking." },
+        { "speaker": 0, "de": "Prima! Fehler sind kein Problem.", "en": "Great! Mistakes are no problem." },
+        { "speaker": 1, "de": "Danke! Ich mache noch viele Fehler.", "en": "Thanks! I still make lots of mistakes." }
+      ]
+    }
+  ]
+}

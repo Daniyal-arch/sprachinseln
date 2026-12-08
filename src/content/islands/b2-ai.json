@@ -1,0 +1,100 @@
+{
+  "id": "b2-ai",
+  "level": "B2",
+  "topic": "Technology",
+  "title": "Künstliche Intelligenz im Alltag",
+  "titleEn": "Artificial intelligence in everyday life",
+  "lines": [
+    { "de": "Künstliche Intelligenz ist längst Teil unseres Alltags geworden.", "en": "Artificial intelligence has long since become part of our everyday lives." },
+    { "de": "Oft nutzen wir sie, ohne es überhaupt zu bemerken.", "en": "We often use it without even noticing." },
+    { "de": "Sie schlägt uns Filme vor, übersetzt Texte und erkennt Gesichter auf Fotos.", "en": "It suggests films to us, translates texts and recognises faces in photos." },
+    { "de": "Auch beim Sprachenlernen kann sie eine große Hilfe sein.", "en": "It can also be a great help when learning languages." },
+    { "de": "Ich lasse mir zum Beispiel Grammatik erklären oder übe Dialoge.", "en": "For example, I have grammar explained to me or practise dialogues." },
+    { "de": "Trotzdem ersetzt sie nicht das Gespräch mit echten Menschen.", "en": "Nevertheless, it doesn't replace conversations with real people." },
+    { "de": "Viele Menschen befürchten, dass durch KI Arbeitsplätze verloren gehen.", "en": "Many people fear that jobs will be lost because of AI." },
+    { "de": "Diese Sorge ist nicht unbegründet.", "en": "This concern isn't unfounded." },
+    { "de": "Vor allem Routineaufgaben lassen sich leicht automatisieren.", "en": "Routine tasks in particular can easily be automated." },
+    { "de": "Gleichzeitig entstehen aber auch neue Berufe.", "en": "At the same time, however, new professions are emerging." },
+    { "de": "Entscheidend wird sein, dass wir lebenslang lernen und uns weiterbilden.", "en": "What will be crucial is that we keep learning throughout our lives and continue our training." },
+    { "de": "Ein weiteres Problem ist der Umgang mit unseren Daten.", "en": "Another problem is how our data is handled." },
+    { "de": "Wer kontrolliert eigentlich, was mit unseren Informationen passiert?", "en": "Who actually controls what happens to our information?" },
+    { "de": "Außerdem kann KI Fehler machen oder Vorurteile übernehmen.", "en": "AI can also make mistakes or adopt prejudices." },
+    { "de": "Deshalb sollten wir ihre Ergebnisse immer kritisch hinterfragen.", "en": "That's why we should always question its results critically." },
+    { "de": "Meiner Ansicht nach ist KI weder gut noch schlecht, sondern ein Werkzeug.", "en": "In my view, AI is neither good nor bad, but a tool." },
+    { "de": "Es kommt darauf an, wie verantwortungsvoll wir damit umgehen.", "en": "It depends on how responsibly we deal with it." },
+    { "de": "Dafür brauchen wir klare Regeln, die weltweit gelten.", "en": "For that we need clear rules that apply worldwide." },
+    { "de": "Wie nutzen Sie künstliche Intelligenz in Ihrem Leben?", "en": "How do you use artificial intelligence in your life?" }
+  ],
+  "chunks": [
+    { "de": "ohne es zu bemerken", "en": "without noticing (it)" },
+    { "de": "sich etwas erklären lassen", "en": "to have something explained to you" },
+    { "de": "Die Sorge ist nicht unbegründet.", "en": "The concern isn't unfounded." },
+    { "de": "weder … noch …", "en": "neither … nor …" },
+    { "de": "mit etwas umgehen", "en": "to deal with something" },
+    { "de": "kritisch hinterfragen", "en": "to question critically" }
+  ],
+  "words": [
+    { "de": "künstliche Intelligenz", "en": "artificial intelligence", "type": "phrase", "emoji": "🤖" },
+    { "de": "bemerken", "en": "to notice", "type": "verb", "emoji": "👀" },
+    { "de": "vorschlagen", "en": "to suggest", "type": "verb", "emoji": "💡" },
+    { "de": "übersetzen", "en": "to translate", "type": "verb", "emoji": "🌐" },
+    { "de": "erkennen", "en": "to recognise", "type": "verb", "emoji": "🔍" },
+    { "de": "Gesicht", "en": "face", "type": "noun", "article": "das", "plural": "Gesichter", "emoji": "🙂" },
+    { "de": "befürchten", "en": "to fear", "type": "verb", "emoji": "😟" },
+    { "de": "Sorge", "en": "worry, concern", "type": "noun", "article": "die", "plural": "Sorgen", "emoji": "😟" },
+    { "de": "unbegründet", "en": "unfounded", "type": "adj" },
+    { "de": "automatisieren", "en": "to automate", "type": "verb", "emoji": "⚙️" },
+    { "de": "entstehen", "en": "to arise, to emerge", "type": "verb", "emoji": "🌱" },
+    { "de": "Beruf", "en": "profession, occupation", "type": "noun", "article": "der", "plural": "Berufe", "emoji": "👷" },
+    { "de": "sich weiterbilden", "en": "to continue one's education", "type": "verb", "emoji": "🎓" },
+    { "de": "Daten", "en": "data (plural)", "type": "noun", "article": "die", "plural": "–", "emoji": "💾" },
+    { "de": "Vorurteil", "en": "prejudice", "type": "noun", "article": "das", "plural": "Vorurteile" },
+    { "de": "hinterfragen", "en": "to question", "type": "verb", "emoji": "❓" },
+    { "de": "Werkzeug", "en": "tool", "type": "noun", "article": "das", "plural": "Werkzeuge", "emoji": "🛠️" },
+    { "de": "verantwortungsvoll", "en": "responsible, responsibly", "type": "adj" },
+    { "de": "weltweit", "en": "worldwide", "type": "adj", "emoji": "🌍" }
+  ],
+  "dialogues": [
+    {
+      "title": "Hat das die KI geschrieben?",
+      "titleEn": "Did the AI write that?",
+      "speakers": ["Frau Weber", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Daniyal, Ihr Aufsatz ist sehr gut. Haben Sie dafür KI benutzt?", "en": "Daniyal, your essay is very good. Did you use AI for it?" },
+        { "speaker": 1, "de": "Nur zum Korrigieren. Den Text habe ich selbst geschrieben.", "en": "Only for correcting. I wrote the text myself." },
+        { "speaker": 0, "de": "Das ist eine gute Strategie. Haben Sie die Korrekturen auch verstanden?", "en": "That's a good strategy. Did you understand the corrections too?" },
+        { "speaker": 1, "de": "Ja, ich habe mir jeden Fehler erklären lassen.", "en": "Yes, I had every mistake explained to me." },
+        { "speaker": 0, "de": "Dann lernen Sie wirklich etwas dabei. Weiter so!", "en": "Then you really are learning something. Keep it up!" },
+        { "speaker": 1, "de": "Danke! Aber manchmal macht die KI auch Fehler.", "en": "Thanks! But sometimes the AI makes mistakes too." },
+        { "speaker": 0, "de": "Genau deshalb sollte man alles kritisch prüfen.", "en": "Exactly, that's why you should check everything critically." }
+      ]
+    },
+    {
+      "title": "Angst um den Job",
+      "titleEn": "Worried about one's job",
+      "speakers": ["Ali", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "In unserer Abteilung testen sie jetzt ein KI-Programm für die Buchhaltung.", "en": "In our department they're now testing an AI program for the accounting." },
+        { "speaker": 1, "de": "Machst du dir Sorgen um deinen Job?", "en": "Are you worried about your job?" },
+        { "speaker": 0, "de": "Ein bisschen schon. Viele meiner Aufgaben sind ja Routine.", "en": "A bit, yes. A lot of my tasks are routine, after all." },
+        { "speaker": 1, "de": "Vielleicht kannst du dich weiterbilden und das System später betreuen.", "en": "Maybe you can do some training and look after the system later." },
+        { "speaker": 0, "de": "Daran habe ich auch schon gedacht. Die Firma bietet sogar Kurse an.", "en": "I've thought about that too. The company even offers courses." },
+        { "speaker": 1, "de": "Dann würde ich die Chance auf jeden Fall nutzen.", "en": "Then I'd definitely take the opportunity." }
+      ]
+    },
+    {
+      "title": "Ein smarter Lautsprecher",
+      "titleEn": "A smart speaker",
+      "speakers": ["Mia", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Ich habe mir einen smarten Lautsprecher gekauft. Der versteht jedes Wort!", "en": "I've bought a smart speaker. It understands every word!" },
+        { "speaker": 1, "de": "Praktisch. Aber hört der nicht ständig mit?", "en": "Handy. But isn't it listening all the time?" },
+        { "speaker": 0, "de": "Angeblich nur, wenn man ihn anspricht.", "en": "Supposedly only when you speak to it." },
+        { "speaker": 1, "de": "Weißt du, was mit deinen Daten passiert?", "en": "Do you know what happens to your data?" },
+        { "speaker": 0, "de": "Ehrlich gesagt nicht. Ich habe die Datenschutzerklärung nicht gelesen.", "en": "To be honest, no. I didn't read the privacy policy." },
+        { "speaker": 1, "de": "Das macht fast niemand. Vielleicht solltest du das Mikrofon nachts ausschalten.", "en": "Hardly anyone does. Maybe you should switch off the microphone at night." },
+        { "speaker": 0, "de": "Gute Idee. Sicher ist sicher.", "en": "Good idea. Better safe than sorry." }
+      ]
+    }
+  ]
+}

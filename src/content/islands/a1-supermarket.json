@@ -1,0 +1,101 @@
+{
+  "id": "a1-supermarket",
+  "level": "A1",
+  "topic": "Shopping",
+  "title": "Im Supermarkt",
+  "titleEn": "At the supermarket",
+  "lines": [
+    { "de": "Heute gehe ich einkaufen.", "en": "Today I'm going shopping." },
+    { "de": "Zuerst schreibe ich eine Einkaufsliste.", "en": "First I write a shopping list." },
+    { "de": "Ich brauche Milch, Eier und Brot.", "en": "I need milk, eggs and bread." },
+    { "de": "Ich nehme auch Obst und Gemüse.", "en": "I'll also get fruit and vegetables." },
+    { "de": "Die Tomaten sind heute im Angebot.", "en": "The tomatoes are on offer today." },
+    { "de": "Ein Kilo kostet nur zwei Euro.", "en": "A kilo costs only two euros." },
+    { "de": "Entschuldigung, wo finde ich den Reis?", "en": "Excuse me, where can I find the rice?" },
+    { "de": "Haben Sie auch Hafermilch?", "en": "Do you also have oat milk?" },
+    { "de": "Das ist mir zu teuer.", "en": "That's too expensive for me." },
+    { "de": "Ich nehme lieber das hier.", "en": "I'd rather take this one." },
+    { "de": "An der Kasse ist eine lange Schlange.", "en": "There's a long queue at the checkout." },
+    { "de": "Ich brauche keine Tüte, danke.", "en": "I don't need a bag, thanks." },
+    { "de": "Ich habe eine Tasche dabei.", "en": "I have a bag with me." },
+    { "de": "Ich zahle mit Karte.", "en": "I'm paying by card." },
+    { "de": "Kann ich bitte den Kassenbon haben?", "en": "Can I have the receipt, please?" },
+    { "de": "Zu Hause räume ich alles in den Kühlschrank.", "en": "At home I put everything away in the fridge." }
+  ],
+  "chunks": [
+    { "de": "einkaufen gehen", "en": "to go shopping" },
+    { "de": "Wo finde ich …?", "en": "Where can I find …?" },
+    { "de": "im Angebot", "en": "on offer, on sale" },
+    { "de": "Das ist mir zu teuer.", "en": "That's too expensive for me." },
+    { "de": "lieber", "en": "rather, preferably" },
+    { "de": "Ich habe … dabei.", "en": "I have … with me." }
+  ],
+  "words": [
+    { "de": "einkaufen", "en": "to shop, to go shopping", "type": "verb", "emoji": "🛒" },
+    { "de": "Supermarkt", "en": "supermarket", "type": "noun", "article": "der", "plural": "Supermärkte", "emoji": "🏪" },
+    { "de": "Ei", "en": "egg", "type": "noun", "article": "das", "plural": "Eier", "emoji": "🥚" },
+    { "de": "Obst", "en": "fruit", "type": "noun", "article": "das", "plural": "–", "emoji": "🍇" },
+    { "de": "Gemüse", "en": "vegetables", "type": "noun", "article": "das", "plural": "–", "emoji": "🥦" },
+    { "de": "Tomate", "en": "tomato", "type": "noun", "article": "die", "plural": "Tomaten", "emoji": "🍅" },
+    { "de": "Reis", "en": "rice", "type": "noun", "article": "der", "plural": "–", "emoji": "🍚" },
+    { "de": "Kasse", "en": "checkout, till", "type": "noun", "article": "die", "plural": "Kassen", "emoji": "💰" },
+    { "de": "Tüte", "en": "(plastic or paper) bag", "type": "noun", "article": "die", "plural": "Tüten", "emoji": "🛍️" },
+    { "de": "Tasche", "en": "bag", "type": "noun", "article": "die", "plural": "Taschen", "emoji": "👜" },
+    { "de": "teuer", "en": "expensive", "type": "adj", "emoji": "💸" },
+    { "de": "billig", "en": "cheap", "type": "adj", "emoji": "🏷️" },
+    { "de": "Kilo", "en": "kilo", "type": "noun", "article": "das", "plural": "Kilos", "emoji": "⚖️" },
+    { "de": "kosten", "en": "to cost", "type": "verb", "emoji": "💶" },
+    { "de": "Kühlschrank", "en": "fridge", "type": "noun", "article": "der", "plural": "Kühlschränke", "emoji": "🧊" },
+    { "de": "Angebot", "en": "offer", "type": "noun", "article": "das", "plural": "Angebote", "emoji": "🏷️" },
+    { "de": "brauchen", "en": "to need", "type": "verb" },
+    { "de": "Banane", "en": "banana", "type": "noun", "article": "die", "plural": "Bananen", "emoji": "🍌" }
+  ],
+  "dialogues": [
+    {
+      "title": "Wo finde ich …?",
+      "titleEn": "Where can I find …?",
+      "speakers": ["Verkäufer", "Daniyal"],
+      "lines": [
+        { "speaker": 1, "de": "Entschuldigung, wo finde ich den Reis?", "en": "Excuse me, where can I find the rice?" },
+        { "speaker": 0, "de": "Der Reis ist in Gang drei, neben den Nudeln.", "en": "The rice is in aisle three, next to the pasta." },
+        { "speaker": 1, "de": "Danke. Und haben Sie auch Hafermilch?", "en": "Thanks. And do you also have oat milk?" },
+        { "speaker": 0, "de": "Ja, ganz hinten bei der Milch.", "en": "Yes, right at the back with the milk." },
+        { "speaker": 1, "de": "Super. Sind die Tomaten heute im Angebot?", "en": "Great. Are the tomatoes on offer today?" },
+        { "speaker": 0, "de": "Ja, ein Kilo kostet nur zwei Euro.", "en": "Yes, a kilo costs only two euros." },
+        { "speaker": 1, "de": "Vielen Dank für Ihre Hilfe!", "en": "Thank you very much for your help!" },
+        { "speaker": 0, "de": "Gern geschehen!", "en": "You're welcome!" }
+      ]
+    },
+    {
+      "title": "An der Kasse",
+      "titleEn": "At the checkout",
+      "speakers": ["Kassiererin", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Hallo! Sammeln Sie Punkte?", "en": "Hello! Do you collect points?" },
+        { "speaker": 1, "de": "Nein, danke.", "en": "No, thanks." },
+        { "speaker": 0, "de": "Brauchen Sie eine Tüte?", "en": "Do you need a bag?" },
+        { "speaker": 1, "de": "Nein, ich habe eine Tasche dabei.", "en": "No, I have a bag with me." },
+        { "speaker": 0, "de": "Das macht dreiundzwanzig Euro vierzig.", "en": "That comes to twenty-three euros forty." },
+        { "speaker": 1, "de": "Ich zahle mit Karte.", "en": "I'll pay by card." },
+        { "speaker": 0, "de": "Bitte halten Sie die Karte hier hin.", "en": "Please hold your card here." },
+        { "speaker": 1, "de": "Kann ich den Kassenbon haben?", "en": "Can I have the receipt?" },
+        { "speaker": 0, "de": "Natürlich, bitte schön. Schönen Abend!", "en": "Of course, here you are. Have a nice evening!" }
+      ]
+    },
+    {
+      "title": "Die Einkaufsliste",
+      "titleEn": "The shopping list",
+      "speakers": ["Jonas", "Daniyal"],
+      "lines": [
+        { "speaker": 0, "de": "Gehst du heute einkaufen?", "en": "Are you going shopping today?" },
+        { "speaker": 1, "de": "Ja, gleich. Brauchst du etwas?", "en": "Yes, in a moment. Do you need anything?" },
+        { "speaker": 0, "de": "Ja, bitte Eier und Käse.", "en": "Yes, eggs and cheese, please." },
+        { "speaker": 1, "de": "Okay. Wir haben auch keine Milch mehr.", "en": "Okay. We're also out of milk." },
+        { "speaker": 0, "de": "Stimmt. Und Obst! Bananen oder Äpfel.", "en": "Right. And fruit! Bananas or apples." },
+        { "speaker": 1, "de": "Ich schreibe alles auf die Einkaufsliste.", "en": "I'll write everything on the shopping list." },
+        { "speaker": 0, "de": "Danke! Hier sind zwanzig Euro.", "en": "Thanks! Here's twenty euros." },
+        { "speaker": 1, "de": "Super, bis später!", "en": "Great, see you later!" }
+      ]
+    }
+  ]
+}
